@@ -1,0 +1,1626 @@
+{
+  "schema_version": "sii-ad-creatives-1.0",
+  "generated_at": "2026-08-01T21:22:08.573859+00:00",
+  "creatives": [
+    {
+      "creative_id": "category-automotive-category",
+      "campaign_id": "category-automotive",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-automotive/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-sensors_electronics-category",
+      "campaign_id": "subcategory-automotive-sensors_electronics",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-sensors_electronics/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-maintenance_tools-category",
+      "campaign_id": "subcategory-automotive-maintenance_tools",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-maintenance_tools/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-interior_accessories-category",
+      "campaign_id": "subcategory-automotive-interior_accessories",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-interior_accessories/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-exterior_parts-category",
+      "campaign_id": "subcategory-automotive-exterior_parts",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-exterior_parts/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-power_adapters-category",
+      "campaign_id": "subcategory-automotive-power_adapters",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-power_adapters/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-lighting-category",
+      "campaign_id": "subcategory-automotive-lighting",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-lighting/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-engine_parts-category",
+      "campaign_id": "subcategory-automotive-engine_parts",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-engine_parts/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-tires_wheels-category",
+      "campaign_id": "subcategory-automotive-tires_wheels",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-tires_wheels/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-motorcycle-category",
+      "campaign_id": "subcategory-automotive-motorcycle",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-motorcycle/category.png"
+    },
+    {
+      "creative_id": "subcategory-automotive-car_care-category",
+      "campaign_id": "subcategory-automotive-car_care",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-automotive-car_care/category.png"
+    },
+    {
+      "creative_id": "product-B01HTKX2W6-product",
+      "campaign_id": "product-B01HTKX2W6",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B01HTKX2W6/product.png"
+    },
+    {
+      "creative_id": "product-B01HTKX2W6-compact",
+      "campaign_id": "product-B01HTKX2W6",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B01HTKX2W6/compact.png"
+    },
+    {
+      "creative_id": "product-B01HTKX2W6-category",
+      "campaign_id": "product-B01HTKX2W6",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B01HTKX2W6/category.png"
+    },
+    {
+      "creative_id": "product-B07W6S3W1J-product",
+      "campaign_id": "product-B07W6S3W1J",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07W6S3W1J/product.png"
+    },
+    {
+      "creative_id": "product-B07W6S3W1J-compact",
+      "campaign_id": "product-B07W6S3W1J",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07W6S3W1J/compact.png"
+    },
+    {
+      "creative_id": "product-B07W6S3W1J-category",
+      "campaign_id": "product-B07W6S3W1J",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07W6S3W1J/category.png"
+    },
+    {
+      "creative_id": "product-B092R36QFD-product",
+      "campaign_id": "product-B092R36QFD",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B092R36QFD/product.png"
+    },
+    {
+      "creative_id": "product-B092R36QFD-compact",
+      "campaign_id": "product-B092R36QFD",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B092R36QFD/compact.png"
+    },
+    {
+      "creative_id": "product-B092R36QFD-category",
+      "campaign_id": "product-B092R36QFD",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B092R36QFD/category.png"
+    },
+    {
+      "creative_id": "product-B00K6DMPBI-product",
+      "campaign_id": "product-B00K6DMPBI",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00K6DMPBI/product.png"
+    },
+    {
+      "creative_id": "product-B00K6DMPBI-compact",
+      "campaign_id": "product-B00K6DMPBI",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00K6DMPBI/compact.png"
+    },
+    {
+      "creative_id": "product-B00K6DMPBI-category",
+      "campaign_id": "product-B00K6DMPBI",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00K6DMPBI/category.png"
+    },
+    {
+      "creative_id": "product-B0BNPW8HKR-product",
+      "campaign_id": "product-B0BNPW8HKR",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0BNPW8HKR/product.png"
+    },
+    {
+      "creative_id": "product-B0BNPW8HKR-compact",
+      "campaign_id": "product-B0BNPW8HKR",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0BNPW8HKR/compact.png"
+    },
+    {
+      "creative_id": "product-B0BNPW8HKR-category",
+      "campaign_id": "product-B0BNPW8HKR",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0BNPW8HKR/category.png"
+    },
+    {
+      "creative_id": "product-B07DJ7SHLY-product",
+      "campaign_id": "product-B07DJ7SHLY",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07DJ7SHLY/product.png"
+    },
+    {
+      "creative_id": "product-B07DJ7SHLY-compact",
+      "campaign_id": "product-B07DJ7SHLY",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07DJ7SHLY/compact.png"
+    },
+    {
+      "creative_id": "product-B07DJ7SHLY-category",
+      "campaign_id": "product-B07DJ7SHLY",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07DJ7SHLY/category.png"
+    },
+    {
+      "creative_id": "category-beauty-category",
+      "campaign_id": "category-beauty",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-beauty/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-skincare-category",
+      "campaign_id": "subcategory-beauty-skincare",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-skincare/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-haircare-category",
+      "campaign_id": "subcategory-beauty-haircare",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-haircare/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-makeup-category",
+      "campaign_id": "subcategory-beauty-makeup",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-makeup/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-fragrance-category",
+      "campaign_id": "subcategory-beauty-fragrance",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-fragrance/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-grooming-category",
+      "campaign_id": "subcategory-beauty-grooming",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-grooming/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-nail_care-category",
+      "campaign_id": "subcategory-beauty-nail_care",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-nail_care/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-hair_extensions-category",
+      "campaign_id": "subcategory-beauty-hair_extensions",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-hair_extensions/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-bath_body-category",
+      "campaign_id": "subcategory-beauty-bath_body",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-bath_body/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-beauty_tools-category",
+      "campaign_id": "subcategory-beauty-beauty_tools",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-beauty_tools/category.png"
+    },
+    {
+      "creative_id": "subcategory-beauty-tanning-category",
+      "campaign_id": "subcategory-beauty-tanning",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-beauty-tanning/category.png"
+    },
+    {
+      "creative_id": "product-B07YT2VKTG-product",
+      "campaign_id": "product-B07YT2VKTG",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07YT2VKTG/product.png"
+    },
+    {
+      "creative_id": "product-B07YT2VKTG-compact",
+      "campaign_id": "product-B07YT2VKTG",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07YT2VKTG/compact.png"
+    },
+    {
+      "creative_id": "product-B07YT2VKTG-category",
+      "campaign_id": "product-B07YT2VKTG",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07YT2VKTG/category.png"
+    },
+    {
+      "creative_id": "product-B0B6QVGZ4X-product",
+      "campaign_id": "product-B0B6QVGZ4X",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0B6QVGZ4X/product.png"
+    },
+    {
+      "creative_id": "product-B0B6QVGZ4X-compact",
+      "campaign_id": "product-B0B6QVGZ4X",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0B6QVGZ4X/compact.png"
+    },
+    {
+      "creative_id": "product-B0B6QVGZ4X-category",
+      "campaign_id": "product-B0B6QVGZ4X",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0B6QVGZ4X/category.png"
+    },
+    {
+      "creative_id": "product-B00HFG0FAM-product",
+      "campaign_id": "product-B00HFG0FAM",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00HFG0FAM/product.png"
+    },
+    {
+      "creative_id": "product-B00HFG0FAM-compact",
+      "campaign_id": "product-B00HFG0FAM",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00HFG0FAM/compact.png"
+    },
+    {
+      "creative_id": "product-B00HFG0FAM-category",
+      "campaign_id": "product-B00HFG0FAM",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00HFG0FAM/category.png"
+    },
+    {
+      "creative_id": "product-B09GWLJPTH-product",
+      "campaign_id": "product-B09GWLJPTH",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B09GWLJPTH/product.png"
+    },
+    {
+      "creative_id": "product-B09GWLJPTH-compact",
+      "campaign_id": "product-B09GWLJPTH",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B09GWLJPTH/compact.png"
+    },
+    {
+      "creative_id": "product-B09GWLJPTH-category",
+      "campaign_id": "product-B09GWLJPTH",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B09GWLJPTH/category.png"
+    },
+    {
+      "creative_id": "product-B09KX5GC65-product",
+      "campaign_id": "product-B09KX5GC65",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B09KX5GC65/product.png"
+    },
+    {
+      "creative_id": "product-B09KX5GC65-compact",
+      "campaign_id": "product-B09KX5GC65",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B09KX5GC65/compact.png"
+    },
+    {
+      "creative_id": "product-B09KX5GC65-category",
+      "campaign_id": "product-B09KX5GC65",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B09KX5GC65/category.png"
+    },
+    {
+      "creative_id": "product-B0BHF9BF6Z-product",
+      "campaign_id": "product-B0BHF9BF6Z",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0BHF9BF6Z/product.png"
+    },
+    {
+      "creative_id": "product-B0BHF9BF6Z-compact",
+      "campaign_id": "product-B0BHF9BF6Z",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0BHF9BF6Z/compact.png"
+    },
+    {
+      "creative_id": "product-B0BHF9BF6Z-category",
+      "campaign_id": "product-B0BHF9BF6Z",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0BHF9BF6Z/category.png"
+    },
+    {
+      "creative_id": "category-entertainment-category",
+      "campaign_id": "category-entertainment",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-entertainment/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-video_games-category",
+      "campaign_id": "subcategory-entertainment-video_games",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-video_games/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-consoles_accessories-category",
+      "campaign_id": "subcategory-entertainment-consoles_accessories",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-consoles_accessories/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-movies_tv-category",
+      "campaign_id": "subcategory-entertainment-movies_tv",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-movies_tv/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-music_audio-category",
+      "campaign_id": "subcategory-entertainment-music_audio",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-music_audio/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-books_hobbies-category",
+      "campaign_id": "subcategory-entertainment-books_hobbies",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-books_hobbies/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-nintendo-category",
+      "campaign_id": "subcategory-entertainment-nintendo",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-nintendo/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-playstation-category",
+      "campaign_id": "subcategory-entertainment-playstation",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-playstation/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-xbox-category",
+      "campaign_id": "subcategory-entertainment-xbox",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-xbox/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-pc_gaming-category",
+      "campaign_id": "subcategory-entertainment-pc_gaming",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-pc_gaming/category.png"
+    },
+    {
+      "creative_id": "subcategory-entertainment-gaming_audio-category",
+      "campaign_id": "subcategory-entertainment-gaming_audio",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-entertainment-gaming_audio/category.png"
+    },
+    {
+      "creative_id": "product-B0086VPUHI-product",
+      "campaign_id": "product-B0086VPUHI",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0086VPUHI/product.png"
+    },
+    {
+      "creative_id": "product-B0086VPUHI-compact",
+      "campaign_id": "product-B0086VPUHI",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0086VPUHI/compact.png"
+    },
+    {
+      "creative_id": "product-B0086VPUHI-category",
+      "campaign_id": "product-B0086VPUHI",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0086VPUHI/category.png"
+    },
+    {
+      "creative_id": "product-B07YBWT3PK-product",
+      "campaign_id": "product-B07YBWT3PK",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07YBWT3PK/product.png"
+    },
+    {
+      "creative_id": "product-B07YBWT3PK-compact",
+      "campaign_id": "product-B07YBWT3PK",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07YBWT3PK/compact.png"
+    },
+    {
+      "creative_id": "product-B07YBWT3PK-category",
+      "campaign_id": "product-B07YBWT3PK",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07YBWT3PK/category.png"
+    },
+    {
+      "creative_id": "product-B00C1TTF86-product",
+      "campaign_id": "product-B00C1TTF86",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00C1TTF86/product.png"
+    },
+    {
+      "creative_id": "product-B00C1TTF86-compact",
+      "campaign_id": "product-B00C1TTF86",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00C1TTF86/compact.png"
+    },
+    {
+      "creative_id": "product-B00C1TTF86-category",
+      "campaign_id": "product-B00C1TTF86",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00C1TTF86/category.png"
+    },
+    {
+      "creative_id": "product-B00BN5T30E-product",
+      "campaign_id": "product-B00BN5T30E",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00BN5T30E/product.png"
+    },
+    {
+      "creative_id": "product-B00BN5T30E-compact",
+      "campaign_id": "product-B00BN5T30E",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00BN5T30E/compact.png"
+    },
+    {
+      "creative_id": "product-B00BN5T30E-category",
+      "campaign_id": "product-B00BN5T30E",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00BN5T30E/category.png"
+    },
+    {
+      "creative_id": "product-B004LLHFAW-product",
+      "campaign_id": "product-B004LLHFAW",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B004LLHFAW/product.png"
+    },
+    {
+      "creative_id": "product-B004LLHFAW-compact",
+      "campaign_id": "product-B004LLHFAW",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B004LLHFAW/compact.png"
+    },
+    {
+      "creative_id": "product-B004LLHFAW-category",
+      "campaign_id": "product-B004LLHFAW",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B004LLHFAW/category.png"
+    },
+    {
+      "creative_id": "product-B00W9DHUBS-product",
+      "campaign_id": "product-B00W9DHUBS",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00W9DHUBS/product.png"
+    },
+    {
+      "creative_id": "product-B00W9DHUBS-compact",
+      "campaign_id": "product-B00W9DHUBS",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00W9DHUBS/compact.png"
+    },
+    {
+      "creative_id": "product-B00W9DHUBS-category",
+      "campaign_id": "product-B00W9DHUBS",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00W9DHUBS/category.png"
+    },
+    {
+      "creative_id": "category-food-category",
+      "campaign_id": "category-food",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-food/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-beverages-category",
+      "campaign_id": "subcategory-food-beverages",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-beverages/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-snacks_sweets-category",
+      "campaign_id": "subcategory-food-snacks_sweets",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-snacks_sweets/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-cooking_ingredients-category",
+      "campaign_id": "subcategory-food-cooking_ingredients",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-cooking_ingredients/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-healthy_food-category",
+      "campaign_id": "subcategory-food-healthy_food",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-healthy_food/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-coffee_tea-category",
+      "campaign_id": "subcategory-food-coffee_tea",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-coffee_tea/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-sauces_condiments-category",
+      "campaign_id": "subcategory-food-sauces_condiments",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-sauces_condiments/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-baking_sweeteners-category",
+      "campaign_id": "subcategory-food-baking_sweeteners",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-baking_sweeteners/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-breakfast-category",
+      "campaign_id": "subcategory-food-breakfast",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-breakfast/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-organic_special_diet-category",
+      "campaign_id": "subcategory-food-organic_special_diet",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-organic_special_diet/category.png"
+    },
+    {
+      "creative_id": "subcategory-food-pantry_staples-category",
+      "campaign_id": "subcategory-food-pantry_staples",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-food-pantry_staples/category.png"
+    },
+    {
+      "creative_id": "product-B09PSVCKXS-product",
+      "campaign_id": "product-B09PSVCKXS",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B09PSVCKXS/product.png"
+    },
+    {
+      "creative_id": "product-B09PSVCKXS-compact",
+      "campaign_id": "product-B09PSVCKXS",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B09PSVCKXS/compact.png"
+    },
+    {
+      "creative_id": "product-B09PSVCKXS-category",
+      "campaign_id": "product-B09PSVCKXS",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B09PSVCKXS/category.png"
+    },
+    {
+      "creative_id": "product-B0B9C9DQYR-product",
+      "campaign_id": "product-B0B9C9DQYR",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0B9C9DQYR/product.png"
+    },
+    {
+      "creative_id": "product-B0B9C9DQYR-compact",
+      "campaign_id": "product-B0B9C9DQYR",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0B9C9DQYR/compact.png"
+    },
+    {
+      "creative_id": "product-B0B9C9DQYR-category",
+      "campaign_id": "product-B0B9C9DQYR",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0B9C9DQYR/category.png"
+    },
+    {
+      "creative_id": "product-B09KC69RSH-product",
+      "campaign_id": "product-B09KC69RSH",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B09KC69RSH/product.png"
+    },
+    {
+      "creative_id": "product-B09KC69RSH-compact",
+      "campaign_id": "product-B09KC69RSH",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B09KC69RSH/compact.png"
+    },
+    {
+      "creative_id": "product-B09KC69RSH-category",
+      "campaign_id": "product-B09KC69RSH",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B09KC69RSH/category.png"
+    },
+    {
+      "creative_id": "product-B0C3KRT7XR-product",
+      "campaign_id": "product-B0C3KRT7XR",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0C3KRT7XR/product.png"
+    },
+    {
+      "creative_id": "product-B0C3KRT7XR-compact",
+      "campaign_id": "product-B0C3KRT7XR",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0C3KRT7XR/compact.png"
+    },
+    {
+      "creative_id": "product-B0C3KRT7XR-category",
+      "campaign_id": "product-B0C3KRT7XR",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0C3KRT7XR/category.png"
+    },
+    {
+      "creative_id": "product-B09RB75CNL-product",
+      "campaign_id": "product-B09RB75CNL",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B09RB75CNL/product.png"
+    },
+    {
+      "creative_id": "product-B09RB75CNL-compact",
+      "campaign_id": "product-B09RB75CNL",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B09RB75CNL/compact.png"
+    },
+    {
+      "creative_id": "product-B09RB75CNL-category",
+      "campaign_id": "product-B09RB75CNL",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B09RB75CNL/category.png"
+    },
+    {
+      "creative_id": "product-B071WBTTPF-product",
+      "campaign_id": "product-B071WBTTPF",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B071WBTTPF/product.png"
+    },
+    {
+      "creative_id": "product-B071WBTTPF-compact",
+      "campaign_id": "product-B071WBTTPF",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B071WBTTPF/compact.png"
+    },
+    {
+      "creative_id": "product-B071WBTTPF-category",
+      "campaign_id": "product-B071WBTTPF",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B071WBTTPF/category.png"
+    },
+    {
+      "creative_id": "category-health-category",
+      "campaign_id": "category-health",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-health/category.png"
+    },
+    {
+      "creative_id": "subcategory-health-supplements-category",
+      "campaign_id": "subcategory-health-supplements",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-health-supplements/category.png"
+    },
+    {
+      "creative_id": "subcategory-health-medical_devices-category",
+      "campaign_id": "subcategory-health-medical_devices",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-health-medical_devices/category.png"
+    },
+    {
+      "creative_id": "subcategory-health-personal_care-category",
+      "campaign_id": "subcategory-health-personal_care",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-health-personal_care/category.png"
+    },
+    {
+      "creative_id": "subcategory-health-wellness_recovery-category",
+      "campaign_id": "subcategory-health-wellness_recovery",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-health-wellness_recovery/category.png"
+    },
+    {
+      "creative_id": "subcategory-health-oral_care-category",
+      "campaign_id": "subcategory-health-oral_care",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-health-oral_care/category.png"
+    },
+    {
+      "creative_id": "category-sport-category",
+      "campaign_id": "category-sport",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-sport/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-running_fitness-category",
+      "campaign_id": "subcategory-sport-running_fitness",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-running_fitness/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-cycling-category",
+      "campaign_id": "subcategory-sport-cycling",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-cycling/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-outdoor-category",
+      "campaign_id": "subcategory-sport-outdoor",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-outdoor/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-team_sports-category",
+      "campaign_id": "subcategory-sport-team_sports",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-team_sports/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-fishing-category",
+      "campaign_id": "subcategory-sport-fishing",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-fishing/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-golf-category",
+      "campaign_id": "subcategory-sport-golf",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-golf/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-water_sports-category",
+      "campaign_id": "subcategory-sport-water_sports",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-water_sports/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-sports_apparel-category",
+      "campaign_id": "subcategory-sport-sports_apparel",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-sports_apparel/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-hydration_accessories-category",
+      "campaign_id": "subcategory-sport-hydration_accessories",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-hydration_accessories/category.png"
+    },
+    {
+      "creative_id": "subcategory-sport-hunting_tactical-category",
+      "campaign_id": "subcategory-sport-hunting_tactical",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-sport-hunting_tactical/category.png"
+    },
+    {
+      "creative_id": "product-B01L6RE7Z4-product",
+      "campaign_id": "product-B01L6RE7Z4",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B01L6RE7Z4/product.png"
+    },
+    {
+      "creative_id": "product-B01L6RE7Z4-compact",
+      "campaign_id": "product-B01L6RE7Z4",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B01L6RE7Z4/compact.png"
+    },
+    {
+      "creative_id": "product-B01L6RE7Z4-category",
+      "campaign_id": "product-B01L6RE7Z4",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B01L6RE7Z4/category.png"
+    },
+    {
+      "creative_id": "product-B0BWFK1MKG-product",
+      "campaign_id": "product-B0BWFK1MKG",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0BWFK1MKG/product.png"
+    },
+    {
+      "creative_id": "product-B0BWFK1MKG-compact",
+      "campaign_id": "product-B0BWFK1MKG",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0BWFK1MKG/compact.png"
+    },
+    {
+      "creative_id": "product-B0BWFK1MKG-category",
+      "campaign_id": "product-B0BWFK1MKG",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0BWFK1MKG/category.png"
+    },
+    {
+      "creative_id": "product-B00C6OUDX2-product",
+      "campaign_id": "product-B00C6OUDX2",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00C6OUDX2/product.png"
+    },
+    {
+      "creative_id": "product-B00C6OUDX2-compact",
+      "campaign_id": "product-B00C6OUDX2",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00C6OUDX2/compact.png"
+    },
+    {
+      "creative_id": "product-B00C6OUDX2-category",
+      "campaign_id": "product-B00C6OUDX2",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00C6OUDX2/category.png"
+    },
+    {
+      "creative_id": "product-B07CRN593Y-product",
+      "campaign_id": "product-B07CRN593Y",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07CRN593Y/product.png"
+    },
+    {
+      "creative_id": "product-B07CRN593Y-compact",
+      "campaign_id": "product-B07CRN593Y",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07CRN593Y/compact.png"
+    },
+    {
+      "creative_id": "product-B07CRN593Y-category",
+      "campaign_id": "product-B07CRN593Y",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07CRN593Y/category.png"
+    },
+    {
+      "creative_id": "product-B0B7J8Y581-product",
+      "campaign_id": "product-B0B7J8Y581",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0B7J8Y581/product.png"
+    },
+    {
+      "creative_id": "product-B0B7J8Y581-compact",
+      "campaign_id": "product-B0B7J8Y581",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0B7J8Y581/compact.png"
+    },
+    {
+      "creative_id": "product-B0B7J8Y581-category",
+      "campaign_id": "product-B0B7J8Y581",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0B7J8Y581/category.png"
+    },
+    {
+      "creative_id": "product-B07N29QLTD-product",
+      "campaign_id": "product-B07N29QLTD",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07N29QLTD/product.png"
+    },
+    {
+      "creative_id": "product-B07N29QLTD-compact",
+      "campaign_id": "product-B07N29QLTD",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07N29QLTD/compact.png"
+    },
+    {
+      "creative_id": "product-B07N29QLTD-category",
+      "campaign_id": "product-B07N29QLTD",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07N29QLTD/category.png"
+    },
+    {
+      "creative_id": "category-technology-category",
+      "campaign_id": "category-technology",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/category-technology/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-keyboards-category",
+      "campaign_id": "subcategory-technology-keyboards",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-keyboards/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-headphones_audio-category",
+      "campaign_id": "subcategory-technology-headphones_audio",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-headphones_audio/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-cables_adapters-category",
+      "campaign_id": "subcategory-technology-cables_adapters",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-cables_adapters/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-storage_memory-category",
+      "campaign_id": "subcategory-technology-storage_memory",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-storage_memory/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-cameras_mobile-category",
+      "campaign_id": "subcategory-technology-cameras_mobile",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-cameras_mobile/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-pc_components-category",
+      "campaign_id": "subcategory-technology-pc_components",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-pc_components/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-tv_monitors-category",
+      "campaign_id": "subcategory-technology-tv_monitors",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-tv_monitors/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-tablet_cases-category",
+      "campaign_id": "subcategory-technology-tablet_cases",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-tablet_cases/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-computer_bags-category",
+      "campaign_id": "subcategory-technology-computer_bags",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-computer_bags/category.png"
+    },
+    {
+      "creative_id": "subcategory-technology-power_charging-category",
+      "campaign_id": "subcategory-technology-power_charging",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/subcategory-technology-power_charging/category.png"
+    },
+    {
+      "creative_id": "product-B07S764D9V-product",
+      "campaign_id": "product-B07S764D9V",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07S764D9V/product.png"
+    },
+    {
+      "creative_id": "product-B07S764D9V-compact",
+      "campaign_id": "product-B07S764D9V",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07S764D9V/compact.png"
+    },
+    {
+      "creative_id": "product-B07S764D9V-category",
+      "campaign_id": "product-B07S764D9V",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07S764D9V/category.png"
+    },
+    {
+      "creative_id": "product-B00PFQPX5Q-product",
+      "campaign_id": "product-B00PFQPX5Q",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B00PFQPX5Q/product.png"
+    },
+    {
+      "creative_id": "product-B00PFQPX5Q-compact",
+      "campaign_id": "product-B00PFQPX5Q",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B00PFQPX5Q/compact.png"
+    },
+    {
+      "creative_id": "product-B00PFQPX5Q-category",
+      "campaign_id": "product-B00PFQPX5Q",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B00PFQPX5Q/category.png"
+    },
+    {
+      "creative_id": "product-B07F4P3JH7-product",
+      "campaign_id": "product-B07F4P3JH7",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B07F4P3JH7/product.png"
+    },
+    {
+      "creative_id": "product-B07F4P3JH7-compact",
+      "campaign_id": "product-B07F4P3JH7",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B07F4P3JH7/compact.png"
+    },
+    {
+      "creative_id": "product-B07F4P3JH7-category",
+      "campaign_id": "product-B07F4P3JH7",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B07F4P3JH7/category.png"
+    },
+    {
+      "creative_id": "product-B0BMQJYLQV-product",
+      "campaign_id": "product-B0BMQJYLQV",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B0BMQJYLQV/product.png"
+    },
+    {
+      "creative_id": "product-B0BMQJYLQV-compact",
+      "campaign_id": "product-B0BMQJYLQV",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B0BMQJYLQV/compact.png"
+    },
+    {
+      "creative_id": "product-B0BMQJYLQV-category",
+      "campaign_id": "product-B0BMQJYLQV",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B0BMQJYLQV/category.png"
+    },
+    {
+      "creative_id": "product-B08F6GPRH6-product",
+      "campaign_id": "product-B08F6GPRH6",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B08F6GPRH6/product.png"
+    },
+    {
+      "creative_id": "product-B08F6GPRH6-compact",
+      "campaign_id": "product-B08F6GPRH6",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B08F6GPRH6/compact.png"
+    },
+    {
+      "creative_id": "product-B08F6GPRH6-category",
+      "campaign_id": "product-B08F6GPRH6",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B08F6GPRH6/category.png"
+    },
+    {
+      "creative_id": "product-B009RUZ7TS-product",
+      "campaign_id": "product-B009RUZ7TS",
+      "variant": "product",
+      "width": 1600,
+      "height": 400,
+      "aspect_ratio": 4.0,
+      "image_path": "banners/product-B009RUZ7TS/product.png"
+    },
+    {
+      "creative_id": "product-B009RUZ7TS-compact",
+      "campaign_id": "product-B009RUZ7TS",
+      "variant": "compact",
+      "width": 2400,
+      "height": 240,
+      "aspect_ratio": 10.0,
+      "image_path": "banners/product-B009RUZ7TS/compact.png"
+    },
+    {
+      "creative_id": "product-B009RUZ7TS-category",
+      "campaign_id": "product-B009RUZ7TS",
+      "variant": "category",
+      "width": 3200,
+      "height": 160,
+      "aspect_ratio": 20.0,
+      "image_path": "banners/product-B009RUZ7TS/category.png"
+    }
+  ]
+}

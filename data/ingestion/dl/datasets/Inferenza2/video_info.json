@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.5",
+  "source_video": "[PremierLeague]LIVMUN.mp4",
+  "fps": 60.0,
+  "width": 1920,
+  "height": 1080,
+  "declared_total_frames": 2972,
+  "frame_index_base": 0,
+  "bbox_format": "xyxy",
+  "quad_order": [
+    "top_left",
+    "top_right",
+    "bottom_right",
+    "bottom_left"
+  ],
+  "tracking": {
+    "local_id": "SAM3 out_obj_ids",
+    "component_local_id": "connected-component tracking inside a window",
+    "track_id": "component IoU reconciliation across windows",
+    "surface_track_id": "stable SAM3 advertising-surface identity; use this ID to keep the recommended content",
+    "recommendation_key": "surface_track_id",
+    "surface_min_iou": 0.2,
+    "surface_max_gap_frames": 15
+  },
+  "shot_detection": {
+    "histogram_threshold": 0.55,
+    "pixel_threshold": 0.12,
+    "strong_pixel_threshold": 0.32
+  },
+  "prefix_recovery": {
+    "minimum_empty_frames": 10,
+    "minimum_coverage_ratio": 0.9,
+    "suffix_tolerance_frames": 5
+  },
+  "component_filters": {
+    "minimum_area_fraction": 0.0003,
+    "minimum_aspect_ratio": 1.5,
+    "minimum_bbox_fill": 0.12
+  },
+  "anti_goal_filter": {
+    "minimum_height_fraction": 0.14,
+    "minimum_width_fraction": 0.12,
+    "maximum_aspect_ratio": 2.0,
+    "minimum_bbox_fill": 0.35,
+    "minimum_area_fraction": 0.01
+  },
+  "anchor_yolo_consistency": {
+    "minimum_single_box_coverage": 0.25,
+    "minimum_union_box_coverage": 0.4,
+    "minimum_mask_box_iou": 0.1,
+    "box_pad_fraction": 0.1
+  },
+  "processed_frames": 2972,
+  "saved_masks": 15662
+}

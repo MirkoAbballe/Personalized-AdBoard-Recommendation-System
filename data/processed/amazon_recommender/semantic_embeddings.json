@@ -1,0 +1,14 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimensions": 384,
+  "item_count": 20000,
+  "normalized": true,
+  "fields": [
+    "category",
+    "source_category",
+    "store",
+    "title",
+    "description"
+  ],
+  "catalog_fingerprint": "7634ce908439b94faf0111822e0f3accce46bd559f9559698b90fd12a46f2b23"
+}

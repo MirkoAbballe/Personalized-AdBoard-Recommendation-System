@@ -1,0 +1,978 @@
+{
+  "schema_version": "sii-ad-routing-2.0",
+  "generated_at": "2026-08-01T21:21:53.202527+00:00",
+  "routing_version": "hierarchical-semantic-v2",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimensions": 384,
+  "route_count": 65,
+  "normalized": true,
+  "semantic_weight": 0.68,
+  "keyword_weight": 0.32,
+  "minimum_route_score": 0.59,
+  "minimum_route_margin": 0.025,
+  "routes": [
+    {
+      "route_id": "technology:keyboards",
+      "category": "technology",
+      "subcategory": "keyboards",
+      "label": "Tastiere e periferiche",
+      "description": "Computer keyboards, mechanical keyboards, mouse and PC input peripherals.",
+      "keywords": [
+        "keyboard",
+        "keycap",
+        "mechanical",
+        "mouse",
+        "tastiera"
+      ]
+    },
+    {
+      "route_id": "technology:headphones_audio",
+      "category": "technology",
+      "subcategory": "headphones_audio",
+      "label": "Cuffie e audio",
+      "description": "Headphones, earbuds, microphones, speakers and wireless audio products.",
+      "keywords": [
+        "headphone",
+        "earbud",
+        "headset",
+        "speaker",
+        "audio",
+        "cuffie"
+      ]
+    },
+    {
+      "route_id": "technology:cables_adapters",
+      "category": "technology",
+      "subcategory": "cables_adapters",
+      "label": "Cavi e adattatori",
+      "description": "USB, HDMI and network cables, chargers, hubs, plugs and electronic adapters.",
+      "keywords": [
+        "cable",
+        "adapter",
+        "usb",
+        "hdmi",
+        "charger",
+        "hub",
+        "cavo"
+      ]
+    },
+    {
+      "route_id": "technology:storage_memory",
+      "category": "technology",
+      "subcategory": "storage_memory",
+      "label": "Memoria e archiviazione",
+      "description": "Hard drives, SSD storage, memory cards, RAM and computer memory products.",
+      "keywords": [
+        "ssd",
+        "hard drive",
+        "storage",
+        "memory",
+        "ram",
+        "disk"
+      ]
+    },
+    {
+      "route_id": "technology:cameras_mobile",
+      "category": "technology",
+      "subcategory": "cameras_mobile",
+      "label": "Fotografia e mobile",
+      "description": "Cameras, lenses, smartphones, tablets, mounts and mobile accessories.",
+      "keywords": [
+        "camera",
+        "lens",
+        "phone",
+        "tablet",
+        "gopro",
+        "smartphone"
+      ]
+    },
+    {
+      "route_id": "technology:pc_components",
+      "category": "technology",
+      "subcategory": "pc_components",
+      "label": "Componenti PC",
+      "description": "Computer components, motherboards, processors, graphics cards, cooling and desktop cases.",
+      "keywords": [
+        "motherboard",
+        "processor",
+        "graphics card",
+        "computer case",
+        "cooling fan",
+        "desktop pc"
+      ]
+    },
+    {
+      "route_id": "technology:tv_monitors",
+      "category": "technology",
+      "subcategory": "tv_monitors",
+      "label": "TV e monitor",
+      "description": "Televisions, computer monitors, projectors and display accessories.",
+      "keywords": [
+        "television",
+        "smart tv",
+        "monitor",
+        "projector",
+        "display",
+        "hdtv"
+      ]
+    },
+    {
+      "route_id": "technology:tablet_cases",
+      "category": "technology",
+      "subcategory": "tablet_cases",
+      "label": "Tablet e custodie",
+      "description": "Tablet covers, iPad cases, protective folios, screen protectors and stands.",
+      "keywords": [
+        "ipad case",
+        "tablet case",
+        "folio",
+        "screen protector",
+        "tablet cover",
+        "pencil holder"
+      ]
+    },
+    {
+      "route_id": "technology:computer_bags",
+      "category": "technology",
+      "subcategory": "computer_bags",
+      "label": "Borse per computer",
+      "description": "Laptop sleeves, notebook bags, computer backpacks and protective carrying cases.",
+      "keywords": [
+        "laptop bag",
+        "laptop sleeve",
+        "notebook case",
+        "computer backpack",
+        "briefcase",
+        "messenger bag"
+      ]
+    },
+    {
+      "route_id": "technology:power_charging",
+      "category": "technology",
+      "subcategory": "power_charging",
+      "label": "Alimentazione e ricarica",
+      "description": "Power supplies, chargers, power strips, batteries and charging stations for electronics.",
+      "keywords": [
+        "power supply",
+        "power strip",
+        "charging station",
+        "wall charger",
+        "battery charger",
+        "surge protector"
+      ]
+    },
+    {
+      "route_id": "sport:running_fitness",
+      "category": "sport",
+      "subcategory": "running_fitness",
+      "label": "Running e fitness",
+      "description": "Running, gym, fitness trackers, training equipment and athletic accessories.",
+      "keywords": [
+        "running",
+        "fitness",
+        "gym",
+        "training",
+        "workout",
+        "run"
+      ]
+    },
+    {
+      "route_id": "sport:cycling",
+      "category": "sport",
+      "subcategory": "cycling",
+      "label": "Ciclismo",
+      "description": "Bicycles, bike pedals, cycling clothing, helmets and bicycle accessories.",
+      "keywords": [
+        "bike",
+        "bicycle",
+        "cycling",
+        "pedal",
+        "helmet",
+        "mtb"
+      ]
+    },
+    {
+      "route_id": "sport:outdoor",
+      "category": "sport",
+      "subcategory": "outdoor",
+      "label": "Outdoor",
+      "description": "Camping, hiking, trekking and outdoor adventure equipment.",
+      "keywords": [
+        "camping",
+        "hiking",
+        "outdoor",
+        "trekking",
+        "tent",
+        "backpack"
+      ]
+    },
+    {
+      "route_id": "sport:team_sports",
+      "category": "sport",
+      "subcategory": "team_sports",
+      "label": "Sport di squadra",
+      "description": "Football, soccer, basketball, volleyball and team sport equipment.",
+      "keywords": [
+        "football",
+        "soccer",
+        "basketball",
+        "volleyball",
+        "team",
+        "ball"
+      ]
+    },
+    {
+      "route_id": "sport:fishing",
+      "category": "sport",
+      "subcategory": "fishing",
+      "label": "Pesca",
+      "description": "Fishing rods, reels, braided line, hooks and angling equipment.",
+      "keywords": [
+        "fishing",
+        "rod",
+        "reel",
+        "hook",
+        "angling",
+        "braided line"
+      ]
+    },
+    {
+      "route_id": "sport:golf",
+      "category": "sport",
+      "subcategory": "golf",
+      "label": "Golf",
+      "description": "Golf clubs, balls, bags, gloves and training accessories.",
+      "keywords": [
+        "golf",
+        "golf club",
+        "golf ball",
+        "putter",
+        "golf bag",
+        "golf glove"
+      ]
+    },
+    {
+      "route_id": "sport:water_sports",
+      "category": "sport",
+      "subcategory": "water_sports",
+      "label": "Sport acquatici",
+      "description": "Swimming, surfing, kayaking, diving and water sport equipment.",
+      "keywords": [
+        "swimming",
+        "surfing",
+        "kayak",
+        "diving",
+        "paddle",
+        "water sport"
+      ]
+    },
+    {
+      "route_id": "sport:sports_apparel",
+      "category": "sport",
+      "subcategory": "sports_apparel",
+      "label": "Abbigliamento sportivo",
+      "description": "Technical sports clothing, jerseys, compression wear and athletic footwear.",
+      "keywords": [
+        "sportswear",
+        "jersey",
+        "compression",
+        "athletic shirt",
+        "running shoe",
+        "sports clothing"
+      ]
+    },
+    {
+      "route_id": "sport:hydration_accessories",
+      "category": "sport",
+      "subcategory": "hydration_accessories",
+      "label": "Idratazione sportiva",
+      "description": "Sports bottles, hydration packs, bottle carriers and running flasks.",
+      "keywords": [
+        "water bottle",
+        "hydration pack",
+        "running flask",
+        "bottle carrier",
+        "sports bottle",
+        "hydration"
+      ]
+    },
+    {
+      "route_id": "sport:hunting_tactical",
+      "category": "sport",
+      "subcategory": "hunting_tactical",
+      "label": "Tattica e caccia",
+      "description": "Hunting, tactical, airsoft and protective outdoor equipment.",
+      "keywords": [
+        "hunting",
+        "tactical",
+        "airsoft",
+        "scabbard",
+        "scope mount",
+        "shooting"
+      ]
+    },
+    {
+      "route_id": "health:supplements",
+      "category": "health",
+      "subcategory": "supplements",
+      "label": "Integratori",
+      "description": "Vitamins, minerals, nutritional supplements and sports nutrition.",
+      "keywords": [
+        "vitamin",
+        "supplement",
+        "multivitamin",
+        "integratore",
+        "multivitaminico",
+        "mineral"
+      ]
+    },
+    {
+      "route_id": "health:medical_devices",
+      "category": "health",
+      "subcategory": "medical_devices",
+      "label": "Dispositivi medicali",
+      "description": "Home medical devices, monitors, thermometers and health measurement products.",
+      "keywords": [
+        "medical",
+        "monitor",
+        "thermometer",
+        "pressure",
+        "health device"
+      ]
+    },
+    {
+      "route_id": "health:personal_care",
+      "category": "health",
+      "subcategory": "personal_care",
+      "label": "Cura personale",
+      "description": "Daily personal hygiene, body care and health protection products.",
+      "keywords": [
+        "personal care",
+        "hygiene",
+        "body care",
+        "sanitary",
+        "protection"
+      ]
+    },
+    {
+      "route_id": "health:wellness_recovery",
+      "category": "health",
+      "subcategory": "wellness_recovery",
+      "label": "Benessere e recupero",
+      "description": "Wellness, massage, recovery, sleep and relaxation products.",
+      "keywords": [
+        "wellness",
+        "massage",
+        "recovery",
+        "sleep",
+        "relaxation"
+      ]
+    },
+    {
+      "route_id": "health:oral_care",
+      "category": "health",
+      "subcategory": "oral_care",
+      "label": "Igiene orale",
+      "description": "Toothbrushes, dental care, toothpaste and oral hygiene products.",
+      "keywords": [
+        "toothbrush",
+        "dental",
+        "toothpaste",
+        "oral",
+        "teeth"
+      ]
+    },
+    {
+      "route_id": "beauty:skincare",
+      "category": "beauty",
+      "subcategory": "skincare",
+      "label": "Skincare",
+      "description": "Face creams, moisturizers, serums, cleansers and skin care products.",
+      "keywords": [
+        "skin",
+        "cream",
+        "moisturizer",
+        "serum",
+        "cleanser",
+        "face"
+      ]
+    },
+    {
+      "route_id": "beauty:haircare",
+      "category": "beauty",
+      "subcategory": "haircare",
+      "label": "Cura dei capelli",
+      "description": "Shampoo, conditioner, hair masks, styling and hair care products.",
+      "keywords": [
+        "shampoo",
+        "conditioner",
+        "hair",
+        "styling",
+        "capelli"
+      ]
+    },
+    {
+      "route_id": "beauty:makeup",
+      "category": "beauty",
+      "subcategory": "makeup",
+      "label": "Make-up",
+      "description": "Cosmetics, concealer, foundation, lipstick, mascara and makeup products.",
+      "keywords": [
+        "makeup",
+        "concealer",
+        "foundation",
+        "lipstick",
+        "mascara",
+        "cosmetic",
+        "nail polish"
+      ]
+    },
+    {
+      "route_id": "beauty:fragrance",
+      "category": "beauty",
+      "subcategory": "fragrance",
+      "label": "Profumi",
+      "description": "Perfume, fragrance, eau de toilette and scented beauty products.",
+      "keywords": [
+        "perfume",
+        "fragrance",
+        "scent",
+        "eau de",
+        "profumo"
+      ]
+    },
+    {
+      "route_id": "beauty:grooming",
+      "category": "beauty",
+      "subcategory": "grooming",
+      "label": "Grooming",
+      "description": "Shaving, beard, grooming tools and beauty appliances.",
+      "keywords": [
+        "shaver",
+        "razor",
+        "beard",
+        "grooming",
+        "trimmer"
+      ]
+    },
+    {
+      "route_id": "beauty:nail_care",
+      "category": "beauty",
+      "subcategory": "nail_care",
+      "label": "Unghie e manicure",
+      "description": "Nail polish, manicure tools, artificial nails, gel and nail art products.",
+      "keywords": [
+        "nail polish",
+        "manicure",
+        "false nails",
+        "nail gel",
+        "nail art",
+        "acrylic nails"
+      ]
+    },
+    {
+      "route_id": "beauty:hair_extensions",
+      "category": "beauty",
+      "subcategory": "hair_extensions",
+      "label": "Extension e parrucche",
+      "description": "Hair extensions, wigs, braiding hair, twists and hair pieces.",
+      "keywords": [
+        "hair extension",
+        "wig",
+        "braiding hair",
+        "crochet hair",
+        "hair bundles",
+        "hair piece"
+      ]
+    },
+    {
+      "route_id": "beauty:bath_body",
+      "category": "beauty",
+      "subcategory": "bath_body",
+      "label": "Bagno e corpo",
+      "description": "Body wash, soap, body lotion, scrubs and bath care products.",
+      "keywords": [
+        "body wash",
+        "body lotion",
+        "soap",
+        "body scrub",
+        "bath",
+        "shower gel"
+      ]
+    },
+    {
+      "route_id": "beauty:beauty_tools",
+      "category": "beauty",
+      "subcategory": "beauty_tools",
+      "label": "Strumenti beauty",
+      "description": "Brushes, combs, eyelash curlers, applicators and beauty tools.",
+      "keywords": [
+        "beauty tool",
+        "hair brush",
+        "comb",
+        "eyelash curler",
+        "applicator",
+        "makeup brush"
+      ]
+    },
+    {
+      "route_id": "beauty:tanning",
+      "category": "beauty",
+      "subcategory": "tanning",
+      "label": "Abbronzatura",
+      "description": "Self-tanning lotions, bronzers, sunless tanning and after-sun products.",
+      "keywords": [
+        "self tanning",
+        "tanning lotion",
+        "bronzer",
+        "sunless tan",
+        "after sun",
+        "tan"
+      ]
+    },
+    {
+      "route_id": "automotive:sensors_electronics",
+      "category": "automotive",
+      "subcategory": "sensors_electronics",
+      "label": "Sensori ed elettronica",
+      "description": "Automotive sensors, diagnostic electronics, cameras and electrical components.",
+      "keywords": [
+        "sensor",
+        "oxygen",
+        "diagnostic",
+        "electronic",
+        "camera",
+        "dash cam"
+      ]
+    },
+    {
+      "route_id": "automotive:maintenance_tools",
+      "category": "automotive",
+      "subcategory": "maintenance_tools",
+      "label": "Manutenzione",
+      "description": "Car maintenance, repair tools, fluids, paint and workshop products.",
+      "keywords": [
+        "maintenance",
+        "repair",
+        "tool",
+        "paint",
+        "oil",
+        "cleaner"
+      ]
+    },
+    {
+      "route_id": "automotive:interior_accessories",
+      "category": "automotive",
+      "subcategory": "interior_accessories",
+      "label": "Accessori interni",
+      "description": "Car interior accessories, phone holders, mats, covers and organizers.",
+      "keywords": [
+        "interior",
+        "holder",
+        "mat",
+        "cover",
+        "organizer",
+        "seat"
+      ]
+    },
+    {
+      "route_id": "automotive:exterior_parts",
+      "category": "automotive",
+      "subcategory": "exterior_parts",
+      "label": "Ricambi esterni",
+      "description": "Exterior replacement parts, wipers, lights, clips and body accessories.",
+      "keywords": [
+        "wiper",
+        "exterior",
+        "light",
+        "clip",
+        "bumper",
+        "replacement"
+      ]
+    },
+    {
+      "route_id": "automotive:power_adapters",
+      "category": "automotive",
+      "subcategory": "power_adapters",
+      "label": "Alimentazione e adattatori",
+      "description": "Vehicle power adapters, chargers, plugs, batteries and electrical connectors.",
+      "keywords": [
+        "power",
+        "adapter",
+        "charger",
+        "plug",
+        "battery",
+        "connector"
+      ]
+    },
+    {
+      "route_id": "automotive:lighting",
+      "category": "automotive",
+      "subcategory": "lighting",
+      "label": "Illuminazione auto",
+      "description": "Headlights, LED light bars, fog lights, bulbs and automotive lighting.",
+      "keywords": [
+        "headlight",
+        "led light bar",
+        "fog light",
+        "car bulb",
+        "tail light",
+        "driving light"
+      ]
+    },
+    {
+      "route_id": "automotive:engine_parts",
+      "category": "automotive",
+      "subcategory": "engine_parts",
+      "label": "Motore e filtri",
+      "description": "Engine replacement parts, oil filters, valves, fuel and exhaust components.",
+      "keywords": [
+        "engine",
+        "oil filter",
+        "valve",
+        "fuel",
+        "exhaust",
+        "intake"
+      ]
+    },
+    {
+      "route_id": "automotive:tires_wheels",
+      "category": "automotive",
+      "subcategory": "tires_wheels",
+      "label": "Pneumatici e ruote",
+      "description": "Tires, wheels, wheel spacers, valves and tire maintenance accessories.",
+      "keywords": [
+        "tire",
+        "wheel",
+        "rim",
+        "wheel spacer",
+        "tire valve",
+        "hub"
+      ]
+    },
+    {
+      "route_id": "automotive:motorcycle",
+      "category": "automotive",
+      "subcategory": "motorcycle",
+      "label": "Moto",
+      "description": "Motorcycle helmets, riding protection, bike parts and motorbike accessories.",
+      "keywords": [
+        "motorcycle",
+        "motorbike",
+        "motocross",
+        "helmet",
+        "riding",
+        "bike helmet"
+      ]
+    },
+    {
+      "route_id": "automotive:car_care",
+      "category": "automotive",
+      "subcategory": "car_care",
+      "label": "Cura dell'auto",
+      "description": "Car cleaning, detailing, wax, polish and vehicle protection products.",
+      "keywords": [
+        "car wash",
+        "detailing",
+        "car wax",
+        "polish",
+        "car cleaner",
+        "vehicle care"
+      ]
+    },
+    {
+      "route_id": "entertainment:video_games",
+      "category": "entertainment",
+      "subcategory": "video_games",
+      "label": "Videogiochi",
+      "description": "Video games for PC, PlayStation, Xbox and Nintendo consoles.",
+      "keywords": [
+        "game",
+        "xbox",
+        "playstation",
+        "nintendo",
+        "pc dvd",
+        "videogame"
+      ]
+    },
+    {
+      "route_id": "entertainment:consoles_accessories",
+      "category": "entertainment",
+      "subcategory": "consoles_accessories",
+      "label": "Console e accessori",
+      "description": "Game consoles, controllers, gaming accessories and console hardware.",
+      "keywords": [
+        "console",
+        "controller",
+        "gamepad",
+        "gaming accessory",
+        "switch"
+      ]
+    },
+    {
+      "route_id": "entertainment:movies_tv",
+      "category": "entertainment",
+      "subcategory": "movies_tv",
+      "label": "Film e TV",
+      "description": "Movies, television series, DVD, Blu-ray and home video entertainment.",
+      "keywords": [
+        "movie",
+        "film",
+        "dvd",
+        "blu-ray",
+        "television",
+        "series"
+      ]
+    },
+    {
+      "route_id": "entertainment:music_audio",
+      "category": "entertainment",
+      "subcategory": "music_audio",
+      "label": "Musica",
+      "description": "Music albums, instruments, audio entertainment and musical accessories.",
+      "keywords": [
+        "music",
+        "album",
+        "instrument",
+        "guitar",
+        "musical"
+      ]
+    },
+    {
+      "route_id": "entertainment:books_hobbies",
+      "category": "entertainment",
+      "subcategory": "books_hobbies",
+      "label": "Libri e hobby",
+      "description": "Books, board games, collectibles, creative hobbies and leisure products.",
+      "keywords": [
+        "book",
+        "board game",
+        "collectible",
+        "hobby",
+        "puzzle"
+      ]
+    },
+    {
+      "route_id": "entertainment:nintendo",
+      "category": "entertainment",
+      "subcategory": "nintendo",
+      "label": "Nintendo",
+      "description": "Nintendo Switch, Wii, DS games, consoles, Joy-Con and Nintendo accessories.",
+      "keywords": [
+        "nintendo",
+        "switch",
+        "joy-con",
+        "wii",
+        "gamecube",
+        "nintendo ds"
+      ]
+    },
+    {
+      "route_id": "entertainment:playstation",
+      "category": "entertainment",
+      "subcategory": "playstation",
+      "label": "PlayStation",
+      "description": "PlayStation games, PS5, PS4, PS3, PSP, consoles and accessories.",
+      "keywords": [
+        "playstation",
+        "ps5",
+        "ps4",
+        "ps3",
+        "psp",
+        "dualsense"
+      ]
+    },
+    {
+      "route_id": "entertainment:xbox",
+      "category": "entertainment",
+      "subcategory": "xbox",
+      "label": "Xbox",
+      "description": "Xbox games, Xbox Series, Xbox One, Xbox 360, consoles and controllers.",
+      "keywords": [
+        "xbox",
+        "xbox one",
+        "xbox 360",
+        "xbox series",
+        "microsoft console"
+      ]
+    },
+    {
+      "route_id": "entertainment:pc_gaming",
+      "category": "entertainment",
+      "subcategory": "pc_gaming",
+      "label": "PC gaming",
+      "description": "PC games, gaming keyboards, gaming mice and computer gaming accessories.",
+      "keywords": [
+        "pc game",
+        "pc dvd",
+        "gaming keyboard",
+        "gaming mouse",
+        "computer game",
+        "steam"
+      ]
+    },
+    {
+      "route_id": "entertainment:gaming_audio",
+      "category": "entertainment",
+      "subcategory": "gaming_audio",
+      "label": "Audio gaming",
+      "description": "Gaming headsets, microphones and audio accessories for consoles and PC.",
+      "keywords": [
+        "gaming headset",
+        "gaming headphones",
+        "console headset",
+        "gaming microphone",
+        "gamer headphone"
+      ]
+    },
+    {
+      "route_id": "food:beverages",
+      "category": "food",
+      "subcategory": "beverages",
+      "label": "Bevande",
+      "description": "Soft drinks, juices, water, beverage mixes and refreshing drinks.",
+      "keywords": [
+        "drink",
+        "beverage",
+        "juice",
+        "water",
+        "lemonade",
+        "mix"
+      ]
+    },
+    {
+      "route_id": "food:snacks_sweets",
+      "category": "food",
+      "subcategory": "snacks_sweets",
+      "label": "Snack e dolci",
+      "description": "Snacks, sweets, candy, chocolate, cookies and quick food products.",
+      "keywords": [
+        "snack",
+        "candy",
+        "chocolate",
+        "cookie",
+        "sweet"
+      ]
+    },
+    {
+      "route_id": "food:cooking_ingredients",
+      "category": "food",
+      "subcategory": "cooking_ingredients",
+      "label": "Ingredienti",
+      "description": "Cooking ingredients, sauces, spices, baking and pantry products.",
+      "keywords": [
+        "ingredient",
+        "sauce",
+        "spice",
+        "baking",
+        "cooking",
+        "pantry"
+      ]
+    },
+    {
+      "route_id": "food:healthy_food",
+      "category": "food",
+      "subcategory": "healthy_food",
+      "label": "Alimentazione salutare",
+      "description": "Healthy, organic, keto, low calorie and nutritional food products.",
+      "keywords": [
+        "healthy",
+        "organic",
+        "keto",
+        "calorie",
+        "diet",
+        "protein"
+      ]
+    },
+    {
+      "route_id": "food:coffee_tea",
+      "category": "food",
+      "subcategory": "coffee_tea",
+      "label": "Caffè e tè",
+      "description": "Coffee, tea, pods, beans, infusions and hot beverage products.",
+      "keywords": [
+        "coffee",
+        "tea",
+        "pod",
+        "bean",
+        "keurig",
+        "infusion"
+      ]
+    },
+    {
+      "route_id": "food:sauces_condiments",
+      "category": "food",
+      "subcategory": "sauces_condiments",
+      "label": "Salse e condimenti",
+      "description": "Sauces, dressings, condiments, pickles and savory flavorings.",
+      "keywords": [
+        "sauce",
+        "dressing",
+        "condiment",
+        "pickle",
+        "mustard",
+        "mayonnaise"
+      ]
+    },
+    {
+      "route_id": "food:baking_sweeteners",
+      "category": "food",
+      "subcategory": "baking_sweeteners",
+      "label": "Dolcificanti e pasticceria",
+      "description": "Sugar, sweeteners, baking mixes, cocoa, extracts and dessert ingredients.",
+      "keywords": [
+        "sweetener",
+        "sugar",
+        "baking mix",
+        "cocoa powder",
+        "vanilla extract",
+        "dessert"
+      ]
+    },
+    {
+      "route_id": "food:breakfast",
+      "category": "food",
+      "subcategory": "breakfast",
+      "label": "Colazione",
+      "description": "Cereal, granola, breakfast bars, spreads and morning food products.",
+      "keywords": [
+        "breakfast",
+        "cereal",
+        "granola",
+        "oatmeal",
+        "breakfast bar",
+        "spread"
+      ]
+    },
+    {
+      "route_id": "food:organic_special_diet",
+      "category": "food",
+      "subcategory": "organic_special_diet",
+      "label": "Bio e diete speciali",
+      "description": "Organic, vegan, gluten-free, keto and allergy-friendly food products.",
+      "keywords": [
+        "organic",
+        "vegan",
+        "gluten free",
+        "keto",
+        "allergy friendly",
+        "paleo"
+      ]
+    },
+    {
+      "route_id": "food:pantry_staples",
+      "category": "food",
+      "subcategory": "pantry_staples",
+      "label": "Dispensa",
+      "description": "Pasta, rice, canned foods, grains and everyday pantry staples.",
+      "keywords": [
+        "pasta",
+        "rice",
+        "canned",
+        "grain",
+        "pantry",
+        "beans"
+      ]
+    }
+  ]
+}

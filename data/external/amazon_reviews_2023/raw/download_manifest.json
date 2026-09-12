@@ -1,0 +1,114 @@
+{
+  "dataset": "Amazon Reviews 2023",
+  "repository": "McAuley-Lab/Amazon-Reviews-2023",
+  "variant": "official rating-only 5-core before splitting",
+  "source": "https://amazon-reviews-2023.github.io/data_processing/5core.html",
+  "schema": [
+    "user_id",
+    "parent_asin",
+    "rating",
+    "timestamp"
+  ],
+  "category_mapping": {
+    "Sports_and_Outdoors": "sport",
+    "Electronics": "technology",
+    "Grocery_and_Gourmet_Food": "food",
+    "Automotive": "automotive",
+    "Video_Games": "entertainment",
+    "Beauty_and_Personal_Care": "beauty"
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Sports_and_Outdoors.csv",
+      "bytes": 201385322,
+      "ratings": 3472020,
+      "sha256": "572b2046ec1c67f9b9d041fae36256e20da6785e0e79fc688d7a81b11667b3e8",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Sports_and_Outdoors",
+      "target_category": "sport"
+    },
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Electronics.csv",
+      "bytes": 897479537,
+      "ratings": 15473536,
+      "sha256": "70bc096a7c908c90b1da5b8ab9d880f0ed9590fb1b523d10374b977cd1996257",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Electronics",
+      "target_category": "technology"
+    },
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Grocery_and_Gourmet_Food.csv",
+      "bytes": 229036007,
+      "ratings": 3948741,
+      "sha256": "193ad9f17377666565dae8f5500e1355ca5182534557798e0bf024aa2b991595",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Grocery_and_Gourmet_Food",
+      "target_category": "food"
+    },
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Automotive.csv",
+      "bytes": 352192627,
+      "ratings": 6072233,
+      "sha256": "6298cee0157f7c2a0b96d3e3d9895968be49a118eeeac0a4312f3dc070631a06",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Automotive",
+      "target_category": "automotive"
+    },
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Video_Games.csv",
+      "bytes": 47244051,
+      "ratings": 814586,
+      "sha256": "2fb8fd6fb8b93a1a555e1aa4d46e3327e2bf345e9fb02a3bea184a9bce2ba4fa",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Video_Games",
+      "target_category": "entertainment"
+    },
+    {
+      "path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\external\\amazon_reviews_2023\\raw\\hf_repo\\benchmark\\5core\\rating_only\\Beauty_and_Personal_Care.csv",
+      "bytes": 384249280,
+      "ratings": 6624441,
+      "sha256": "14a2bacd6b4e18521ba45705d0a0e672ea82d2878fff2c8897ec8056c24cd6c1",
+      "header": [
+        "user_id",
+        "parent_asin",
+        "rating",
+        "timestamp"
+      ],
+      "first_row_valid": true,
+      "source_category": "Beauty_and_Personal_Care",
+      "target_category": "beauty"
+    }
+  ],
+  "total_bytes": 2111586824,
+  "total_ratings": 36405557
+}

@@ -1,0 +1,3839 @@
+{
+  "batch_id": "20260911T105906911673Z",
+  "type": "simulated_demo_ratings",
+  "not_for_training": true,
+  "user_id": 1,
+  "username": "mirkoA",
+  "database": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\data\\runtime\\sii_recommender.db",
+  "created_at": "2026-09-11T10:59:06.911673+00:00",
+  "model_sha256": "f1cae422b320c11b9bab0b8449dbd2bb93b95d5da14bb5d656c5826fe92b1e11",
+  "threshold": 0.725,
+  "apply_requested": true,
+  "status": "committed",
+  "before_ratings": [
+    {
+      "item_id": "B00002SWBG",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00005NZ1G",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:24:57.167368+00:00"
+    },
+    {
+      "item_id": "B000B8N3BY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000BSKO84",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000C1MY1A",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000C1UEWG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000E9VKUQ",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000EDRQCS",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000ODQFYS",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B000P6USJ2",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0013FZU7O",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00142MD62",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:00:21.437681+00:00"
+    },
+    {
+      "item_id": "B00168QWV6",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0016KH254",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B001EHD9N8",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:32.263221+00:00"
+    },
+    {
+      "item_id": "B001ELJDWU",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B001EYUXL2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B001F8188Y",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:40:34.573764+00:00"
+    },
+    {
+      "item_id": "B001F8O4US",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B001G60LBK",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B001NZ1ZDW",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0021G9ZIE",
+      "rating": 3,
+      "updated_at": "2026-09-11T09:55:14.390926+00:00"
+    },
+    {
+      "item_id": "B0027TUK7A",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B002H0OWLE",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B002I092MM",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:28:05.535947+00:00"
+    },
+    {
+      "item_id": "B002I0K3PM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:27:22.716917+00:00"
+    },
+    {
+      "item_id": "B002K2OHZU",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B002VKVZ1A",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:50:06.016853+00:00"
+    },
+    {
+      "item_id": "B002ZQ3K2W",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00363V3M2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:47:49.753911+00:00"
+    },
+    {
+      "item_id": "B003LW4LJK",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:38:19.065261+00:00"
+    },
+    {
+      "item_id": "B003NX6U4G",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B003O680RM",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B003O6E620",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00434J74Y",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0044A3QMG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B004CHZKH0",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B004RMK57U",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:26:39.801952+00:00"
+    },
+    {
+      "item_id": "B004U5U1BE",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B005669IE2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:02:01.343739+00:00"
+    },
+    {
+      "item_id": "B005ADORGK",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:11.225722+00:00"
+    },
+    {
+      "item_id": "B005HFAY22",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B005OJ4N6E",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:47:58.164467+00:00"
+    },
+    {
+      "item_id": "B0062UOBW0",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B006UCU9NA",
+      "rating": 2,
+      "updated_at": "2026-09-11T09:55:25.026396+00:00"
+    },
+    {
+      "item_id": "B007R4X3AG",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0086VPUHI",
+      "rating": 4,
+      "updated_at": "2026-09-07T16:24:23.446312+00:00"
+    },
+    {
+      "item_id": "B009KZUXNK",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B009Y698A4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00AKIPBNS",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:56.065523+00:00"
+    },
+    {
+      "item_id": "B00BMJ7IO4",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00CA7FPM4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00D3T6KMW",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00DBYJ616",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:02:13.005501+00:00"
+    },
+    {
+      "item_id": "B00DSPS2UY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00E362W9O",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:58.666996+00:00"
+    },
+    {
+      "item_id": "B00FA1CLEW",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:25.514874+00:00"
+    },
+    {
+      "item_id": "B00HM1XPN4",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:25:50.351211+00:00"
+    },
+    {
+      "item_id": "B00HRW5MGG",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:01:39.961621+00:00"
+    },
+    {
+      "item_id": "B00HZ2DOO0",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:50.989169+00:00"
+    },
+    {
+      "item_id": "B00J36JQP2",
+      "rating": 2,
+      "updated_at": "2026-09-11T09:54:57.316981+00:00"
+    },
+    {
+      "item_id": "B00K6DMPBI",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:31.169643+00:00"
+    },
+    {
+      "item_id": "B00LJPKRW6",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00LZL83M0",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00NETKFJU",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:48.760328+00:00"
+    },
+    {
+      "item_id": "B00NEU44D2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00O0ADT5O",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:25:00.776927+00:00"
+    },
+    {
+      "item_id": "B00PDSME8K",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00QBUPG4S",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00SPI1B2K",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:10.974348+00:00"
+    },
+    {
+      "item_id": "B00TAA3ZE4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00UB7A2OG",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00UK3X3L0",
+      "rating": 5,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00XIP9XKC",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B00XKTVCW8",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:48:24.129004+00:00"
+    },
+    {
+      "item_id": "B00XLGKT10",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:24.503507+00:00"
+    },
+    {
+      "item_id": "B00ZSDTIGG",
+      "rating": 5,
+      "updated_at": "2026-09-11T09:54:47.177662+00:00"
+    },
+    {
+      "item_id": "B010KYDNDG",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:40:22.429796+00:00"
+    },
+    {
+      "item_id": "B011VRDFAM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B013W8LQ7C",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B016A21ZDW",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B017XKLYFE",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:48.681787+00:00"
+    },
+    {
+      "item_id": "B0193VUOLQ",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B019H0RHE0",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:01:45.561386+00:00"
+    },
+    {
+      "item_id": "B019K0CV66",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01AFRASPY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01BHMS88A",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:49:32.766761+00:00"
+    },
+    {
+      "item_id": "B01BNTP2BS",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:48:56.877380+00:00"
+    },
+    {
+      "item_id": "B01BXYFJJS",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01C2HD24Y",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:24:43.375014+00:00"
+    },
+    {
+      "item_id": "B01CJNHEEK",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01E9SNNGG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:27:26.900042+00:00"
+    },
+    {
+      "item_id": "B01EY96W72",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:02:06.506976+00:00"
+    },
+    {
+      "item_id": "B01F45DXW2",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:34.683487+00:00"
+    },
+    {
+      "item_id": "B01FJSQ5U6",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01G31X5H4",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:26:15.024463+00:00"
+    },
+    {
+      "item_id": "B01GRY9VIY",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:38:14.184055+00:00"
+    },
+    {
+      "item_id": "B01H4JOSEI",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:21.336526+00:00"
+    },
+    {
+      "item_id": "B01H5T2V9G",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01H5W6K9K",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01HBUDQG6",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01HEG2208",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01HTKX2W6",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:20.430448+00:00"
+    },
+    {
+      "item_id": "B01I25Z5F4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:27:13.013596+00:00"
+    },
+    {
+      "item_id": "B01K9NXW66",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01LG04EBI",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01LXZTQB1",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01MA5B7XN",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01MRU6L09",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01N3Q5HZ9",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B01N5OLCK4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:53.861085+00:00"
+    },
+    {
+      "item_id": "B06XSZJ16N",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B06Y2GDXMC",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B071JB97FH",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B073XGT6MW",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0747LF53N",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B074QPNH9L",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0756ZWKW5",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:02:16.662044+00:00"
+    },
+    {
+      "item_id": "B075NB5DM6",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0768QPPZ9",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B076TPYHJP",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07799WY99",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B077FX8NF2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B077MJRJDY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:26.523780+00:00"
+    },
+    {
+      "item_id": "B077T6QC9Q",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B077TNGR8H",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0785QT1MZ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B078Y2Q37T",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07BC6CNYM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07BHXPYPV",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:24:39.519706+00:00"
+    },
+    {
+      "item_id": "B07BSVLHYD",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:27:35.303078+00:00"
+    },
+    {
+      "item_id": "B07BT1WB9G",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07BZP7HML",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07C2CS7H5",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07C5WBKWF",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:49:27.183881+00:00"
+    },
+    {
+      "item_id": "B07C7D1XVK",
+      "rating": 5,
+      "updated_at": "2026-09-11T09:54:42.235943+00:00"
+    },
+    {
+      "item_id": "B07CP7PGKB",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07CRN593Y",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:26.630924+00:00"
+    },
+    {
+      "item_id": "B07DBYS7DG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:33.754096+00:00"
+    },
+    {
+      "item_id": "B07DDJYBSW",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:38:07.950257+00:00"
+    },
+    {
+      "item_id": "B07DXMDV9F",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07DZTLLDD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07FNBYS5K",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:48:49.665992+00:00"
+    },
+    {
+      "item_id": "B07G317NY7",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07G8S96F8",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:56.694309+00:00"
+    },
+    {
+      "item_id": "B07GCK667G",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07GJXF562",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07H3MR64X",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07HSW7J7C",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07HY24YBR",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:27:59.111027+00:00"
+    },
+    {
+      "item_id": "B07JMKLPP6",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07KFCD9V5",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:40:12.908749+00:00"
+    },
+    {
+      "item_id": "B07KPZVVY2",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07KRWJCQW",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:03.391362+00:00"
+    },
+    {
+      "item_id": "B07KXQS738",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07L5RF5CW",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:40.049532+00:00"
+    },
+    {
+      "item_id": "B07L9HTGBF",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07LBBX1X7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07LCZ5MZS",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07LD8DP7Y",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07MFCVL28",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07MTW4X2N",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07N4PCYTD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:17.179771+00:00"
+    },
+    {
+      "item_id": "B07NLJ9Q57",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:38:00.036546+00:00"
+    },
+    {
+      "item_id": "B07NW72QY9",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:01:11.612198+00:00"
+    },
+    {
+      "item_id": "B07P9MN9S2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07PQBGQTB",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07Q9DQ2Z2",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07QHVHN29",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:26:55.725471+00:00"
+    },
+    {
+      "item_id": "B07RMRN4C4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07RTYW3MZ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07RYNFR2B",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:27:18.690441+00:00"
+    },
+    {
+      "item_id": "B07S19NH28",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07S1YCPCJ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:46.510875+00:00"
+    },
+    {
+      "item_id": "B07S67X3DZ",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07S764D9V",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:51.583986+00:00"
+    },
+    {
+      "item_id": "B07SHD24G5",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07SQRZZ44",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07STWQ38X",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:24:34.092393+00:00"
+    },
+    {
+      "item_id": "B07TQLK6SH",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:47:54.743730+00:00"
+    },
+    {
+      "item_id": "B07TVH53G1",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07V3T7WF1",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:48:53.646024+00:00"
+    },
+    {
+      "item_id": "B07V5PZKXM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07V5WR9RM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:00:35.778983+00:00"
+    },
+    {
+      "item_id": "B07VTGMNNJ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07WJ1FSL1",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07WP65XLW",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:56.333237+00:00"
+    },
+    {
+      "item_id": "B07X84RQMR",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07XJZ5X8V",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07XVVSL6M",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07Y11DYJ1",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:39.317671+00:00"
+    },
+    {
+      "item_id": "B07YFFFPCZ",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07YJMF7N3",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B07ZSDK651",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:24:31.651787+00:00"
+    },
+    {
+      "item_id": "B07ZV51P9H",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B081625TSZ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0819DYM8Q",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B081DQ1HSX",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B081J3BB63",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:40:18.062565+00:00"
+    },
+    {
+      "item_id": "B081R3C6KP",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08224F54Q",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:50:00.359907+00:00"
+    },
+    {
+      "item_id": "B0824V5C37",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B082J8LWVT",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B082NMKX7K",
+      "rating": 5,
+      "updated_at": "2026-09-11T09:55:35.647072+00:00"
+    },
+    {
+      "item_id": "B08345MZBW",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B083STHTMY",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B084H1D9R7",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B087QRXT41",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B087SHFL9B",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:35.214092+00:00"
+    },
+    {
+      "item_id": "B088C3KRH3",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:02:03.551141+00:00"
+    },
+    {
+      "item_id": "B089CW82ZR",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B089P358V2",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B089Q2NW99",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08BKCKQHT",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08BWN7F7Q",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08G8K43Q7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08GL577W7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08HK167QV",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08JX662Y7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08JZ6VJBV",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08K33F8Q8",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08KD59WLQ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08L5PY29Q",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08L6L6KQL",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:57:18.630474+00:00"
+    },
+    {
+      "item_id": "B08L7P6155",
+      "rating": 5,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08LKG6CWL",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08LTZQKYJ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08MJ3DQLQ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08NTXB3Y9",
+      "rating": 5,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08SCJFVZ4",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08TJ3JC8Y",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:28.536634+00:00"
+    },
+    {
+      "item_id": "B08V31HFVJ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08VF6J3Q9",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08XQK4ZP9",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:25:00.719692+00:00"
+    },
+    {
+      "item_id": "B08XXBBJNC",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08Y8XW37R",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:26:08.802146+00:00"
+    },
+    {
+      "item_id": "B08YXBGS4L",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08ZDPZG8G",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B08ZJSN4ZM",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:40:27.110810+00:00"
+    },
+    {
+      "item_id": "B08ZS2GH3Q",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:23.283772+00:00"
+    },
+    {
+      "item_id": "B0928M36LR",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:48:02.068041+00:00"
+    },
+    {
+      "item_id": "B093C6DW8H",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B094PYHLSJ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B095WDDH4N",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09834BS9R",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B098TX4RMD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B098ZMDTR4",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09B5DHQZC",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:02:19.617089+00:00"
+    },
+    {
+      "item_id": "B09B8VJ2XD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09BC4JFHL",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:28:02.845005+00:00"
+    },
+    {
+      "item_id": "B09C1PZPND",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:40.769053+00:00"
+    },
+    {
+      "item_id": "B09CDNM3VW",
+      "rating": 4,
+      "updated_at": "2026-09-07T16:28:09.176164+00:00"
+    },
+    {
+      "item_id": "B09CDTZ9BD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:01.864176+00:00"
+    },
+    {
+      "item_id": "B09CH8W31W",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:24:54.693437+00:00"
+    },
+    {
+      "item_id": "B09F9L5K9D",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09FLS28VF",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09G1YFP5D",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09G49LTV8",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:23.351842+00:00"
+    },
+    {
+      "item_id": "B09GX9QQXX",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09H21JL3X",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09HCP37PR",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:36:15.121708+00:00"
+    },
+    {
+      "item_id": "B09HZLFF8L",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09J92H67M",
+      "rating": 5,
+      "updated_at": "2026-09-11T09:55:30.825198+00:00"
+    },
+    {
+      "item_id": "B09JL7VKXB",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09JM3XC77",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09JT294JC",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09KC69RSH",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:26:36.362323+00:00"
+    },
+    {
+      "item_id": "B09KX5GC65",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:24:40.376271+00:00"
+    },
+    {
+      "item_id": "B09L13KXT3",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:36.215010+00:00"
+    },
+    {
+      "item_id": "B09LHQ8879",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09LRQDMHN",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09NGQS2NK",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09P2B6VSS",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09PNGCB94",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:28.715697+00:00"
+    },
+    {
+      "item_id": "B09PSVCKXS",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:24:43.485833+00:00"
+    },
+    {
+      "item_id": "B09Q3XL6S9",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:31.867422+00:00"
+    },
+    {
+      "item_id": "B09Q4RTSLX",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09QD7MVDG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09SHNCNLL",
+      "rating": 2,
+      "updated_at": "2026-09-11T09:55:20.239084+00:00"
+    },
+    {
+      "item_id": "B09SNT1XD1",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09SS1NK1B",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:25:22.170256+00:00"
+    },
+    {
+      "item_id": "B09SSMLJJR",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:38:02.928804+00:00"
+    },
+    {
+      "item_id": "B09T371VK5",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:27:06.918502+00:00"
+    },
+    {
+      "item_id": "B09V71GV98",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09V8D73Q3",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:58:01.870806+00:00"
+    },
+    {
+      "item_id": "B09VVBJ426",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:24:47.107727+00:00"
+    },
+    {
+      "item_id": "B09WN1R8Y7",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09XDVNGDF",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09XPPVSCD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09XV43K48",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09Y8F819V",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09Y8GDTNR",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09YKYGG26",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:26:30.937708+00:00"
+    },
+    {
+      "item_id": "B09YT7LYPC",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09YZ7HRDC",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:53.896831+00:00"
+    },
+    {
+      "item_id": "B09ZKPGPDT",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:12.316296+00:00"
+    },
+    {
+      "item_id": "B09ZQDFFCY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B09ZXKY3TQ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B15374TC",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B15BWY1Z",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B1LRGRW1",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B1TDBLHP",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B1VJZQXN",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:38:24.025100+00:00"
+    },
+    {
+      "item_id": "B0B1YBHS7T",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:26:20.346519+00:00"
+    },
+    {
+      "item_id": "B0B25S4KTN",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:40:30.545895+00:00"
+    },
+    {
+      "item_id": "B0B298W9PJ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B2J3ZZJ4",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B2WJ67JX",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B2ZFSDDX",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B319JF29",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:25:59.334926+00:00"
+    },
+    {
+      "item_id": "B0B31CBNKL",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B35DJNCF",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B4BSN178",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B4S3ZX1F",
+      "rating": 3,
+      "updated_at": "2026-09-11T09:55:08.451431+00:00"
+    },
+    {
+      "item_id": "B0B4SPVK2J",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B5CFN33J",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:42.919482+00:00"
+    },
+    {
+      "item_id": "B0B5GLCRF4",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B5JNVWJP",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B5SVQH66",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:48:08.176024+00:00"
+    },
+    {
+      "item_id": "B0B6QVGZ4X",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:24:57.227717+00:00"
+    },
+    {
+      "item_id": "B0B752NSBC",
+      "rating": 5,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B76N5Z2Y",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B79WK8GN",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:27:39.363488+00:00"
+    },
+    {
+      "item_id": "B0B7PBVC2R",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:32.464026+00:00"
+    },
+    {
+      "item_id": "B0B7R599JJ",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:01:48.547893+00:00"
+    },
+    {
+      "item_id": "B0B8CD25WH",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B8S6VW15",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B97KFYTR",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B9GH8Y5W",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B9JRNVXJ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0B9KL86JJ",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:57:44.686363+00:00"
+    },
+    {
+      "item_id": "B0B9MZ7G6P",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BBBWR2H6",
+      "rating": 3,
+      "updated_at": "2026-09-07T16:26:09.704238+00:00"
+    },
+    {
+      "item_id": "B0BBGSD6R7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:16.968065+00:00"
+    },
+    {
+      "item_id": "B0BCNFFND4",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:48:45.311387+00:00"
+    },
+    {
+      "item_id": "B0BFR3QPWR",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BFZ11JV7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BG2RHLG1",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:00:52.496772+00:00"
+    },
+    {
+      "item_id": "B0BG8W4FV8",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:13.746052+00:00"
+    },
+    {
+      "item_id": "B0BGWS2HZZ",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BHDKYXW7",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BJCQ3VLD",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BJKKN8GG",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BLF8B33M",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:17.551060+00:00"
+    },
+    {
+      "item_id": "B0BMQJYLQV",
+      "rating": 4,
+      "updated_at": "2026-09-07T16:24:46.934053+00:00"
+    },
+    {
+      "item_id": "B0BN3Y8JYT",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BN9T3RZF",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BNK168DK",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:36.737973+00:00"
+    },
+    {
+      "item_id": "B0BNLVLWG6",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BNWT6HND",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BQQFPVH7",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BQTKVGS8",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BR9NC932",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BRKYQSR5",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BRQDRVHB",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BS4CNBDQ",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:26:49.925007+00:00"
+    },
+    {
+      "item_id": "B0BSGLTF72",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BSKYMN1P",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BSS7QMC9",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:16.111643+00:00"
+    },
+    {
+      "item_id": "B0BT11575D",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BT1R3MGQ",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:57:15.784491+00:00"
+    },
+    {
+      "item_id": "B0BVLPGS2Z",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:24:50.465334+00:00"
+    },
+    {
+      "item_id": "B0BW4HHFX2",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:27.206704+00:00"
+    },
+    {
+      "item_id": "B0BWS8V1DR",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BXTB1F27",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BY2HGNPY",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BYQQNH4P",
+      "rating": 1,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0BZ7NZ1KP",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:59.784892+00:00"
+    },
+    {
+      "item_id": "B0BZFWMYSQ",
+      "rating": 5,
+      "updated_at": "2026-09-11T09:55:02.184630+00:00"
+    },
+    {
+      "item_id": "B0C1B3Z49Y",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C1HG2TN9",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C1THXD34",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:40:03.646619+00:00"
+    },
+    {
+      "item_id": "B0C2X9WXPR",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C31VMPGY",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C3HRBLGB",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C3PV7YFK",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C3Y5S1KG",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:49:41.702639+00:00"
+    },
+    {
+      "item_id": "B0C4114MZL",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:25:15.202851+00:00"
+    },
+    {
+      "item_id": "B0C49HDGBZ",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C49KQRX4",
+      "rating": 4,
+      "updated_at": "2026-09-07T17:26:51.171652+00:00"
+    },
+    {
+      "item_id": "B0C4CDPJ2C",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:00:38.266910+00:00"
+    },
+    {
+      "item_id": "B0C4HD8GDN",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:26:55.506917+00:00"
+    },
+    {
+      "item_id": "B0C58CL99Q",
+      "rating": 2,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    },
+    {
+      "item_id": "B0C5NHZN68",
+      "rating": 2,
+      "updated_at": "2026-09-07T16:27:42.363505+00:00"
+    },
+    {
+      "item_id": "B0C5Z9C79Y",
+      "rating": 2,
+      "updated_at": "2026-09-11T09:54:53.024847+00:00"
+    },
+    {
+      "item_id": "B0C65WZ4C6",
+      "rating": 3,
+      "updated_at": "2026-09-07T17:59:11.427914+00:00"
+    }
+  ],
+  "added_ratings": [
+    {
+      "item_id": "B00YMSOCS2",
+      "title": "MaximalPower Replacement Li-ion Battery For Canon EOS 5D 40D 20D 30D 10D - Non-OEM Fully Decoded Batt for Digital Rebel…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C65CSHY3",
+      "title": "TECJOE 2 Pack 10 Inch LCD Writing Tablet for Kids, Colorful Doodle Board, Electronic Drawing Tablet Drawing Pads for 3-…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0018YDKB8",
+      "title": "Legend of Spyro: Dawn of the Dragon - PlayStation 2",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00U5ZT1UA",
+      "title": "PROSCAN Under Cabinet Clock Radio, Music System with Bluetooth Streaming and FM Radio",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07CPGCR9D",
+      "title": "Gloomy Pug for New Nintendo 3DS XL Skin Vinyl Decal Stickers",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07KMFD6RQ",
+      "title": "Snugg iPad Air 5th Generation Case Case/iPad Air 4th Generation Case/iPad Pro 11 Case - Leather Case with Stand, Magnet…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B3TDGMX5",
+      "title": "Boniyee Laptop Backpack for Men - Travel Backpack with USB Charging Port for Daily Commutes and Travel -College Backpac…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08FXKSQDP",
+      "title": "Sakuna: of Rice and Ruin - Nintendo Switch",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09V7VC1LB",
+      "title": "SOOPII 100W 6.6ft USB C to USB C Cable Fast Charge, Nylon Braided Type-C Cable with LED Display for lPad Air/lPad Pro,…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUUWO",
+      "title": "Nintendo DS: Mario Kart Bundle - Electric Blue",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B082YB9888",
+      "title": "Amazon Basics ABS USB-A to Lightning Cable Cord, MFi Certified Charger for Apple iPhone, iPad, Black, 1-Ft",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B3X5M3RY",
+      "title": "Impeto RCA to 3.5mm Cable 10ft/3m, 6N OCC Aux to RCA Headphone Male to Male Jack Adapter Cotton Braided 1/8 to RCA Audi…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUXC6",
+      "title": "Shellshock 2: Blood Trails - Xbox 360",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00K26PCF0",
+      "title": "ChargerCity Rigid GripLock Dashboard Windshield Suction GPS Mount for Garmin Nuvi Drive DriveSmart 51 52 54 55 56 57 58…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C5K4M7WJ",
+      "title": "HyperX Cloud II Wireless - Gaming Headset for PC, PS4/PS5, Nintendo Switch, Long Lasting Battery Up to 30 Hours, 7.1 Su…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07YQQ62Z1",
+      "title": "be quiet! Shadow Wings 2 140mm PWM White, BL091, Cooling Fan",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08HV6K6PB",
+      "title": "Ethernet Cable 3 Ft 2 Pack Supports Cat 8 / Cat 7 Standard Black Flat Gigabit High Speed Gigabit Shielded RJ45 LAN Cable",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B8N2ZXX4",
+      "title": "Accessories Compatible with Oculus Quest 2 Silicone Touch Controller Grip Cover, Face Cover, Headset Shell Cover, Prote…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B948275H",
+      "title": "MegaGear SLR, DSLR Camera Cotton Wrist Strap",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00BTDBSXU",
+      "title": "PowerA MOGA Pro Mobile Gaming System for Android Smartphones - Retail Packaging - Black",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0002YXGSC",
+      "title": "GE 44848 65-Watt Plant Light Reflector R30 Light Bulb, 1-Pack",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07JLMLKJH",
+      "title": "Aux Cord – 3.5mm Audio Cable – 8ft – Designed in Germany with Break-Proof Metal Plug (Headphone Cable & aux Cable for i…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BTYPR7RJ",
+      "title": "Gvyugke 2.4GHz Wireless Gaming Headset for PS4, PS5, PC, Nintendo Switch, Bluetooth 5.2 Gaming Headphones with Mic for…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QP99FX3",
+      "title": "ProCase MacBook Air 13 Inch Case 2020 2019 2018 Release A2337 M1 A2179 A1932, Heavy Duty Slim Hard Shell Protective Cov…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01GLQV8OS",
+      "title": "tekbotic ChargePlay Micro USB cable 9ft black for Xbox One controller USB, PS4 controller charger cable, and Android da…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09P9YC2LW",
+      "title": "Poetic All-New Fire 7 Tablet Case (9th Gen, 2019 Release), Poetic Premium Slim Synthetic Leather Flip Stand Cover, Auto…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08DFGTY7X",
+      "title": "Samsung Galaxy A10S A107M 32GB Unlocked GSM DUOS Phone w/ Dual 13MP & 2MP Camera (International Variant/US Compatible L…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BTX47X76",
+      "title": "GameSir X2 Bluetooth Mobile Gaming Controller,Phone Controller for Android and iOS,Wireless Mobile Game Controller Grip…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C5XY1V6Z",
+      "title": "(4Pack Apple MFi Certified) USB C to Lightning Cable 6ft,Super Fast Charger Type C to Lightning Cord,Apple USB C Lightn…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QQTJMRF",
+      "title": "Star Wars Jedi: Fallen Order (PS4)",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01MSPGDJ0",
+      "title": "Bluetooth Headphones, Duola Wireless Neckband Headset Retractable Stereo Noise Cancelling Earbuds w/Mic Vibrating Call…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09T4723S2",
+      "title": "PNY 32GB Elite Class 10 U1 microSDHC Flash Memory Card 5-Pack - 100MB/s, Class 10, U1, Full HD, UHS-I, Micro SD & PNY 6…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09XV4PSK8",
+      "title": "Wireless Gaming Keyboard and Mouse,Rainbow Backlit Rechargeable Keyboard Mouse with 3800mAh Battery Metal Panel,Removab…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B006KZ0F9A",
+      "title": "Lexar Platinum II 200x 16GB CompactFlash Memory Card LCF16GBSBNA200",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B003ODI40S",
+      "title": "The Tomorrow War Demo [Download]",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B005QW1UBU",
+      "title": "Rosewill Mechanical Keyboard with Cherry MX Red Switch (RK-9000RE)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B005FOVCCG",
+      "title": "Corsair Hydro Series H100 Extreme Performance Liquid CPU Cooler (CWCH100)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BBPM9J1W",
+      "title": "PGA TOUR 2K23 Tiger Woods - PC [Online Game Code]",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07YF9ZP73",
+      "title": "WIDEPLORE Google Home Mini Wall Mount Holder,Update Space-Saving Design AC Outlet Mount, Perfect Cord Management for Go…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B015XC3B46",
+      "title": "Zacro PS4 Vertical Stand Cooling Fan Dual Charging Station for Playstation 4 Dual Shock 4 Controllers, with Dual USB HU…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B4S37ZKS",
+      "title": "32 Pcs Magnetic Cable Ties Silicone Cable Management Ties Magnet Twist Ties Reusable Cord Clips for Bundling, Organizin…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08R5VXZBB",
+      "title": "Adorox 12mm Thickness Heavy Duty 17'' Monitor Stand Riser Computer Stand PC Desk Stand for Keyboard Storage & Multi-Med…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08ZH562GX",
+      "title": "5 Port USB Hub for PS5, Megadream High-Speed Expansion Hub Charger Splitter Adapter with 4 USB + 1 USB Charging Port +…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08136WJXW",
+      "title": "WANSENDA USB 3.1 Photo Stick 128GB 3 in 1 High Speed Flash Drive for Android Phones Type C/USB C Devices/Tablets/Samsun…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09VYGLZSC",
+      "title": "Redragon K503 Wireless Gaming Keyboard, RGB LED Backlit, Multimedia Keys, Silent Membrane Keyboard with Wrist Rest for…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B06XGDBZFR",
+      "title": "EBOOT Replacement Earbuds Silicone Eartips Earpads Compatibe with Skullcandy Earphones, Black and Clear, 8 Pairs",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01A75C0PA",
+      "title": "Canon PowerShot ELPH 360 Digital Camera w/ 12x Optical Zoom and Image Stabilization - Wi-Fi & NFC Enabled (Silver)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C48GLWKW",
+      "title": "TotalMount Wall Mount for PS5 – Mounts Playstation 5 on a Wall by Your TV (PS5 Wall Mount)",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B091HFDMSD",
+      "title": "Sport Bands Compatible with Fitbit Versa 2 / Versa/Versa Lite Bands for Women Men,Breathable Sport Replacement Wristban…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00EB90Q3M",
+      "title": "HORI PlayStation 3 Fighting Stick Mini 3 (Blue)",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07ZM33XMC",
+      "title": "Power Strip with USB, iClever USB Charging Station with 3 Outlet 4 USB Ports, 10A 5ft Extension Cord, Dual Switch Contr…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0865WFVF7",
+      "title": "iBlockCube Worldwide Travel Plug Adapter with 2 USB 2.4A Charging Ports | International Universal AC Socket, Dual Safet…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUTRK",
+      "title": "NBA Live 07 - Xbox",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09T6W2K9R",
+      "title": "MillSO USB to 3.5mm Audio Jack Adapter, Sapphire Blue TRRS USB to AUX Audio Jack External Stereo Sound Card for Headpho…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00KLH0XMW",
+      "title": "Far Cry Compilation",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B013SK8IS4",
+      "title": "Selens Hexadecagon Parabolic Softbox 48 inches / 120 Centimeters Deep Parabola Quick Folding Softbox with Bowens Speedr…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C2YRWJ74",
+      "title": "Keyboard Cover for 15.6 HP Laptop 15-dw 15-dy 15-ef 15-da/db 15t-dw400 15-dy2073dx 15-da0032wm 15-db0015dx 15-ef1041nr…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B078GGGX52",
+      "title": "3ds Charger Cable 5FT, 6amLifestyle High Speed USB Power Charger Charging Cord for Nintendo 3DS XL / 3DS/ 2DS / DSi/DSi…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BKSNF4G8",
+      "title": "YMOO Bluetooth 5.3 Transmitter Receiver for TV to 2 Wireless Headphones, 3.5mm Jack in-Flight Bluetooth Audio Adapter f…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00B1OK3TC",
+      "title": "Gamecap HD Recorder - PlayStation 3/Xbox 360/PSP",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07Y8T5GTV",
+      "title": "AIUNIT Compatible with Alta HR and Alta Band, Replacement Accessories Bands Siilicon Sport Wristbands/Metal Bands Small…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09VKJ8Q8Z",
+      "title": "GL.iNet GL-AR300M16 Portable Mini Travel Wireless Pocket Router - WiFi Router/Access Point/Extender/WDS | OpenWrt | 2 x…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B071HVWD55",
+      "title": "UHURU Wireless Gaming Mouse Up to 10000 DPI, Rechargeable USB Wireless Mouse with 6 Buttons 7 Changeable LED Color Ergo…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00UV5RJG2",
+      "title": "Bose Acoustimass 5 Series V Stereo Speaker System - Black",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B009JBFF9C",
+      "title": "PS3 Resistance Trilogy Collection - 3 pack",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07BQ7XGP4",
+      "title": "Itoya ProFolio Evolution Black 8x10 Photo Album Book with 48 Pages - Photo Album Art Portfolio Folder for Artwork - Pic…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01E08I2TI",
+      "title": "Ansmann Energy 8 Plus Battery Charger",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B078T4X1RH",
+      "title": "iSeekerKit PS4 Controller Wire, 2-Pack 15Ft PS4 Micro USB Cable Xbox Controller Charging Cable for Playstation 4 Dualsh…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00L3KSQ8E",
+      "title": "Amazon Basics In-Ear Headphones with Microphone (Tangle-Free Cable)",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08RW9X3NF",
+      "title": "Swiftpoint Tracer Wired Gaming Mouse: 13 Programmable Buttons, 2 Pressure Sensors, Side Buttons, 12000 DPI, Mechanical…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B3MKYSFC",
+      "title": "Black Shark Bluetooth Earbuds with 2 Mics Call Noise Canceling, Wireless Earbuds with 24H Playtime for Sport and Work,…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B003GSLE4E",
+      "title": "Planet Audio AC1000.2 2 Channel Car Amplifier - 1000 Watts, Full Range, Class A/B, 2-4 Ohm Stable, Mosfet Power Supply,…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EOQUFA",
+      "title": "Cradle of Rome - Nintendo DS",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07WV7LKNQ",
+      "title": "GMYLE Protective Case for Airpods, Silicone Wireless Charging Earbuds Cover with Keychain Accessories kit Set Compatibl…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00CM7TCGM",
+      "title": "Nintendo 3DS Duraflexi Protector",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07RT1MPCD",
+      "title": "6ft (1.8M) High Speed HDMI Cable Male to Male with Ethernet Black (6 Feet/1.8 Meters) Supports 4K 30Hz, 3D, 1080p and A…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B06XD7C6R9",
+      "title": "Lowepro LP36889 Photo Sport 200 AW II - An Outdoor Sport Backpack for Mirrorless or DSLR Camera,Blue",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00FPKDWPA",
+      "title": "Nancy Drew 4 Pack-Secret of Shadow Ranch, Curse of Blackmoor Manor, White Wolf of Icicle Creek, Legend of the Crystal S…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09WTY19L9",
+      "title": "Ethernet Cable 25 ft Cat 7 [10Gbps High Speed Shielded Anti-Monitoring Cables], ODOM STP Internet Patch Cord, Data Safe…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B763XZ75",
+      "title": "FIFA 23 - PlayStation 4",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B005BU4492",
+      "title": "2-RCA Male to 2-RCA Male (50 FT), Fosmon Dual 2 RCA Cable, Stereo Audio 2RCA Cord Male to Male Connector",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QN3683G",
+      "title": "Asus ROG Zephyrus S Ultra Slim Gaming Laptop, 15.6” 144Hz IPS Type FHD, GeForce RTX 2070, Intel Core i7-9750H, 16GB DDR…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0050SZ49Y",
+      "title": "PlayStation 3D display",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B06XK1TW4C",
+      "title": "New Remote Control Replacement for Philips Sound Bar 996510054954, 996510050576, 996510063326 CSS2123 CSS2123B/F7 CSS21…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0095P5K8I",
+      "title": "E-blue Cobra Junior 1600dpi Gaming Mouse Red LED Light EMS109L",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09272JC6H",
+      "title": "Cooler Master SickleFlow 120 V2 ARGB 3in1 Square Frame Fan, ARGB 3-Pin Customizable LEDS, Air Balance Curve Blade, Seal…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01B9IDLAW",
+      "title": "LG 29UM68-P 29-Inch 21:9 UltraWide IPS Monitor with FreeSync",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08HKGQXS2",
+      "title": "Mario Kart Live: Home Circuit -Mario Set - Nintendo Switch",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08J2JWQ42",
+      "title": "upHere U1203 Silent Dual 120mm USB Fan for Computer Cases Computer Cabinet Playstation Xbox Cooling",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B007TRXBJY",
+      "title": "Alan Wake",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0854CTL5N",
+      "title": "Amazon eero mesh WiFi system – router replacement for whole-home coverage (3-pack)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07121TS59",
+      "title": "JETech Case for iPad (9.7-Inch, 2018/2017 Model, 6th/5th Generation), Smart Cover Auto Wake/Sleep, Rose Gold",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUQ8M",
+      "title": "BioShock 2 Special Edition -Xbox 360",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00F3SXSOO",
+      "title": "Sony MDRRF985RK Wireless RF Headphone, Black",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0009H7UIY",
+      "title": "TY3 Tasmanian Tour: Night of the Quinkan for PlayStation 2",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07VKPDXB9",
+      "title": "Cables Direct Online Black 30ft Cat6 Ethernet Network Cable RJ45 Internet Modem Patch Cord",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B081QRWGSF",
+      "title": "DJI OSMO Mobile 3 Part 1 - Grip Tripod (DJIGRPTRIPOD)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09QY1GQV9",
+      "title": "Skull & Co. NeoGrip: an Ergonomic Grip Hard Shell with Replaceable Grips [to fit All Hands Sizes] for Nintendo Switch O…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07ZTBRDQP",
+      "title": "MP3 Player / MP4 Player, Hotechs MP3 Music Player with 32GB Memory SD Card Slim Classic Digital LCD 1.82'' Screen Mini…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00H8Z3SRM",
+      "title": "Redragon M701 Gaming Mouse Wired Lavawolf, 3500 DPI 7 Programmable Buttons & 5 Memory Profiles Ergonomic Mouse for Mac…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B087WSQJPP",
+      "title": "SANWA Wired Ergonomic Mouse, Optical Vertical Mice, for Small Hands, Reduce Wrist Strain, 1000/1600 Adjustable DPI, 6 B…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01H3EZRM6",
+      "title": "Chuanganzhuo RCA Video Cable, CAZBC13 CAR Reverse Rear View Parking Camera Video Extension Cable with Detection Wire (1…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BJ6VST99",
+      "title": "Thrustmaster F599XX EVO 30 Wheel Alcantara Edition Add-On (XBOX Series X/S, One, PS5, PS4, PC)",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09RVYNFCL",
+      "title": "Soke Case for Samsung Galaxy Tab S5e 2019, Premium Shock Proof Stand Folio & Multi-Viewing Angles, Auto Sleep/Wake,Hard…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00006I02Z",
+      "title": "Half-Life 2 - PC",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0002OQ30K",
+      "title": "TiVo TCD540080 Series 2 80-Hour Digital Video Recorder",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08L11NCH3",
+      "title": "Arae for iPad 10.2 inch Case [7th Generation 2019 and 8th Generation 2020] [Corner Protection] Multi-Angle Viewing with…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001231II2",
+      "title": "Mystery P.I.: The Lottery Ticket - PC",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00P3AT0BM",
+      "title": "iNewcow 3M Adhesive Tape Car Cable Holder Wall Wire Clips to Clamp Lines (20PCS Black)",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09ZWBT355",
+      "title": "SteelSeries Arctis Nova 1X Gaming Headset - Signature Arctis Sound - ClearCast Gen 2 Mic - Xbox Series X|S, PC, Playsta…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B072MFW3G2",
+      "title": "GearIT 1-Port, 20-Pack Keystone Wall Plate, Single Gang for Cat Cable, Network, Ethernet, Modular Plate in White, 20-Pk",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BVVZS7TT",
+      "title": "REYGEAK Battery Charger for GoPro Hero 11/Hero 10/Hero 9 Black, Portable Charger 3-Channel Battery Charging Storage 3 P…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B007VYW5K6",
+      "title": "Crysis 3 [Instant Access]",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QB6P279",
+      "title": "AD ADTRIP Type C to 3.5mm Audio Aux Jack Adapter USB C Aux Cord Car Aux Cable Headphone Adapter Compatible with Google…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUU4C",
+      "title": "Need for Speed: Underground 2 - Xbox",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00Q572P5A",
+      "title": "iPad Air 2 Case (iPad 6) - KHOMO DUAL Super Slim GOLD Cover with with See Through Clear back and Smart Feature (Built-i…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B015ILEN80",
+      "title": "Amazon Basics Circular Polarizer Camera Lens Filter - 67 mm",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B013OW1FJ0",
+      "title": "Skylanders SuperChargers Dual Pack #4: Bone Bash Roller Brawl and Tomb Buggy",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09N3GGL4L",
+      "title": "DTTO New iPad Mini 6th Generation Case 8.3 Inch 2021, Premium Leather Business Folio Stand Cover with Built-in Apple Pe…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B098JQ4WKW",
+      "title": "PlayVital Blade 2 Pairs Shoulder Buttons Extension Triggers for ps5 Controller, Game Improvement Adjusters for ps5 Cont…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BGLF3HMJ",
+      "title": "Crosley CR8005DP-TQ1 Cruiser Plus Vintage 3-Speed Bluetooth in/Out Suitcase Vinyl Record Player Turntable, Turquoise",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07CRQDTKM",
+      "title": "ProCase 14-15.6 Inch Laptop Bag Messenger Shoulder Bag Briefcase Sleeve Case for MacBook Pro 16\" / Surface Book 3 15\",…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B085FXXQ4G",
+      "title": "Mega Man Zero/Zx Legacy Collection - Nintendo Switch Standard Edition",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07WFWQ2WJ",
+      "title": "HP Elite 800G1 Desktop Computer Package - Intel Quad Core i5 3.3GHz, 16GB RAM, 240GB SSD 2TB HDD, Windows 10 Pro, Dual…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QYBY6BC",
+      "title": "FIRSTBLOOD ONLY GAME. STK130 Mechanical Gaming Keyboard, Compact 87Keys Wired for Windows PC Gamers, Rainbow RGB Backli…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00BUAUFTA",
+      "title": "iCraze for iPad - Adjustable Vented Laid-Back Tablet Table Desk Portable Bed Tray Stand Multi-Functional & Ergonomics D…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B071H2GGL7",
+      "title": "Macroreer for Juniper EX-SFP-1GE-SX 1000BASE-SX SFP Optical Transceiver Module 850nm 550m",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00DWG1454",
+      "title": "3500 SMITE Gems - PC ONLY [Download]",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09794SBLT",
+      "title": "LOVEVOOK Laptop Backpack for Women Fashion Business Computer Backpacks Travel Bags Purse Teacher Doctor Nurse Work Back…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B004OYV80Y",
+      "title": "PowerA Nintendo Official Explorer Starter Kit for 3DS - Black",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09KT72GJ7",
+      "title": "Charger for Asus Laptop, (UL Certified Safety), Round Connector, 65W, 45W, 33W",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09PTCJ29J",
+      "title": "VFENG Premium 6-in-1 3M Skin Decals Screen Protector for 2016+ MacBook Pro 15 inch with Touch Bar(Model: A1707/A1990)-G…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B016C5XJKO",
+      "title": "Sentey GS-4441 Black Orbeat Gaming Headset with Microphone, Audiophile Level, Stereo Headphones for PC, MAC and All Ana…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B071VF518B",
+      "title": "Onkyo TX-RZ820 THX-Certified 7.2-Channel 4K Network A/V Receiver",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B005N4I24Y",
+      "title": "Sony Computer Entertainment PS VITA 16GB Memory Card",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07RBBN3X3",
+      "title": "IBENZER Compatible with Old Version MacBook Air 13 Inch Case (2010-2017 Release). Models: A1466 / A1369, Plastic Hard S…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09Q6K38G1",
+      "title": "PlayZoom 2 Kids Smartwatch & Headphones - Video Camera Selfies STEM Learning Educational Fun Games, MP3 Music Player Au…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00002ST28",
+      "title": "Super Mario Land",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00HZOQDNW",
+      "title": "Aleratec Universal Tablet Hand Strap Holder for 7-10 Inch Tablets",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08ZYB23XF",
+      "title": "Seltureone Head Strap Compatible for Quest 2 Accessories, Replacement for Elite Strap, (Upgraded) Adjustable Comfortabl…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B119Z74Y",
+      "title": "darkFlash DLC29 All Mesh PC Case ATX Mid Tower Case High Cooling Performance High Compatibility Gaming Case with USB 3.…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00AK608Y2",
+      "title": "Shaxon BM703W810-10B,Category 6 Keystone Jack 10 Pack, RJ45 to 110 - White",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08VS3Z468",
+      "title": "VEGCOO Wireless Gaming Mouse, C8 Silent Click Wireless Rechargeable Mouse with Colorful LED Lights and 2400/1600/1000 D…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08MC3HBWR",
+      "title": "[Upgraded] iKKEGOL USB Triple Foot Pedal Optical Switch Control 3 Key Three Button Program Computer Keyboard Mouse Game…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUQJG",
+      "title": "Bee Movie Game - Nintendo DS",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01K3YXDPG",
+      "title": "Coil Master 100% Authentic Kbag MINI Universal Carrying Case / Portable Bag for Tools, Liquids, and More!",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07V7K96MY",
+      "title": "ASUS ROG Strix SCAR Edition GL703GE Gaming Laptop, 17.3” 120Hz Full HD 3ms, 8th Gen Intel Core i7-8750H Processor, GTX…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BLVH9ZQX",
+      "title": "[Pro Version] KIWI design VR Cable Management, 3 Packs VR Pulley System fits Quest/Rift S/Valve Index/HTC Vive/Vive Pro…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B11GNM6K",
+      "title": "OpTech USA | Rainsleeve Series | Small | Clear | 2 Pack",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00GON3AGS",
+      "title": "Skylanders SWAP Force Jolly Bumble Blast Character",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00XBHHP8O",
+      "title": "ArmorSuit MilitaryShield Screen Protector for Samsung Galaxy Tab A 8.0\" (SM-T350, 2015 Release) - [Max Coverage] Anti-B…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00XJUNFJQ",
+      "title": "Rockford Fosgate Single In-Line AGU Fuse Holder for 4 AWG or 8 AWG Wire",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07YBXP45M",
+      "title": "Rage - Xbox 360",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08SMBTDHS",
+      "title": "BestRefitCar 2021 SYNC 3 Upgrade Kit, Fits for 2013 Ford Escape SYNC 2 to SYNC3.4 MyFord Touch (MFT) Support Carplay,In…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00MVY10CU",
+      "title": "Dragon Ball Xenoverse - Season Pass - PS3 [Digital Code]",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B000EU0UVA",
+      "title": "Sony STR-DG800 7.1-Channel Home Theater Receiver with HDMI Passthrough (Discontinued by Manufacturer),Black",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B083DTJ8NR",
+      "title": "ESR Portable External Hard Drive Carrying Case, Pouch Holder for Computer Accessories, Sleeve Storage Organizer for Bat…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B000IN0BSU",
+      "title": "Wii Classic Controller",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09QS96BRV",
+      "title": "Projector Screen with Stand,100 Inch Outdoor Projector Screen and Stand,Thickened Wrinkle-Free Outdoor Movie Screen and…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09PT8NH98",
+      "title": "The King of Fighters XV - PlayStation 5",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B092TJJ5QB",
+      "title": "DEEKOO Flash Drive 16GB Thumb Drives Memory Sticks Jump Drive 5Pack 16GB USB 2.0 Flash Drives Mixed Colors: Black Red B…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00BIKHO5K",
+      "title": "Rockford Fosgate P1S4-12 Punch P1 SVC 4 Ohm 12-Inch 250 Watts RMS 500 Watts Peak Subwoofer",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00002SVF6",
+      "title": "Mega Man",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0836NCHJB",
+      "title": "TACTICAL NOTEBOOK COVERS.COM Field Data Cover System, Zippered, Fits notebooks from 5 x 7.5” up to 5.5 x 8.25”",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09JCC9HJX",
+      "title": "Akko Blue on White 3068B Plus Hot-swappable Mechanical Gaming Keyboard with PBT Keycaps, 2.4G Wireless/Bluetooth/Wired…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00HR5PXLW",
+      "title": "uxcell 4-Way Audio Video AV RCA Switch Game Selector Box Splitter Black",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B098D94F83",
+      "title": "Bulk Thumb Drives 256MB Flash Drive Pack of 10 Jump Drives,Small Capacity 256 MB USB 2.0 Memory Stick Multipack Pendriv…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001QCWSHO",
+      "title": "X-Men Origins: Wolverine - Uncaged Edition - PC",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07G77QHV8",
+      "title": "iBUYPOWER Gaming PC Desktop Trace 9220 Liquid Cooled Overclockable i7-8700K, NVIDIA Geforce RTX 2070 8GB, Z370 Motherbo…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08MBPJNRF",
+      "title": "3DS Rechargeable Battery Pack",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BTM5XKGC",
+      "title": "512GB Photo Stick for iPhone, Qainerly USB Flash Drive for iPhone 10 11 12 13 14 and More, 4 in 1 Memory Stick for Phot…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B003JQL26I",
+      "title": "Targus Sport 26L Backpack for 16-Inch Laptops, Black (TSB712US)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUYBQ",
+      "title": "Shark Tale - Xbox",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09MH11HB7",
+      "title": "Verbatim CD-RW 700MB 2X-12X Rewritable Media Disc - 10 Pack Slim Case",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0867NMF6R",
+      "title": "Enhanced Wired Controller for Xbox One - Green, gamepad, wired video game controller, gaming controller, Xbox One, work…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00CRPF0OM",
+      "title": "AXESS PBBT2702 Portable Bluetooth Boombox with CD, FM Stereo, USB/SD Inputs",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B081DYV5JW",
+      "title": "Neewer 2 Pieces Light Stand Kit, 102\"/260cm Stainless Steel Heavy Duty with 1/4\" to 3/8\" Adapter for Studio Softbox, Mo…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09Y8KXFXG",
+      "title": "shoplease Wired Vertical Mouse, Optical Ergonomic Mouse with 4 Adjustable DPI 800/1200/2000/3200, 5 Buttons USB Compute…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08KFYKSQ8",
+      "title": "Netgear NETGEAR RAX50-100NAR Nighthawk 6-Stream AX5400 WiFi 6 Router, Black (Renewed)",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07HGKJDYX",
+      "title": "Fosmon Rechargeable Battery Pack Compatible with Xbox One/One X/One S Elite (Not for Xbox Series X/S 2020) Controller (…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B017R01OQY",
+      "title": "ACdream Nook GlowLight Plus 6inch Case[CAN NOT FIT Nook GLOWLIGHT 3 or 2019 New Nook Glowlight Plus 7.8 inch], Folio Pr…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BGHHVWMF",
+      "title": "Earbud Hooks, Ear Attachment Loop for Wireless Ear Hooks for Airpods Universal Earhooks for Airpods Earbuds Anti-Lost S…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001EYUUEW",
+      "title": "NHL 08 - Playstation 3",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0995KGNKX",
+      "title": "Hepix iPad 9th / 8th / 7th Generation Case Butterfly Flower Floral Stripe iPad 10.2 inch Case Cover Pink Rose Purple Fl…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0080CAOYM",
+      "title": "Call of Duty: Black Ops 2 [Download]",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QVQ7WHQ",
+      "title": "UESWILL Compatible with Smooth Matte Hard Shell Case Cover for MacBook Air 11 inch (Model A1370 / A1465), Purple",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BSTN9SNQ",
+      "title": "BENFEI DisplayPort to DVI Adapter, Dp Display Port to DVI Converter Male to Male Gold-Plated Cord 6 Feet Black Cable fo…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09RX5P31N",
+      "title": "TakeCase Hard Shell Carrying Case - Compatible with Nintendo Switch Lite - Fits Extra Controllers and 16 Game Cards - I…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07CNFPK6B",
+      "title": "TNP High Speed HDMI to DVI Adapter Cable (10 Feet) - Bi-Directional HDMI to DVI & DVI to HDMI Converter Male to Male Co…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07VB8HLSB",
+      "title": "HOUSAI Xbox Gaming Headset for Xbox Series X, Xbox Series S, Xbox One,PS4, PlayStation, PS5 Over Ear Headphone with Mic…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09PDS45P2",
+      "title": "Thermaltake Floe 240mm, 16.8 Million Color Software Enabled (TT RGB Plus/Alexa/Razer Chroma), AMD (AM5/AM4)/Intel (LGA…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07YHM4C1X",
+      "title": "BRAECN Galaxy Tab A 8.0 Case 2019 T290,[Without S Pen] Heavy Duty Rugged Shockproof Protective Case with Kickstand, Han…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0788D5GL6",
+      "title": "HORI Zelda Breath of the Wild Starter Kit for Nintendo Switch Officially Licensed by Nintendo - Nintendo Switch;",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BDK2R38M",
+      "title": "Ussunny Dash Cam Suction Cup Mount for S900 Dash Cam, Dashboard Windshield Suction Cup Mounting Bracket, Easy to Instal…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01307Q6ZC",
+      "title": "Nintendo NFC Reader/Writer Accessory - Nintendo 3DS",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09QHXFYGY",
+      "title": "KAKUSIGA Compatible with iPad Mini 3 (3rd Generation) Display Touch Screen Digitizer Glass OEM Assembly, IC Chip, Adhes…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08RD8K7ZG",
+      "title": "APFEN [3-Pack] 6FT/2M iPhone Gaming Charger Cable 90 Degree Elbow Game Video Watching Compatible with iPhone Xs Max/XS/…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0018BEGBE",
+      "title": "Time Hollow - Nintendo DS",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BDWX7S9Y",
+      "title": "Kinmac White Rose Pattern 15 inch Waterproof Laptop Travel Outdoor Backpack With USB Charging Port For 13 inch 14 inch…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00WUAYLBW",
+      "title": "Call of Duty: Black Ops Combo Pack - PlayStation 3",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07Q3T22CX",
+      "title": "Sceptre 18\" LED HDTV HDMI VGA USB Clear QAM, Brushed Black 2019 (E185BV-SSC)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01MA3RYJ9",
+      "title": "Colorful Silicone Skins for Nest Cam Outdoor Security Camera – Protect and Camouflage Your Nest Cam Outdoor with These…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00XZQ58AI",
+      "title": "NBA 2K16 - PlayStation 3",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BW7H61TS",
+      "title": "NTONPOWER Power Strip with USB C, GAN 45W USB-C Port, 4 Outlets 2 USB(1 USB-C), 4ft Retractable Extension Cord with USB…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B004V6QX3W",
+      "title": "PlayStation 3 5-In-1 Expansion Pack",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0098TAGHQ",
+      "title": "2 Replacement Nikon EN-EL15 ENEL15 Batteries Pack for Nikon D7000,D800, D800E, 1 V1 DSLR Cameras",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09D38C8B9",
+      "title": "Fintie Slim Case for Samsung Galaxy Tab S8 Plus 2022/S7 FE 2021/S7 Plus 2020 12.4 Inch with S Pen Holder, Ultra Thin Li…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B001ELJPOG",
+      "title": "Xbox 360 Rechargeable Controller Battery Pack Blue",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BH7SVSWK",
+      "title": "Digital Energy Christmas Santa 6 Outlet Extra Long Power Strip Surge Protector for Holiday Decorations, Christmas Trees…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BLK2YH5L",
+      "title": "AK515 Wired Mechanical Gaming Keyboard – Brown Switches - PBT Keycaps – Pink-White Matching – White Backlit - Magnetic…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0C5XFWQ16",
+      "title": "Gooseneck Tablet Mount Holder for Bed - Lamicall Flexible Tablet Arm Clamp for Bed Compatible with Pad Mini 7.9, Air 9.…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09HL7J22V",
+      "title": "ZOSI H.265+ 5MP Lite Full 2MP 8 Channel DVR Recorder, Remote Access, Motion Detection, Alert Push, Hybrid Capability 4-…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01N2PG2PB",
+      "title": "Atelier Firis: The Alchemist and the Mysterious Journey - PlayStation 4",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00OWH33LA",
+      "title": "(3 Pack) Supershieldz Designed for Apple MacBook Pro 13 inch with Retina Display (Late 2012 to Early 2015, Model A1425,…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00E1L78TK",
+      "title": "Polk Audio 4Shot Headphone",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B083DNHY9G",
+      "title": "Cat 8 Ethernet Cable 3 Ft Internet Network Cord, Higher Speed Than Cat 7 Cable, 26 AWG 40Gbps 2000Mhz SFTP Cat8 Cables…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B852M28H",
+      "title": "DETUOSI Universal 10.1 inch Tablet Case, 10 inch Tablet Cover, Travel Portable Protective Folio Leather Stand Shell Cas…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00000K3X9",
+      "title": "Sonic Adventure - Sega Dreamcast",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00YE0KATS",
+      "title": "Sky-Watcher EvoStar 120 APO Doublet Refractor – Compact and Portable Optical Tube for Affordable Astrophotography and V…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B007LQG9A6",
+      "title": "Dragonpad Wired USB Controller (Black) for PC & Xbox 360",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00NH13YHK",
+      "title": "Amazon Basics Apple Certified Lightning to USB Cable - 6 Feet (1.8 Meters) - White",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B8B9DW8J",
+      "title": "Orion 8829 38mm Q70 Wide-Field Telescope Eyepiece",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0185CVTDG",
+      "title": "adjustR Volume and Mic Mute control for PS4",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00CQOAMQ0",
+      "title": "D-Link ShareCenter DNS-320L 2-Bay Cloud Network Storage Enclosure",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BL3MPT2N",
+      "title": "VR Cooling Fan for Oculus Quest 2/Quest 2 Elite Accessories,3 wind Speed Air Circulation Fan Cooler with Soft Face Cove…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00ROLV3GI",
+      "title": "CWK New Replacement Laptop Notebook Battery for Samsung NP355E5C NP355E5C-A02US NP355V5C-S01US RV510-S01 RV511-A01 RV51…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0719QXW6B",
+      "title": "PANASONIC LUMIX G X VARIO LENS, 35-100MM, F2.8 ASPH., PROFESSIONAL MIRRORLESS MICRO FOUR THIRDS, POWER OPTICAL I.S., H-…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07H9NDGNL",
+      "title": "VersionTECH. Wired Gaming Mouse, Computer Mouse Ergonomic Mice with 7 LED Lights RGB Backlit, 6 Programmable Buttons, 4…",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07P1Y853M",
+      "title": "PIONEER 3D NAND Internal SSD 256GB - 2.5\" / SATA 3/6 GB/s Solid State Drive (APS-SL3N-256)",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B08F4D36D9",
+      "title": "Pokémon Sword + Pokémon Sword Expansion Pass - Nintendo Switch",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07T48M6TM",
+      "title": "SUPCASE Unicorn Beetle Pro Series Case Designed for Galaxy Tab A 10.1 (2019 Release), Full-Body Rugged Heavy Duty Prote…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09C594JQZ",
+      "title": "DRIPSTONE CAT6 1000ft UTP Solid Cable 23AWG LAN Network Ethernet RJ45 Wire, Yellow (600008)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01M2X88QP",
+      "title": "Arcade Buttons EG STARTS 1 Player DIY Kit Joystick 5V LED Arcade Button for Arcade Stick PC Games Mame Raspberry pi",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00CXWNOI8",
+      "title": "Gold Plated 3.5mm Male to 2.5mm Female Headphone Audio Adapter Jack Stereo or Mono for Smartphones, Tablets, PC, Comput…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09QVJDVHN",
+      "title": "Redragon K552 Mechanical Gaming Keyboard RGB LED Backlit Wired with Anti-Dust Proof Switches for Windows PC (White, 87…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09JK95CNW",
+      "title": "Anker USB-C to USB-C Cable, 643 Cable 100W 6ft, USB 2.0 Type C Charging Cable Fast Charge for MacBook Pro 2020, iPad Pr…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B076LX8NN7",
+      "title": "Polk Audio Signa Solo Sound Bar - Works with any TV | 10X More Bass | Voice Adjust Technology | Dolby Digital Surround…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B071GPJ9TV",
+      "title": "Amiibo - Samus Aran & Metroid (2-Pack)",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00EAZFEBQ",
+      "title": "EDO Tech Direct HardWire Power Cord Kit for Whistler Radar Laser Detector",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B082N13YBJ",
+      "title": "Deal4GO Replacement Analog Joystick Thumb Stick Cap Button Module for Nintendo Switch Joy Con Controller (Blue)",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B09C4N3Z1G",
+      "title": "Funut MacBook Pro Keyboard Cover with Touch Bar 13 inch Silicone Keyboard Skin and 15 inch Premium Ultra Thin TPU 2019-…",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0BNYV9SPD",
+      "title": "EDUPLINK Bluetooth Speakers Louder Volume Deep Bass Long Battery Life ip67 Waterproof Charge Out for Outdoor (Red)",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B07QX348LH",
+      "title": "Destiny Ghost Vinyl - Kill Tracker Shell",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0894MY5JK",
+      "title": "POY Replacement Bands Compatible for Fitbit Charge 2, Adjustable Breathable Wristbands with Air Holes Straps",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0B7FHMQW7",
+      "title": "PS5 Stand with Cooling Station&Dual Controller Charger for Playstation 5 PS5 Console, CYKOARMOR PS5 Accessories with 5V…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B01BEWBQDM",
+      "title": "Transcend JetDrive Go 300 128GB Lightning USB 3.1 Gen 1 Flash Drive for iOS TS128GJDG300R, Rose Gold",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B004D5GXQI",
+      "title": "Cable Matters Right Angle HDMI Cable with One 270 Degree Elbow 15 Feet - HDR and 4K Resolution Ready",
+      "category": "technology",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B008IYCVK2",
+      "title": "XCOM: Enemy Unknown",
+      "category": "entertainment",
+      "rating": 5,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B00UKK6B1W",
+      "title": "BND Laptop Battery Compatible with HP EliteBook 8440p 8440w 6930p / Compaq 6730b 6735b 6530b / ProBook 6440b 6445b 6540…",
+      "category": "technology",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    },
+    {
+      "item_id": "B0887Y1M34",
+      "title": "Controllers for PS3 Playstation 3 Dual Shock, Wireless Bluetooth Remote Joystick Gamepad for Six-axis with Charging Cab…",
+      "category": "entertainment",
+      "rating": 4,
+      "updated_at": "2026-09-11T10:59:06.911673+00:00"
+    }
+  ],
+  "simulations": [
+    {
+      "added": 0,
+      "total_ratings": 386,
+      "strong_count": 0,
+      "max_score": 0.5679752496846545,
+      "fiftieth_score": 0.5420263003918898,
+      "mean_rating": 2.4922279792746114,
+      "positive_rating_rate": 0.11139896373056994
+    },
+    {
+      "added": 25,
+      "total_ratings": 411,
+      "strong_count": 0,
+      "max_score": 0.5986472729020319,
+      "fiftieth_score": 0.5731067793912346,
+      "mean_rating": 2.6204379562043796,
+      "positive_rating_rate": 0.1654501216545012
+    },
+    {
+      "added": 50,
+      "total_ratings": 436,
+      "strong_count": 0,
+      "max_score": 0.6305736766489409,
+      "fiftieth_score": 0.6052357224867043,
+      "mean_rating": 2.7339449541284404,
+      "positive_rating_rate": 0.21330275229357798
+    },
+    {
+      "added": 75,
+      "total_ratings": 461,
+      "strong_count": 0,
+      "max_score": 0.65881022562849,
+      "fiftieth_score": 0.6338730718773745,
+      "mean_rating": 2.8351409978308024,
+      "positive_rating_rate": 0.2559652928416486
+    },
+    {
+      "added": 100,
+      "total_ratings": 486,
+      "strong_count": 0,
+      "max_score": 0.6817604947314431,
+      "fiftieth_score": 0.656972283158193,
+      "mean_rating": 2.925925925925926,
+      "positive_rating_rate": 0.294238683127572
+    },
+    {
+      "added": 125,
+      "total_ratings": 511,
+      "strong_count": 0,
+      "max_score": 0.699762110641208,
+      "fiftieth_score": 0.6756840550286216,
+      "mean_rating": 3.0078277886497067,
+      "positive_rating_rate": 0.3287671232876712
+    },
+    {
+      "added": 150,
+      "total_ratings": 536,
+      "strong_count": 0,
+      "max_score": 0.7143859463761102,
+      "fiftieth_score": 0.6898704034399833,
+      "mean_rating": 3.082089552238806,
+      "positive_rating_rate": 0.36007462686567165
+    },
+    {
+      "added": 175,
+      "total_ratings": 561,
+      "strong_count": 2,
+      "max_score": 0.7251931992453395,
+      "fiftieth_score": 0.7007948261371005,
+      "mean_rating": 3.1497326203208558,
+      "positive_rating_rate": 0.38859180035650626
+    },
+    {
+      "added": 200,
+      "total_ratings": 586,
+      "strong_count": 6,
+      "max_score": 0.7357734122935407,
+      "fiftieth_score": 0.7111163364032035,
+      "mean_rating": 3.21160409556314,
+      "positive_rating_rate": 0.41467576791808874
+    },
+    {
+      "added": 225,
+      "total_ratings": 611,
+      "strong_count": 23,
+      "max_score": 0.7436724795198704,
+      "fiftieth_score": 0.7193793068403498,
+      "mean_rating": 3.2684124386252047,
+      "positive_rating_rate": 0.4386252045826514
+    },
+    {
+      "added": 250,
+      "total_ratings": 636,
+      "strong_count": 60,
+      "max_score": 0.7508548346702459,
+      "fiftieth_score": 0.7266492601647669,
+      "mean_rating": 3.3207547169811322,
+      "positive_rating_rate": 0.4606918238993711
+    }
+  ],
+  "original_ratings_preserved": true,
+  "rollback": "Remove ONLY this batch's added item_ids for this user, and only if their current rating AND updated_at match this manifest; preserve later edits. No original ratings were overwritten.",
+  "after_rating_count": 636,
+  "verified": {
+    "strong_count": 60,
+    "max_score": 0.7508548286751799,
+    "fiftieth_score": 0.7266492665302392,
+    "model_unchanged": true,
+    "top5": [
+      {
+        "item_id": "B0719KZW4L",
+        "title": "MoKo Case for All-New Amazon Fire HD 8 Tablet (7th/8th Generation, 2017/2018 Release) - Slim Folding Stand Cover for Fi…",
+        "category": "technology",
+        "recommendation_score": 0.7508548286751799
+      },
+      {
+        "item_id": "B0BYDKWZQY",
+        "title": "Warrky 4K DisplayPort to HDMI Cable Adapter 15FT, [Aluminum Shell, Nylon Braided] High Speed (1440P 60Hz, 1080P 120Hz)…",
+        "category": "technology",
+        "recommendation_score": 0.7498646543409966
+      },
+      {
+        "item_id": "B09B4RTCRG",
+        "title": "PHILIPS 3 Ft. USB Type C Cable, USB-A to USB-C Red Durable Braided Fast Charging Cable, Compatible with iPad Pro, MacBo…",
+        "category": "technology",
+        "recommendation_score": 0.7470342073122319
+      },
+      {
+        "item_id": "B0C61YSK24",
+        "title": "Long iPhone Charger Cord 10ft 4 Pack Apple Lightning Charging Fast Cable 10 Foot for iPhone 14 Pro Max/13/12/11/XS/XR/X…",
+        "category": "technology",
+        "recommendation_score": 0.744157835020747
+      },
+      {
+        "item_id": "B07CWGYS4Y",
+        "title": "Amazon Basics Double Braided Nylon USB-C to USB-C 3.1 Gen 2 (10Gbps) Fast Charging Cable, 3A - 1-Foot, Dark Gray",
+        "category": "technology",
+        "recommendation_score": 0.7422019533548179
+      }
+    ]
+  }
+}
