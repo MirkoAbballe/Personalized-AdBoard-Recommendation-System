@@ -487,30 +487,6 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 📚 Documentazione
-
-- [GUI, onboarding e Explainable AI](docs/APP.md)
-- [Sistema di raccomandazione ibrido](docs/RECOMMENDER.md)
-- [Meta-modello supervisionato](docs/META_MODEL.md)
-- [Esperimenti sul meta-modello](docs/META_MODEL_EXPERIMENTS.md)
-- [Amazon Reviews 2023](docs/AMAZON_REVIEWS.md)
-- [Dataset provenienti dalla pipeline DL](docs/DL_DATASET.md)
-- [Raccomandazione e pubblicità virtuale](docs/ADVERTISING_PIPELINE.md)
-- [Relazione tecnica completa](docs/relazione_completa_corretta.tex)
-
----
-
-## ⚠️ Limiti attuali
-
-- Il sistema è un prototipo universitario locale e non implementa autenticazione sicura.
-- Gli utenti Amazon sono pseudonimizzati e servono soltanto come base collaborativa offline.
-- I prodotti non osservati nel benchmark di ranking non sono negativi espliciti.
-- La soglia operativa è stata selezionata sul benchmark interno e richiede nuova validazione in produzione.
-- La qualità del compositing dipende dalla stabilità delle maschere e dei track prodotti a monte.
-- Dataset video, maschere e sorgenti Amazon devono essere distribuiti separatamente quando eccedono i limiti del repository.
-
----
-
 ## 📖 Riferimenti principali
 
 - [AdBoard Instance Segmentation](https://github.com/MirkoAbballe/AdBoard-Instance-Segmentation)
