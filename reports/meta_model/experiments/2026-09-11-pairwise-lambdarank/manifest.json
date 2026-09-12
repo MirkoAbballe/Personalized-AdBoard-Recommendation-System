@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "model": "LGBMRanker/lambdarank",
+  "pair_users": 10000,
+  "weights": [
+    0.1,
+    0.25,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "features": [
+    "content_score",
+    "item_cf_signal",
+    "user_cf_signal",
+    "popularity_score",
+    "rating_bias",
+    "rating_dispersion",
+    "positive_rating_rate",
+    "profile_confidence",
+    "semantic_confidence",
+    "item_cf_confidence",
+    "user_cf_confidence",
+    "item_cf_available",
+    "user_cf_available",
+    "content_x_profile",
+    "item_x_confidence",
+    "user_x_confidence",
+    "history_size",
+    "category_history_size",
+    "category_rating_dispersion",
+    "item_neighbor_count",
+    "item_similarity_mass",
+    "item_common_support",
+    "user_neighbor_count",
+    "user_similarity_mass",
+    "user_common_items",
+    "user_neighbor_disagreement",
+    "user_positive_evidence",
+    "user_negative_evidence",
+    "current_meta_probability",
+    "adaptive_fallback"
+  ],
+  "training": "One real rated-positive and one real rated-negative item per train user; both votes removed from the same observed profile. Support-only CF. One pair/group; no synthetic or unobserved negatives.",
+  "selection": "Validation only. Blend rank percentiles with current score; maximize mean non-cold nDCG@10, no scenario below current by more than .005. Current is always a candidate.",
+  "admission": "Unchanged current logistic/policy scores and thresholds: .60 for 0-5 ratings, .725 from 6 ratings. Ranker only changes order.",
+  "test": "Generated/evaluated only after selection.json is written. No reselection.",
+  "limitations": "Historical validation/test already examined. Ranking benchmark uses one real positive and 100 unobserved distractors. Exploratory, not independent final evidence.",
+  "source_hashes": {
+    "meta_model.json": "a97f645c7e94073dc0b061ee54c3d23720f82b0229dbddc06212fc9060b90c78",
+    "collaborative_support.json": "f187769d9294c435b5a60f9045448b115eb1f0b82d0a9adcbece61c9f639afc3",
+    "support_popularity.json": "3a6d6e143ef48cfc8849383a4c5d9dff382ab54b81f310ae65eb7eba309f0ec0",
+    "ranking_validation.npz": "4df6339e49bce6bdc93ceff6e987389369ff7ea8d61435e4877194dd1c0e5ca0",
+    "ranking_test.npz": "acada6c3a4ed7c611c39b3cffaad0476e615285e70bcb32f1229b7d297b27eb4"
+  },
+  "active_before": {
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\meta_model.json": "f1cae422b320c11b9bab0b8449dbd2bb93b95d5da14bb5d656c5826fe92b1e11",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\collaborative_support.json": "f187769d9294c435b5a60f9045448b115eb1f0b82d0a9adcbece61c9f639afc3",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\support_popularity.json": "3a6d6e143ef48cfc8849383a4c5d9dff382ab54b81f310ae65eb7eba309f0ec0"
+  },
+  "deployment": "No automatic deployment or user-data changes."
+}

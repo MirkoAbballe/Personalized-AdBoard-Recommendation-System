@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "method": "Graded LambdaRank",
+  "label_gain": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "relevance": "1-2 stars=0, 3=1, 4=2, 5=3; unobserved=0 with 0.25 row-weight",
+  "max_groups": 7000,
+  "queries_per_user": 2,
+  "unknown_per_group": 30,
+  "training": "Multiple deterministic leave-many-out queries from real ratings; one positive and up to four high-scored real <4 targets, plus unobserved items. Equal total weight per user.",
+  "selection": "Validation operational nDCG@10 after unchanged admission thresholds; pre-threshold nDCG may not drop >.005; ranker forced off for 0/1/3 ratings.",
+  "admission": "Current classifier, probabilities and .60/.725 thresholds unchanged.",
+  "limitation": "Validation/test previously examined; augmented queries are not independent users; unobserved is not a confirmed negative.",
+  "deployment": "No automatic deployment.",
+  "active_before": {
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\meta_model.json": "f1cae422b320c11b9bab0b8449dbd2bb93b95d5da14bb5d656c5826fe92b1e11",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\collaborative_support.json": "f187769d9294c435b5a60f9045448b115eb1f0b82d0a9adcbece61c9f639afc3",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\support_popularity.json": "3a6d6e143ef48cfc8849383a4c5d9dff382ab54b81f310ae65eb7eba309f0ec0"
+  }
+}

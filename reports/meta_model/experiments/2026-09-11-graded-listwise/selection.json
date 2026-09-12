@@ -1,0 +1,321 @@
+{
+  "selected": "graded_leaves15",
+  "candidates": {
+    "current": {
+      "model": "current",
+      "weights": {},
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.3655913769130279,
+          "mrr": 0.29705448726404005
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5838150289017341,
+          "ndcg_at_10": 0.36935700833128193,
+          "mrr": 0.32225425436855654
+        }
+      },
+      "operational": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.3655913769130279,
+          "empty_pool_rate": 0.02,
+          "admission_threshold": 0.725
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5491329479768786,
+          "ndcg_at_10": 0.3581067077007045,
+          "empty_pool_rate": 0.09248554913294797,
+          "admission_threshold": 0.725
+        }
+      },
+      "objective": 0.3618490423068662
+    },
+    "graded_leaves3": {
+      "model": "graded_leaves3",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.6,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.72,
+          "ndcg_at_10": 0.4402576190053437,
+          "mrr": 0.3669317752689631
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.7052023121387283,
+          "ndcg_at_10": 0.427891007048019,
+          "mrr": 0.3571934951380568
+        }
+      },
+      "operational": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.4342370190920641,
+          "empty_pool_rate": 0.02,
+          "admission_threshold": 0.725
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6127167630057804,
+          "ndcg_at_10": 0.39120817202674213,
+          "empty_pool_rate": 0.09248554913294797,
+          "admission_threshold": 0.725
+        }
+      },
+      "objective": 0.4127225955594031
+    },
+    "graded_leaves7": {
+      "model": "graded_leaves7",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.6,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.45030946117006126,
+          "mrr": 0.37285168419123194
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6936416184971098,
+          "ndcg_at_10": 0.4273471820798764,
+          "mrr": 0.3609106838937607
+        }
+      },
+      "operational": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.72,
+          "ndcg_at_10": 0.44428886125678163,
+          "empty_pool_rate": 0.02,
+          "admission_threshold": 0.725
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5953757225433526,
+          "ndcg_at_10": 0.39127330073294053,
+          "empty_pool_rate": 0.09248554913294797,
+          "admission_threshold": 0.725
+        }
+      },
+      "objective": 0.4177810809948611
+    },
+    "graded_leaves15": {
+      "model": "graded_leaves15",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.6,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.72,
+          "ndcg_at_10": 0.45179952317091243,
+          "mrr": 0.38234490218517153
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.7225433526011561,
+          "ndcg_at_10": 0.43079442435880944,
+          "mrr": 0.35451051292826524
+        }
+      },
+      "operational": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.4457789232576328,
+          "empty_pool_rate": 0.02,
+          "admission_threshold": 0.725
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "empty_pool_rate": 0.0,
+          "admission_threshold": 0.6
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6184971098265896,
+          "ndcg_at_10": 0.39219050796058674,
+          "empty_pool_rate": 0.09248554913294797,
+          "admission_threshold": 0.725
+        }
+      },
+      "objective": 0.41898471560910977
+    }
+  },
+  "frozen_before_test": true,
+  "timestamp": "2026-09-11T18:12:37.827150+00:00"
+}

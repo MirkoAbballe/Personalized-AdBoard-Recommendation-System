@@ -1,0 +1,11 @@
+{
+  "active_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828",
+  "sources": {
+    "scripts/train_expanded_meta_model.py": "e08c5b7e781cae318f9466374fb234cc9c3752508b05bfea3bfa51f7c1584d25",
+    "scripts/train_meta_model.py": "c60e9eb1d6ae1b795788b1fd23b9d3dede535ee0864472f5641974710b4ba06c",
+    "scripts/compare_meta_models.py": "638cca850be0dc81d9edeb264f86b03358c68e9b7ce64503e6c3a4f74a1ddb74",
+    "scripts/recommender_protocol.py": "4ce9b962d4d0d3e1222a5d0efb3b16749b8048b551bc6f194d4cd446055b088b",
+    "sii_pipeline/recommendation.py": "6148d919ea806e17377e1702711e5e7fbba554845b6983994618be144faff6be",
+    "sii_pipeline/meta_model.py": "46b8ba93fe5d266ba50a6a501f30d3a966c0648f427cc77e2dbd4a6c1cc4905d"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "created_for": "fixed catalog rating availability audit",
+  "catalog_sha256": "945e6a70e1431f0af68a7920c254dad12d8f6d66951c5588955f256d7957b0e7",
+  "baseline_sha256": "aad249e6b1f8e0d133874a6173d9159bf096fce74ab739162cd8721729a4cfeb",
+  "sources": {
+    "Sports_and_Outdoors.csv": {
+      "bytes": 201385322,
+      "sha256": "572b2046ec1c67f9b9d041fae36256e20da6785e0e79fc688d7a81b11667b3e8"
+    },
+    "Electronics.csv": {
+      "bytes": 897479537,
+      "sha256": "70bc096a7c908c90b1da5b8ab9d880f0ed9590fb1b523d10374b977cd1996257"
+    },
+    "Grocery_and_Gourmet_Food.csv": {
+      "bytes": 229036007,
+      "sha256": "193ad9f17377666565dae8f5500e1355ca5182534557798e0bf024aa2b991595"
+    },
+    "Automotive.csv": {
+      "bytes": 352192627,
+      "sha256": "6298cee0157f7c2a0b96d3e3d9895968be49a118eeeac0a4312f3dc070631a06"
+    },
+    "Video_Games.csv": {
+      "bytes": 47244051,
+      "sha256": "2fb8fd6fb8b93a1a555e1aa4d46e3327e2bf345e9fb02a3bea184a9bce2ba4fa"
+    },
+    "Beauty_and_Personal_Care.csv": {
+      "bytes": 384249280,
+      "sha256": "14a2bacd6b4e18521ba45705d0a0e672ea82d2878fff2c8897ec8056c24cd6c1"
+    }
+  },
+  "split": "split_name(anonymize_user(raw_user_id)); preserve all original assignments",
+  "deduplication": "one user-item pair, largest timestamp; ties retain first source occurrence",
+  "sampling": "preserve baseline users and item pairs; additional users ranked by catalog activity within fixed split quotas",
+  "outputs_do_not_modify": "catalog, baseline historical ratings, collaborative model, meta-model, local user database"
+}

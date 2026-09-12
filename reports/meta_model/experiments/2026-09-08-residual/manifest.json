@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "feature_names": [
+    "content_score",
+    "item_cf_signal",
+    "user_cf_signal",
+    "popularity_score",
+    "rating_bias",
+    "rating_dispersion",
+    "positive_rating_rate",
+    "profile_confidence",
+    "semantic_confidence",
+    "item_cf_confidence",
+    "user_cf_confidence",
+    "item_cf_available",
+    "user_cf_available",
+    "content_x_profile",
+    "item_x_confidence",
+    "user_x_confidence"
+  ],
+  "inputs": {
+    "reports\\meta_model\\experiments\\2026-09-08-v2\\classification.npz": "01c198da384e2287522ada9be16938fa7a11b7efb456ba7c958c4f155d228f27",
+    "reports\\meta_model\\experiments\\2026-09-08-policy\\ranking_validation.npz": "2511e1568e418993535bb913b2e115e65552deaab25cf1e16c7eb70980002c7c",
+    "reports\\meta_model\\experiments\\2026-09-08-policy\\ranking_test.npz": "9b0d23cbd277d1e59cd9c18be976b168b34c92fa168e16b1cbe80724ce96fc36",
+    "reports\\meta_model\\experiments\\2026-09-08-v2\\manifest.json": "d3f8ed5427e022dadd686ec7c9fdeebab10a5066d8778b8d4d9aa01378549179",
+    "reports\\meta_model\\experiments\\2026-09-08-policy\\manifest.json": "abe57fa6351b213c5024d4e3de42b5d3958d72ba52684a4632865fd695afa56b"
+  },
+  "training": "Frozen 30k support-only features, inverse example-count user weights; rating >=4 positive, <4 negative",
+  "model": "Monotone logistic base fitted on train; frozen offset plus standardized ridge logistic residual; separate positive-slope calibration",
+  "lambdas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "strengths": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "calibration": "Fixed 30% validation users only; no ranking-selection users included",
+  "selection": "Mean NDCG@10 across 1/3/6/10 ratings; gain >=.005 vs zero correction, no scenario drop >.005, log-loss/Brier increases <=.01; feasible threshold",
+  "threshold": "Validation only: maximize balanced accuracy with recall >=.8 and precision >= zero correction at .6",
+  "test": "Previously examined exploratory test, not a new independent test. Never used to choose correction.",
+  "deployment": "Never automatic. This artifact is not compatible with the existing plain-logistic loader.",
+  "score_semantics": "Rank on calibrated margins (no extra warm-up: adaptive base already includes it); probabilities via sigmoid for classification",
+  "ranking_pool": "One held-out positive plus 100 unobserved distractors; distractors are not supervised negative ratings"
+}

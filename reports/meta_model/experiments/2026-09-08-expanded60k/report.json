@@ -1,0 +1,489 @@
+{
+  "manifest": {
+    "version": 1,
+    "dataset_sha256": "e9cd57e623f80f2edcfd290efe14f0c1543dd8f8ff52fb76dd3465dca48015dc",
+    "baseline_ratings_sha256": "aad249e6b1f8e0d133874a6173d9159bf096fce74ab739162cd8721729a4cfeb",
+    "previous_classification_sha256": "01c198da384e2287522ada9be16938fa7a11b7efb456ba7c958c4f155d228f27",
+    "baseline_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828",
+    "previous_candidate_sha256": "53230fc1ce6edf947e628bf2acdc17985dbdcbba9da7ec07e77d1f1de3816baa",
+    "feature_names": [
+      "content_score",
+      "item_cf_signal",
+      "user_cf_signal",
+      "popularity_score",
+      "rating_bias",
+      "rating_dispersion",
+      "positive_rating_rate",
+      "profile_confidence",
+      "semantic_confidence",
+      "item_cf_confidence",
+      "user_cf_confidence",
+      "item_cf_available",
+      "user_cf_available",
+      "content_x_profile",
+      "item_x_confidence",
+      "user_x_confidence"
+    ],
+    "method": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "targets": "up to 5 real positive and 20 real negative targets per train user; inverse target-count weights per user",
+    "calibration": "fixed 30% original validation users, separate deterministic hash, scalar logistic calibration",
+    "threshold": "validation only: maximize balanced accuracy, recall >= 0.80 and precision >= original meta at 0.60",
+    "evaluation": "Original validation/test users, histories, targets, 101-candidate pools and profile lengths fixed; only support data and trained coefficients differ",
+    "ranking_users": 400,
+    "profile_counts": [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    "caveats": [
+      "Repeatedly examined test; exploratory internal benchmark, not a new untouched external test",
+      "Fixed catalog; timestamp retained in export but training still uses deterministic non-temporal histories",
+      "Additional validation/test users from the 60k sample are not used for model or threshold selection"
+    ]
+  },
+  "candidate": "logistic_60000_cap20",
+  "threshold": 0.785,
+  "validation": {
+    "classification_at_060": {
+      "examples": 2680,
+      "positive_rate": 0.8067164179104478,
+      "log_loss": 0.45705501618367905,
+      "roc_auc": 0.6749974998124859,
+      "accuracy": 0.8130597014925374,
+      "balanced_accuracy": 0.5420986931162695,
+      "precision": 0.8202853837254146,
+      "recall": 0.9838112858464385,
+      "f1": 0.8946372239747635,
+      "true_positive": 2127,
+      "false_positive": 466,
+      "true_negative": 52,
+      "false_negative": 35,
+      "threshold": 0.6,
+      "specificity": 0.10038610038610038,
+      "admitted_fraction": 0.9675373134328358
+    },
+    "classification_at_tuned_threshold": {
+      "examples": 2680,
+      "positive_rate": 0.8067164179104478,
+      "log_loss": 0.45705501618367905,
+      "roc_auc": 0.6749974998124859,
+      "accuracy": 0.735820895522388,
+      "balanced_accuracy": 0.624875437086353,
+      "precision": 0.858128078817734,
+      "recall": 0.8057354301572618,
+      "f1": 0.8311068702290076,
+      "true_positive": 1742,
+      "false_positive": 288,
+      "true_negative": 230,
+      "false_negative": 420,
+      "threshold": 0.785,
+      "specificity": 0.444015444015444,
+      "admitted_fraction": 0.7574626865671642
+    },
+    "ranking": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.5525,
+        "ndcg_at_10": 0.31822402637769104,
+        "mrr": 0.2617256922738365
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.545,
+        "ndcg_at_10": 0.3148494997216482,
+        "mrr": 0.25988361316702374
+      },
+      "ratings_10": {
+        "cases": 50,
+        "hit_at_10": 0.64,
+        "ndcg_at_10": 0.3655913769130279,
+        "mrr": 0.29705448726404005
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.5475,
+        "ndcg_at_10": 0.3176218415420018,
+        "mrr": 0.26387942683480625
+      },
+      "ratings_6": {
+        "cases": 173,
+        "hit_at_10": 0.5838150289017341,
+        "ndcg_at_10": 0.36935700833128193,
+        "mrr": 0.32225425436855654
+      }
+    }
+  },
+  "dataset_summary": {
+    "name": "60000_users_cap20",
+    "requested_users": 60000,
+    "users": 60000,
+    "ratings": 396022,
+    "max_ratings_per_user": 20,
+    "mean_history": 6.600366666666667,
+    "median_history": 6.0,
+    "positives": 325849,
+    "negatives": 70173,
+    "split_distribution": {
+      "support": {
+        "ratings": 159377,
+        "users": 24074,
+        "positives": 131093,
+        "negatives": 28284,
+        "items": 16530
+      },
+      "test": {
+        "ratings": 47646,
+        "users": 7226,
+        "positives": 39202,
+        "negatives": 8444,
+        "items": 11405
+      },
+      "train": {
+        "ratings": 138556,
+        "users": 21007,
+        "positives": 114118,
+        "negatives": 24438,
+        "items": 16026
+      },
+      "validation": {
+        "ratings": 50443,
+        "users": 7693,
+        "positives": 41436,
+        "negatives": 9007,
+        "items": 11906
+      }
+    },
+    "category_distribution": [
+      {
+        "category": "automotive",
+        "ratings": 14620,
+        "negatives": 2114
+      },
+      {
+        "category": "beauty",
+        "ratings": 75868,
+        "negatives": 14632
+      },
+      {
+        "category": "entertainment",
+        "ratings": 102068,
+        "negatives": 20586
+      },
+      {
+        "category": "food",
+        "ratings": 123272,
+        "negatives": 21185
+      },
+      {
+        "category": "sport",
+        "ratings": 29258,
+        "negatives": 3827
+      },
+      {
+        "category": "technology",
+        "ratings": 50936,
+        "negatives": 7829
+      }
+    ],
+    "support_pair_operations": 564764,
+    "catalog_items_with_3_support_users": 10491,
+    "support_item_coverage_3": 0.52455,
+    "baseline_users_preserved": 30000
+  },
+  "distribution": {
+    "train": {
+      "examples": 114059,
+      "users": 21007,
+      "positives": 89621,
+      "negatives": 24438,
+      "item_cf_coverage": 0.11183685636381172,
+      "user_cf_coverage": 0.03839241094521256
+    },
+    "validation": {
+      "examples": 3793,
+      "users": 3793,
+      "positives": 3069,
+      "negatives": 724,
+      "item_cf_coverage": 0.14526759820722385,
+      "user_cf_coverage": 0.04798312681254943
+    },
+    "test": {
+      "examples": 3626,
+      "users": 3626,
+      "positives": 2985,
+      "negatives": 641,
+      "item_cf_coverage": 0.15085493656922228,
+      "user_cf_coverage": 0.04715940430226145
+    }
+  },
+  "test_classification_at_060": {
+    "active_30000": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.46636582808111754,
+      "roc_auc": 0.6829109144265268,
+      "accuracy": 0.803088803088803,
+      "balanced_accuracy": 0.6017022188425225,
+      "precision": 0.8569632191134863,
+      "recall": 0.9132328308207706,
+      "f1": 0.8842036976970484,
+      "true_positive": 2726,
+      "false_positive": 455,
+      "true_negative": 186,
+      "false_negative": 259,
+      "threshold": 0.6,
+      "specificity": 0.29017160686427457,
+      "admitted_fraction": 0.8772752344180915
+    },
+    "previous_candidate_30000": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.4297896486310854,
+      "roc_auc": 0.6924427127838882,
+      "accuracy": 0.8234969663541092,
+      "balanced_accuracy": 0.5448819761835699,
+      "precision": 0.8368284975581729,
+      "recall": 0.9758793969849247,
+      "f1": 0.9010207237859574,
+      "true_positive": 2913,
+      "false_positive": 568,
+      "true_negative": 73,
+      "false_negative": 72,
+      "threshold": 0.6,
+      "specificity": 0.11388455538221529,
+      "admitted_fraction": 0.9600110314396029
+    },
+    "expanded_60000": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.4285204885912289,
+      "roc_auc": 0.6958596936842297,
+      "accuracy": 0.8234969663541092,
+      "balanced_accuracy": 0.5479446112517867,
+      "precision": 0.8377989052146355,
+      "recall": 0.9742043551088777,
+      "f1": 0.9008674101610905,
+      "true_positive": 2908,
+      "false_positive": 563,
+      "true_negative": 78,
+      "false_negative": 77,
+      "threshold": 0.6,
+      "specificity": 0.12168486739469579,
+      "admitted_fraction": 0.9572531715388858
+    }
+  },
+  "expanded_test_at_validation_threshold": {
+    "examples": 3626,
+    "positive_rate": 0.8232211803640375,
+    "log_loss": 0.4285204885912289,
+    "roc_auc": 0.6958596936842297,
+    "accuracy": 0.7402095973524545,
+    "balanced_accuracy": 0.6400771407740732,
+    "precision": 0.8779134295227525,
+    "recall": 0.7949748743718593,
+    "f1": 0.8343881856540085,
+    "true_positive": 2373,
+    "false_positive": 330,
+    "true_negative": 311,
+    "false_negative": 612,
+    "threshold": 0.785,
+    "specificity": 0.48517940717628705,
+    "admitted_fraction": 0.7454495311638168
+  },
+  "test_ranking": {
+    "active_30000": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3559376488788083,
+        "mrr": 0.30824758639334887
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3564871509772589,
+        "mrr": 0.3094490929532626
+      },
+      "ratings_10": {
+        "cases": 51,
+        "hit_at_10": 0.5490196078431373,
+        "ndcg_at_10": 0.31579675732938167,
+        "mrr": 0.2574551652331511
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.575,
+        "ndcg_at_10": 0.362431731689843,
+        "mrr": 0.3116233466870941
+      },
+      "ratings_6": {
+        "cases": 166,
+        "hit_at_10": 0.6024096385542169,
+        "ndcg_at_10": 0.3649483619488336,
+        "mrr": 0.3082617686652928
+      }
+    },
+    "previous_candidate_30000": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3559376488788083,
+        "mrr": 0.30824758639334887
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.54,
+        "ndcg_at_10": 0.34524186256644623,
+        "mrr": 0.3014627710746122
+      },
+      "ratings_10": {
+        "cases": 51,
+        "hit_at_10": 0.5882352941176471,
+        "ndcg_at_10": 0.351582875566977,
+        "mrr": 0.29258187060359836
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3496962498117373,
+        "mrr": 0.30044532945113167
+      },
+      "ratings_6": {
+        "cases": 166,
+        "hit_at_10": 0.6807228915662651,
+        "ndcg_at_10": 0.42551748674337025,
+        "mrr": 0.3586683668085133
+      }
+    },
+    "expanded_60000": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.525,
+        "ndcg_at_10": 0.32974635735192837,
+        "mrr": 0.28775086401573086
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.5275,
+        "ndcg_at_10": 0.32882827416819965,
+        "mrr": 0.28530939826821355
+      },
+      "ratings_10": {
+        "cases": 51,
+        "hit_at_10": 0.5294117647058824,
+        "ndcg_at_10": 0.3086705216957812,
+        "mrr": 0.25678922013353583
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.54,
+        "ndcg_at_10": 0.3391334257709343,
+        "mrr": 0.2952396565638671
+      },
+      "ratings_6": {
+        "cases": 166,
+        "hit_at_10": 0.6265060240963856,
+        "ndcg_at_10": 0.4023356026681371,
+        "mrr": 0.3482146410388224
+      }
+    },
+    "fallback_30000": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3559376488788083,
+        "mrr": 0.30824758639334887
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.56,
+        "ndcg_at_10": 0.3576650325503289,
+        "mrr": 0.3110520575671203
+      },
+      "ratings_10": {
+        "cases": 51,
+        "hit_at_10": 0.7058823529411765,
+        "ndcg_at_10": 0.43847080320198745,
+        "mrr": 0.3706435687548867
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.59,
+        "ndcg_at_10": 0.3859345357835224,
+        "mrr": 0.33728470859527704
+      },
+      "ratings_6": {
+        "cases": 166,
+        "hit_at_10": 0.7048192771084337,
+        "ndcg_at_10": 0.4561725795783242,
+        "mrr": 0.3923293857578086
+      }
+    },
+    "fallback_60000": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.525,
+        "ndcg_at_10": 0.32974635735192837,
+        "mrr": 0.28775086401573086
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.5275,
+        "ndcg_at_10": 0.3328857580589022,
+        "mrr": 0.29128035972816774
+      },
+      "ratings_10": {
+        "cases": 51,
+        "hit_at_10": 0.6862745098039216,
+        "ndcg_at_10": 0.4391195215358994,
+        "mrr": 0.37861591098991176
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.5825,
+        "ndcg_at_10": 0.3731534054888268,
+        "mrr": 0.3253847680607931
+      },
+      "ratings_6": {
+        "cases": 166,
+        "hit_at_10": 0.6807228915662651,
+        "ndcg_at_10": 0.4439566037172456,
+        "mrr": 0.38504058975639266
+      }
+    }
+  },
+  "ranking_difference_vs_active": {
+    "ratings_1": {
+      "delta": -0.027658876809059273,
+      "interval_95": [
+        -0.043235927103234074,
+        -0.011911894051222395
+      ]
+    },
+    "ratings_10": {
+      "delta": -0.007126235633600509,
+      "interval_95": [
+        -0.0714029496893474,
+        0.05845692602294417
+      ]
+    },
+    "ratings_3": {
+      "delta": -0.02329830591890875,
+      "interval_95": [
+        -0.038380001745752415,
+        -0.0075211982388997175
+      ]
+    },
+    "ratings_6": {
+      "delta": 0.037387240719303425,
+      "interval_95": [
+        -0.002374244757658454,
+        0.0802423840446093
+      ]
+    }
+  },
+  "active_model_changed": false,
+  "deployment": "Experimental artifact only; do not install the meta-model alone without its matching support models and probability inputs."
+}

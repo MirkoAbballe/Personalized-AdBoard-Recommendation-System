@@ -1,0 +1,118 @@
+{
+  "manifest": {
+    "version": 1,
+    "dataset_sha256": "e9cd57e623f80f2edcfd290efe14f0c1543dd8f8ff52fb76dd3465dca48015dc",
+    "baseline_ratings_sha256": "aad249e6b1f8e0d133874a6173d9159bf096fce74ab739162cd8721729a4cfeb",
+    "previous_classification_sha256": "01c198da384e2287522ada9be16938fa7a11b7efb456ba7c958c4f155d228f27",
+    "baseline_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828",
+    "previous_candidate_sha256": "53230fc1ce6edf947e628bf2acdc17985dbdcbba9da7ec07e77d1f1de3816baa",
+    "feature_names": [
+      "content_score",
+      "item_cf_signal",
+      "user_cf_signal",
+      "popularity_score",
+      "rating_bias",
+      "rating_dispersion",
+      "positive_rating_rate",
+      "profile_confidence",
+      "semantic_confidence",
+      "item_cf_confidence",
+      "user_cf_confidence",
+      "item_cf_available",
+      "user_cf_available",
+      "content_x_profile",
+      "item_x_confidence",
+      "user_x_confidence"
+    ],
+    "method": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "targets": "up to 5 real positive and 20 real negative targets per train user; inverse target-count weights per user",
+    "calibration": "fixed 30% original validation users, separate deterministic hash, scalar logistic calibration",
+    "threshold": "validation only: maximize balanced accuracy, recall >= 0.80 and precision >= original meta at 0.60",
+    "evaluation": "Original validation/test users, histories, targets, 101-candidate pools and profile lengths fixed; only support data and trained coefficients differ",
+    "ranking_users": 400,
+    "profile_counts": [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    "caveats": [
+      "Repeatedly examined test; exploratory internal benchmark, not a new untouched external test",
+      "Fixed catalog; timestamp retained in export but training still uses deterministic non-temporal histories",
+      "Additional validation/test users from the 60k sample are not used for model or threshold selection"
+    ]
+  },
+  "candidate": "logistic_60000_cap20",
+  "threshold": 0.785,
+  "validation": {
+    "classification_at_060": {
+      "examples": 2680,
+      "positive_rate": 0.8067164179104478,
+      "log_loss": 0.45705501618367905,
+      "roc_auc": 0.6749974998124859,
+      "accuracy": 0.8130597014925374,
+      "balanced_accuracy": 0.5420986931162695,
+      "precision": 0.8202853837254146,
+      "recall": 0.9838112858464385,
+      "f1": 0.8946372239747635,
+      "true_positive": 2127,
+      "false_positive": 466,
+      "true_negative": 52,
+      "false_negative": 35,
+      "threshold": 0.6,
+      "specificity": 0.10038610038610038,
+      "admitted_fraction": 0.9675373134328358
+    },
+    "classification_at_tuned_threshold": {
+      "examples": 2680,
+      "positive_rate": 0.8067164179104478,
+      "log_loss": 0.45705501618367905,
+      "roc_auc": 0.6749974998124859,
+      "accuracy": 0.735820895522388,
+      "balanced_accuracy": 0.624875437086353,
+      "precision": 0.858128078817734,
+      "recall": 0.8057354301572618,
+      "f1": 0.8311068702290076,
+      "true_positive": 1742,
+      "false_positive": 288,
+      "true_negative": 230,
+      "false_negative": 420,
+      "threshold": 0.785,
+      "specificity": 0.444015444015444,
+      "admitted_fraction": 0.7574626865671642
+    },
+    "ranking": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.5525,
+        "ndcg_at_10": 0.31822402637769104,
+        "mrr": 0.2617256922738365
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.545,
+        "ndcg_at_10": 0.3148494997216482,
+        "mrr": 0.25988361316702374
+      },
+      "ratings_10": {
+        "cases": 50,
+        "hit_at_10": 0.64,
+        "ndcg_at_10": 0.3655913769130279,
+        "mrr": 0.29705448726404005
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.5475,
+        "ndcg_at_10": 0.3176218415420018,
+        "mrr": 0.26387942683480625
+      },
+      "ratings_6": {
+        "cases": 173,
+        "hit_at_10": 0.5838150289017341,
+        "ndcg_at_10": 0.36935700833128193,
+        "mrr": 0.32225425436855654
+      }
+    }
+  }
+}

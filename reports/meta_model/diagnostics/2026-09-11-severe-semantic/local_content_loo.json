@@ -1,0 +1,3862 @@
+[
+  {
+    "item_id": "B00002SWBG",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3919733597408079,
+    "semantic_positive_only": 0.6780478632232869,
+    "content_current": 0.44591697038993927,
+    "content_positive_only": 0.6175616724794267
+  },
+  {
+    "item_id": "B00005NZ1G",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4062164410408574,
+    "semantic_positive_only": 0.709553097659188,
+    "content_current": 0.454462819169969,
+    "content_positive_only": 0.6364648131409674
+  },
+  {
+    "item_id": "B000B8N3BY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.314763752185878,
+    "semantic_positive_only": 0.6588039392629721,
+    "content_current": 0.33991885737213284,
+    "content_positive_only": 0.5463429696183892
+  },
+  {
+    "item_id": "B000BSKO84",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.45929341642008475,
+    "semantic_positive_only": 0.6631513911502986,
+    "content_current": 0.5244538907611418,
+    "content_positive_only": 0.6467686755992701
+  },
+  {
+    "item_id": "B000C1MY1A",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3789427022775362,
+    "semantic_positive_only": 0.6220993933365534,
+    "content_current": 0.47476334863924896,
+    "content_positive_only": 0.6206573632746593
+  },
+  {
+    "item_id": "B000C1UEWG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2754454161750858,
+    "semantic_positive_only": 0.6431713942688346,
+    "content_current": 0.2861691256069274,
+    "content_positive_only": 0.5068047124631767
+  },
+  {
+    "item_id": "B000E9VKUQ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.38614091971201053,
+    "semantic_positive_only": 0.7440208443489593,
+    "content_current": 0.4790822790999336,
+    "content_positive_only": 0.6938102338821028
+  },
+  {
+    "item_id": "B000EDRQCS",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.25813880854428994,
+    "semantic_positive_only": 0.6166727771360633,
+    "content_current": 0.2661704424137313,
+    "content_positive_only": 0.48129082356879527
+  },
+  {
+    "item_id": "B000ODQFYS",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2739204576133106,
+    "semantic_positive_only": 0.598846992314924,
+    "content_current": 0.2741430393587512,
+    "content_positive_only": 0.4690989601797192
+  },
+  {
+    "item_id": "B000P6USJ2",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.32114448999435863,
+    "semantic_positive_only": 0.6052820512665189,
+    "content_current": 0.3437473000572212,
+    "content_positive_only": 0.5142298368205174
+  },
+  {
+    "item_id": "B0013FZU7O",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.37016955266955276,
+    "semantic_signed": 0.31575171790273726,
+    "semantic_positive_only": 0.69584025352431,
+    "content_current": 0.33751885180946345,
+    "content_positive_only": 0.565571973182407
+  },
+  {
+    "item_id": "B00142MD62",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3331178083610261,
+    "semantic_positive_only": 0.7340686365843991,
+    "content_current": 0.35737140651733723,
+    "content_positive_only": 0.597941903451361
+  },
+  {
+    "item_id": "B00168QWV6",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.35890296241639474,
+    "semantic_positive_only": 0.7066440743734437,
+    "content_current": 0.37433889144695087,
+    "content_positive_only": 0.5829835586211802
+  },
+  {
+    "item_id": "B0016KH254",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3864902519469903,
+    "semantic_positive_only": 0.6572440280459502,
+    "content_current": 0.38295475722880024,
+    "content_positive_only": 0.5454070228881762
+  },
+  {
+    "item_id": "B001EHD9N8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.4085751609271474,
+    "semantic_positive_only": 0.7135115613509081,
+    "content_current": 0.45735390337447024,
+    "content_positive_only": 0.6403157436287267
+  },
+  {
+    "item_id": "B001ELJDWU",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.43410367526043725,
+    "semantic_positive_only": 0.7060341331215485,
+    "content_current": 0.4711951597017169,
+    "content_positive_only": 0.6343534344183837
+  },
+  {
+    "item_id": "B001EYUXL2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3653755259379257,
+    "semantic_positive_only": 0.7127515655258642,
+    "content_current": 0.42995827010821,
+    "content_positive_only": 0.638383893860973
+  },
+  {
+    "item_id": "B001F8188Y",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.3527782139811256,
+    "semantic_positive_only": 0.7841888706893231,
+    "content_current": 0.42092403066140266,
+    "content_positive_only": 0.6797704246863212
+  },
+  {
+    "item_id": "B001F8O4US",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3533390403620365,
+    "semantic_positive_only": 0.6326793470534888,
+    "content_current": 0.36306403027782796,
+    "content_positive_only": 0.5306682142926993
+  },
+  {
+    "item_id": "B001G60LBK",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.41421215723626664,
+    "semantic_positive_only": 0.7189790036432331,
+    "content_current": 0.4592602488872145,
+    "content_positive_only": 0.6421203567313944
+  },
+  {
+    "item_id": "B001NZ1ZDW",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.38139249639249634,
+    "semantic_signed": 0.31962713535548387,
+    "semantic_positive_only": 0.6462110929132268,
+    "content_current": 0.3443332797702889,
+    "content_positive_only": 0.5402836543049345
+  },
+  {
+    "item_id": "B0021G9ZIE",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.35168348631925017,
+    "semantic_positive_only": 0.666373629094243,
+    "content_current": 0.36851081329227164,
+    "content_positive_only": 0.5573248989572673
+  },
+  {
+    "item_id": "B0027TUK7A",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2985137085137085,
+    "semantic_signed": 0.24844883421097197,
+    "semantic_positive_only": 0.5912389405973544,
+    "content_current": 0.2684747839320666,
+    "content_positive_only": 0.47414884776389604
+  },
+  {
+    "item_id": "B002H0OWLE",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.3967939404077005,
+    "semantic_positive_only": 0.7035337850771072,
+    "content_current": 0.4502851710628021,
+    "content_positive_only": 0.6343290778644461
+  },
+  {
+    "item_id": "B002I092MM",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.38978294746582165,
+    "semantic_positive_only": 0.7546518477076454,
+    "content_current": 0.4460785752976748,
+    "content_positive_only": 0.664999915442769
+  },
+  {
+    "item_id": "B002I0K3PM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4154774660483227,
+    "semantic_positive_only": 0.7121577291250332,
+    "content_current": 0.4600194341744482,
+    "content_positive_only": 0.6380275920204744
+  },
+  {
+    "item_id": "B002K2OHZU",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.4012337662337662,
+    "semantic_signed": 0.331438206037781,
+    "semantic_positive_only": 0.7010229663882024,
+    "content_current": 0.35935643011617513,
+    "content_positive_only": 0.5811072863264279
+  },
+  {
+    "item_id": "B002VKVZ1A",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.346629904855151,
+    "semantic_positive_only": 0.7300119426195869,
+    "content_current": 0.45389555654945424,
+    "content_positive_only": 0.6839247792081158
+  },
+  {
+    "item_id": "B002ZQ3K2W",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.23509312854048092,
+    "semantic_positive_only": 0.6310781179458198,
+    "content_current": 0.25084664191505335,
+    "content_positive_only": 0.4884376355582567
+  },
+  {
+    "item_id": "B00363V3M2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3496855670303929,
+    "semantic_positive_only": 0.6749970733681436,
+    "content_current": 0.36731206171895725,
+    "content_positive_only": 0.5624989655216077
+  },
+  {
+    "item_id": "B003LW4LJK",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2985137085137085,
+    "semantic_signed": 0.26958873944134787,
+    "semantic_positive_only": 0.6776011218541154,
+    "content_current": 0.2811587270702921,
+    "content_positive_only": 0.5259661565179525
+  },
+  {
+    "item_id": "B003NX6U4G",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3760633251842018,
+    "semantic_positive_only": 0.7891618070195724,
+    "content_current": 0.43637094965597567,
+    "content_positive_only": 0.684230038757198
+  },
+  {
+    "item_id": "B003O680RM",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.3931631730227737,
+    "semantic_positive_only": 0.7296520651270813,
+    "content_current": 0.44810671063184604,
+    "content_positive_only": 0.6500000458944306
+  },
+  {
+    "item_id": "B003O6E620",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.3767092751348546,
+    "semantic_positive_only": 0.7666410555912573,
+    "content_current": 0.43823437189909453,
+    "content_positive_only": 0.6721934401729361
+  },
+  {
+    "item_id": "B00434J74Y",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.3127088437484777,
+    "semantic_positive_only": 0.5770639025818244,
+    "content_current": 0.2959196785434589,
+    "content_positive_only": 0.4545327138434669
+  },
+  {
+    "item_id": "B0044A3QMG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.307804762803697,
+    "semantic_positive_only": 0.6950333902684994,
+    "content_current": 0.33574346374282427,
+    "content_positive_only": 0.5680806402217057
+  },
+  {
+    "item_id": "B004CHZKH0",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.38913097842591654,
+    "semantic_positive_only": 0.7091117809735094,
+    "content_current": 0.44568739387373174,
+    "content_positive_only": 0.6376758754022874
+  },
+  {
+    "item_id": "B004RMK57U",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4380370961871597,
+    "semantic_positive_only": 0.7261042130009225,
+    "content_current": 0.4735552122577503,
+    "content_positive_only": 0.6463954823460081
+  },
+  {
+    "item_id": "B004U5U1BE",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3062623899066893,
+    "semantic_positive_only": 0.7839621201189575,
+    "content_current": 0.4311551612167409,
+    "content_positive_only": 0.7177749993441018
+  },
+  {
+    "item_id": "B005669IE2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4149689591178475,
+    "semantic_positive_only": 0.6964334916206654,
+    "content_current": 0.459714330016163,
+    "content_positive_only": 0.6285930495178538
+  },
+  {
+    "item_id": "B005ADORGK",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3549459382190862,
+    "semantic_positive_only": 0.7276727802312631,
+    "content_current": 0.3719646769285657,
+    "content_positive_only": 0.5956007821358719
+  },
+  {
+    "item_id": "B005HFAY22",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.27955242966463145,
+    "semantic_positive_only": 0.6797054027465924,
+    "content_current": 0.2901297261970473,
+    "content_positive_only": 0.5302215100462239
+  },
+  {
+    "item_id": "B005OJ4N6E",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3889259520801345,
+    "semantic_positive_only": 0.6993537660091113,
+    "content_current": 0.48075329852080795,
+    "content_positive_only": 0.667009986878194
+  },
+  {
+    "item_id": "B0062UOBW0",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.36199597324635435,
+    "semantic_positive_only": 0.7897431538768824,
+    "content_current": 0.4279305384932672,
+    "content_positive_only": 0.684578846871584
+  },
+  {
+    "item_id": "B006UCU9NA",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.3622505981271281,
+    "semantic_positive_only": 0.5420835368649523,
+    "content_current": 0.32714112366704173,
+    "content_positive_only": 0.4350408869097362
+  },
+  {
+    "item_id": "B007R4X3AG",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.39758797898518455,
+    "semantic_positive_only": 0.7037151454339577,
+    "content_current": 0.44780988966383806,
+    "content_positive_only": 0.6314861895331019
+  },
+  {
+    "item_id": "B0086VPUHI",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.3744376729403366,
+    "semantic_positive_only": 0.7353165892264159,
+    "content_current": 0.43391970603692925,
+    "content_positive_only": 0.6504470558085769
+  },
+  {
+    "item_id": "B009KZUXNK",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.38938121104399054,
+    "semantic_positive_only": 0.7280644629502045,
+    "content_current": 0.4443616811718489,
+    "content_positive_only": 0.6475716323155772
+  },
+  {
+    "item_id": "B009Y698A4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.24591509327852357,
+    "semantic_positive_only": 0.6776596674653003,
+    "content_current": 0.257339820757879,
+    "content_positive_only": 0.516386565269945
+  },
+  {
+    "item_id": "B00AKIPBNS",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.3818141083898314,
+    "semantic_positive_only": 0.7235521616516286,
+    "content_current": 0.4412972718520807,
+    "content_positive_only": 0.646340103809159
+  },
+  {
+    "item_id": "B00BMJ7IO4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3874284976001599,
+    "semantic_positive_only": 0.6900143440619065,
+    "content_current": 0.47985482583282324,
+    "content_positive_only": 0.6614063337098712
+  },
+  {
+    "item_id": "B00CA7FPM4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.30734152945615206,
+    "semantic_positive_only": 0.6840515348332479,
+    "content_current": 0.3354655237342973,
+    "content_positive_only": 0.5614915269605547
+  },
+  {
+    "item_id": "B00D3T6KMW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.36698757089100115,
+    "semantic_positive_only": 0.6721969405401242,
+    "content_current": 0.37918965653171466,
+    "content_positive_only": 0.5623152783211885
+  },
+  {
+    "item_id": "B00DBYJ616",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.3058127716296106,
+    "semantic_positive_only": 0.6119283628254493,
+    "content_current": 0.2932784277685312,
+    "content_positive_only": 0.47694778248603437
+  },
+  {
+    "item_id": "B00DSPS2UY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.35396943044154067,
+    "semantic_positive_only": 0.6692099360951514,
+    "content_current": 0.3713787722620384,
+    "content_positive_only": 0.5605230756542049
+  },
+  {
+    "item_id": "B00E362W9O",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.43452353830826057,
+    "semantic_positive_only": 0.7395177731361116,
+    "content_current": 0.5095919638940473,
+    "content_positive_only": 0.6925885047907578
+  },
+  {
+    "item_id": "B00FA1CLEW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.37620225237366567,
+    "semantic_positive_only": 0.7836325770079853,
+    "content_current": 0.43793015824238124,
+    "content_positive_only": 0.682388353022973
+  },
+  {
+    "item_id": "B00HM1XPN4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4249164926462168,
+    "semantic_positive_only": 0.7297296842813557,
+    "content_current": 0.46568285013318467,
+    "content_positive_only": 0.6485707651142679
+  },
+  {
+    "item_id": "B00HRW5MGG",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4394561995979239,
+    "semantic_positive_only": 0.6908452717117234,
+    "content_current": 0.4744066743042089,
+    "content_positive_only": 0.6252401175724885
+  },
+  {
+    "item_id": "B00HZ2DOO0",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2808827055218482,
+    "semantic_positive_only": 0.6316566586933591,
+    "content_current": 0.2783203881038737,
+    "content_positive_only": 0.4887847600067803
+  },
+  {
+    "item_id": "B00J36JQP2",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2644967259879045,
+    "semantic_positive_only": 0.6046789372446878,
+    "content_current": 0.26848880038350753,
+    "content_positive_only": 0.4725981271375775
+  },
+  {
+    "item_id": "B00K6DMPBI",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.38063042535027536,
+    "semantic_positive_only": 0.6587732307479338,
+    "content_current": 0.37794246877437876,
+    "content_positive_only": 0.5448281520129739
+  },
+  {
+    "item_id": "B00LJPKRW6",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.4197260946892558,
+    "semantic_positive_only": 0.7627849726467827,
+    "content_current": 0.4640444636317353,
+    "content_positive_only": 0.6698797904062515
+  },
+  {
+    "item_id": "B00LZL83M0",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.42282989602056764,
+    "semantic_positive_only": 0.7316603110378587,
+    "content_current": 0.5010956648850678,
+    "content_positive_only": 0.6863939138954425
+  },
+  {
+    "item_id": "B00NETKFJU",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.37573942658698184,
+    "semantic_positive_only": 0.738076170490758,
+    "content_current": 0.43765246277037095,
+    "content_positive_only": 0.6550545091126366
+  },
+  {
+    "item_id": "B00NEU44D2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3548504920494284,
+    "semantic_positive_only": 0.7961559410273563,
+    "content_current": 0.4236432497751116,
+    "content_positive_only": 0.6884265191618684
+  },
+  {
+    "item_id": "B00O0ADT5O",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.389392241062384,
+    "semantic_positive_only": 0.7220779810146035,
+    "content_current": 0.4810330719101577,
+    "content_positive_only": 0.6806445158814893
+  },
+  {
+    "item_id": "B00PDSME8K",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3833977837156005,
+    "semantic_positive_only": 0.7544203198238834,
+    "content_current": 0.4774363975020876,
+    "content_positive_only": 0.7000499191670573
+  },
+  {
+    "item_id": "B00QBUPG4S",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.37198668620183806,
+    "semantic_positive_only": 0.7781809372194955,
+    "content_current": 0.4339249662665574,
+    "content_positive_only": 0.6776415168771519
+  },
+  {
+    "item_id": "B00SPI1B2K",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.3225572091333602,
+    "semantic_positive_only": 0.654242131927379,
+    "content_current": 0.31443620138189204,
+    "content_positive_only": 0.5134471550583033
+  },
+  {
+    "item_id": "B00TAA3ZE4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.27347360175674407,
+    "semantic_positive_only": 0.6470534553358678,
+    "content_current": 0.2849860369559224,
+    "content_positive_only": 0.5091339491033966
+  },
+  {
+    "item_id": "B00UB7A2OG",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.23658811972123317,
+    "semantic_positive_only": 0.6758006952983993,
+    "content_current": 0.2643511402310083,
+    "content_positive_only": 0.527878685577308
+  },
+  {
+    "item_id": "B00UK3X3L0",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.4312312962196938,
+    "semantic_positive_only": 0.7410052942764223,
+    "content_current": 0.5034575277318163,
+    "content_positive_only": 0.6893219265658533
+  },
+  {
+    "item_id": "B00XIP9XKC",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.27913874892488355,
+    "semantic_positive_only": 0.7460465518877843,
+    "content_current": 0.3185438554155362,
+    "content_positive_only": 0.5986885371932766
+  },
+  {
+    "item_id": "B00XKTVCW8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3156085375140993,
+    "semantic_positive_only": 0.7039566859755532,
+    "content_current": 0.3483622365055736,
+    "content_positive_only": 0.5813711255824459
+  },
+  {
+    "item_id": "B00XLGKT10",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3288402711430734,
+    "semantic_positive_only": 0.7018558045072507,
+    "content_current": 0.356301276682958,
+    "content_positive_only": 0.5801105967014644
+  },
+  {
+    "item_id": "B00ZSDTIGG",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.52015625,
+    "semantic_signed": 0.42929136531003553,
+    "semantic_positive_only": 0.7501420069501248,
+    "content_current": 0.46563731918602136,
+    "content_positive_only": 0.6581477041700748
+  },
+  {
+    "item_id": "B010KYDNDG",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.4290378682254504,
+    "semantic_positive_only": 0.7030919362531733,
+    "content_current": 0.46667982320799756,
+    "content_positive_only": 0.6311122640246314
+  },
+  {
+    "item_id": "B011VRDFAM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.35254603832589126,
+    "semantic_positive_only": 0.7683138817422925,
+    "content_current": 0.4589253502682621,
+    "content_positive_only": 0.7083860563181028
+  },
+  {
+    "item_id": "B013W8LQ7C",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.4327796902079255,
+    "semantic_positive_only": 0.6450916919830465,
+    "content_current": 0.40923202768896894,
+    "content_positive_only": 0.5366192287540414
+  },
+  {
+    "item_id": "B016A21ZDW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.26670504538040857,
+    "semantic_positive_only": 0.6541408191406362,
+    "content_current": 0.26981379201900996,
+    "content_positive_only": 0.5022752562751465
+  },
+  {
+    "item_id": "B017XKLYFE",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2585052920529278,
+    "semantic_positive_only": 0.595223444765194,
+    "content_current": 0.26489394002252153,
+    "content_positive_only": 0.4669248316498812
+  },
+  {
+    "item_id": "B0193VUOLQ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.34725281292401866,
+    "semantic_positive_only": 0.7034998617874895,
+    "content_current": 0.3579159013186248,
+    "content_positive_only": 0.5716641306367073
+  },
+  {
+    "item_id": "B019H0RHE0",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.457216709961705,
+    "semantic_positive_only": 0.6786367126816212,
+    "content_current": 0.5217277532497503,
+    "content_positive_only": 0.6545797548817001
+  },
+  {
+    "item_id": "B019K0CV66",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.30886778594091324,
+    "semantic_positive_only": 0.718100501811743,
+    "content_current": 0.3428213930652695,
+    "content_positive_only": 0.5883610225877673
+  },
+  {
+    "item_id": "B01AFRASPY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.39942889189917613,
+    "semantic_positive_only": 0.6601127588550291,
+    "content_current": 0.3986544491366196,
+    "content_positive_only": 0.5550647693101314
+  },
+  {
+    "item_id": "B01BHMS88A",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.4300486395174157,
+    "semantic_positive_only": 0.6895360333914866,
+    "content_current": 0.46728628598317673,
+    "content_positive_only": 0.6229787223076193
+  },
+  {
+    "item_id": "B01BNTP2BS",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.23434410483062296,
+    "semantic_positive_only": 0.7103600181753209,
+    "content_current": 0.2615083388002497,
+    "content_positive_only": 0.5471178868070684
+  },
+  {
+    "item_id": "B01BXYFJJS",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2985137085137085,
+    "semantic_signed": 0.2966571373190959,
+    "semantic_positive_only": 0.6175359304195475,
+    "content_current": 0.29739976579694094,
+    "content_positive_only": 0.48992704165721185
+  },
+  {
+    "item_id": "B01C2HD24Y",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.24541702779423225,
+    "semantic_positive_only": 0.6405524577445002,
+    "content_current": 0.26815209257841527,
+    "content_positive_only": 0.505233350548576
+  },
+  {
+    "item_id": "B01CJNHEEK",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.4106771223203371,
+    "semantic_positive_only": 0.7620308534083569,
+    "content_current": 0.45566337566492954,
+    "content_positive_only": 0.6664756143177414
+  },
+  {
+    "item_id": "B01E9SNNGG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2724280464812805,
+    "semantic_positive_only": 0.6522949420784695,
+    "content_current": 0.2843587037906442,
+    "content_positive_only": 0.5122788411489576
+  },
+  {
+    "item_id": "B01EY96W72",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.30399011370190704,
+    "semantic_positive_only": 0.6223764871723232,
+    "content_current": 0.30329594412302013,
+    "content_positive_only": 0.49432776820526986
+  },
+  {
+    "item_id": "B01F45DXW2",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2983385479894441,
+    "semantic_positive_only": 0.5850520789509944,
+    "content_current": 0.2887938935844313,
+    "content_positive_only": 0.4608220121613615
+  },
+  {
+    "item_id": "B01FJSQ5U6",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2755093119320995,
+    "semantic_positive_only": 0.7240461347093492,
+    "content_current": 0.28620746306113565,
+    "content_positive_only": 0.5553295567274854
+  },
+  {
+    "item_id": "B01G31X5H4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.35741381518429804,
+    "semantic_positive_only": 0.67158772314699,
+    "content_current": 0.3640125026747924,
+    "content_positive_only": 0.5525168474524076
+  },
+  {
+    "item_id": "B01GRY9VIY",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.4213744153771946,
+    "semantic_positive_only": 0.7389569960385061,
+    "content_current": 0.46208175149904407,
+    "content_positive_only": 0.652631299895831
+  },
+  {
+    "item_id": "B01H4JOSEI",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3577164775736647,
+    "semantic_positive_only": 0.7133462723787949,
+    "content_current": 0.3656904926048049,
+    "content_positive_only": 0.579068369487883
+  },
+  {
+    "item_id": "B01H5T2V9G",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3773192894008704,
+    "semantic_positive_only": 0.7542268237079186,
+    "content_current": 0.47378930091324956,
+    "content_positive_only": 0.6999338214974784
+  },
+  {
+    "item_id": "B01H5W6K9K",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.24481025818243585,
+    "semantic_positive_only": 0.7461154151574796,
+    "content_current": 0.26629163831494496,
+    "content_positive_only": 0.5670747324999712
+  },
+  {
+    "item_id": "B01HBUDQG6",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.31350152330318937,
+    "semantic_positive_only": 0.6825938189650338,
+    "content_current": 0.30750639738739705,
+    "content_positive_only": 0.5289617747845037
+  },
+  {
+    "item_id": "B01HEG2208",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.32087487751893057,
+    "semantic_positive_only": 0.6829296531626956,
+    "content_current": 0.3435855325719644,
+    "content_positive_only": 0.5608183979582234
+  },
+  {
+    "item_id": "B01HTKX2W6",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.3555313618420125,
+    "semantic_positive_only": 0.6801009530889226,
+    "content_current": 0.36288303066942107,
+    "content_positive_only": 0.5576247854175671
+  },
+  {
+    "item_id": "B01I25Z5F4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.39428941029044456,
+    "semantic_positive_only": 0.6852614383721145,
+    "content_current": 0.3876342522348728,
+    "content_positive_only": 0.5622174690838748
+  },
+  {
+    "item_id": "B01K9NXW66",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.30033438101466337,
+    "semantic_positive_only": 0.6834785386063433,
+    "content_current": 0.33126123466940405,
+    "content_positive_only": 0.561147729224412
+  },
+  {
+    "item_id": "B01LG04EBI",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.3109088229966257,
+    "semantic_positive_only": 0.7138656826155233,
+    "content_current": 0.33610950736218903,
+    "content_positive_only": 0.5778836231335276
+  },
+  {
+    "item_id": "B01LXZTQB1",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2544895970370661,
+    "semantic_positive_only": 0.5983280418871189,
+    "content_current": 0.2624845230130045,
+    "content_positive_only": 0.46878758992303615
+  },
+  {
+    "item_id": "B01MA5B7XN",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3313162781754788,
+    "semantic_positive_only": 0.692847409484499,
+    "content_current": 0.35629048840600885,
+    "content_positive_only": 0.5732091671914209
+  },
+  {
+    "item_id": "B01MRU6L09",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.253182180079743,
+    "semantic_positive_only": 0.6731148994838042,
+    "content_current": 0.26170007283861063,
+    "content_positive_only": 0.5136597044810474
+  },
+  {
+    "item_id": "B01N3Q5HZ9",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.4323575655593602,
+    "semantic_positive_only": 0.6732646821760193,
+    "content_current": 0.471623346153798,
+    "content_positive_only": 0.6161676161237934
+  },
+  {
+    "item_id": "B01N5OLCK4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.33299349688297386,
+    "semantic_positive_only": 0.7080790883835555,
+    "content_current": 0.3587932121268983,
+    "content_positive_only": 0.5838445670272473
+  },
+  {
+    "item_id": "B06XSZJ16N",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.2564729335712971,
+    "semantic_positive_only": 0.6376294315431191,
+    "content_current": 0.2732892435482617,
+    "content_positive_only": 0.5019831423313549
+  },
+  {
+    "item_id": "B06Y2GDXMC",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.37285021117075595,
+    "semantic_positive_only": 0.755670845042672,
+    "content_current": 0.43444308124790815,
+    "content_positive_only": 0.6641354615710577
+  },
+  {
+    "item_id": "B071JB97FH",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.4107469752291831,
+    "semantic_positive_only": 0.7001014386054787,
+    "content_current": 0.49236579877387343,
+    "content_positive_only": 0.6659784767996508
+  },
+  {
+    "item_id": "B073XGT6MW",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4153277938811105,
+    "semantic_positive_only": 0.7492485044316102,
+    "content_current": 0.45992963087412086,
+    "content_positive_only": 0.6602820572044207
+  },
+  {
+    "item_id": "B0747LF53N",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.28689670534389444,
+    "semantic_positive_only": 0.7662881789840246,
+    "content_current": 0.32963874470705823,
+    "content_positive_only": 0.6172736288911362
+  },
+  {
+    "item_id": "B074QPNH9L",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.38076358491709905,
+    "semantic_positive_only": 0.7409932691528127,
+    "content_current": 0.4406669577684412,
+    "content_positive_only": 0.6568047683098694
+  },
+  {
+    "item_id": "B0756ZWKW5",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.39001082251082253,
+    "semantic_signed": 0.27718638698348785,
+    "semantic_positive_only": 0.7368238800081808,
+    "content_current": 0.32231616119442175,
+    "content_positive_only": 0.5980986570092375
+  },
+  {
+    "item_id": "B075NB5DM6",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.4016529843713626,
+    "semantic_positive_only": 0.8113632108349609,
+    "content_current": 0.4532005974409994,
+    "content_positive_only": 0.6990267333191583
+  },
+  {
+    "item_id": "B0768QPPZ9",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.28777789036687396,
+    "semantic_positive_only": 0.6318784028582758,
+    "content_current": 0.28245749901088923,
+    "content_positive_only": 0.4889178065057303
+  },
+  {
+    "item_id": "B076TPYHJP",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.2604646535081382,
+    "semantic_positive_only": 0.6994334598145191,
+    "content_current": 0.2675659493920402,
+    "content_positive_only": 0.5309472331758688
+  },
+  {
+    "item_id": "B07799WY99",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2730019797865726,
+    "semantic_positive_only": 0.6399206855024901,
+    "content_current": 0.2847030637738195,
+    "content_positive_only": 0.50485428720337
+  },
+  {
+    "item_id": "B077FX8NF2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.25364421834951933,
+    "semantic_positive_only": 0.6618440389831787,
+    "content_current": 0.30968725251043316,
+    "content_positive_only": 0.5546071448906287
+  },
+  {
+    "item_id": "B077MJRJDY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.32965453478143747,
+    "semantic_positive_only": 0.6638858721983348,
+    "content_current": 0.3567898348659765,
+    "content_positive_only": 0.5573286373161149
+  },
+  {
+    "item_id": "B077T6QC9Q",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.28882343753173384,
+    "semantic_positive_only": 0.8363342497533685,
+    "content_current": 0.3840270170644949,
+    "content_positive_only": 0.7125335043974756
+  },
+  {
+    "item_id": "B077TNGR8H",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.42796262030813526,
+    "semantic_positive_only": 0.7274202922589585,
+    "content_current": 0.5026951858212447,
+    "content_positive_only": 0.6823697889917387
+  },
+  {
+    "item_id": "B0785QT1MZ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3818210448797824,
+    "semantic_positive_only": 0.7606568153708136,
+    "content_current": 0.4750102405642331,
+    "content_positive_only": 0.7023117028588518
+  },
+  {
+    "item_id": "B078Y2Q37T",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.28858146320905886,
+    "semantic_positive_only": 0.6152563687051799,
+    "content_current": 0.28293964271620015,
+    "content_positive_only": 0.47894458601387274
+  },
+  {
+    "item_id": "B07BC6CNYM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3751376604428709,
+    "semantic_positive_only": 0.7636478316295733,
+    "content_current": 0.4724803235384498,
+    "content_positive_only": 0.7055864262504712
+  },
+  {
+    "item_id": "B07BHXPYPV",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.38482272792804273,
+    "semantic_positive_only": 0.7584806661324082,
+    "content_current": 0.4782913640295529,
+    "content_positive_only": 0.7024861269521722
+  },
+  {
+    "item_id": "B07BSVLHYD",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3417329793580084,
+    "semantic_positive_only": 0.7477900340703602,
+    "content_current": 0.45243751488753237,
+    "content_positive_only": 0.6960717477149434
+  },
+  {
+    "item_id": "B07BT1WB9G",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3402636522799327,
+    "semantic_positive_only": 0.661308140265011,
+    "content_current": 0.3616589128686811,
+    "content_positive_only": 0.5542856056597281
+  },
+  {
+    "item_id": "B07BZP7HML",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.396287542893566,
+    "semantic_positive_only": 0.7260144499655223,
+    "content_current": 0.44850548028159415,
+    "content_positive_only": 0.646341624524768
+  },
+  {
+    "item_id": "B07C2CS7H5",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.24908340098879822,
+    "semantic_positive_only": 0.6652990290814351,
+    "content_current": 0.26073719788043626,
+    "content_positive_only": 0.5104665747360183
+  },
+  {
+    "item_id": "B07C5WBKWF",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.40343435567012825,
+    "semantic_positive_only": 0.7322394124367981,
+    "content_current": 0.4894583406748042,
+    "content_positive_only": 0.6867413747348061
+  },
+  {
+    "item_id": "B07C7D1XVK",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.4530508099215289,
+    "semantic_positive_only": 0.6971890398305356,
+    "content_current": 0.5165492359529174,
+    "content_positive_only": 0.6630321738983214
+  },
+  {
+    "item_id": "B07CP7PGKB",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3593368880220152,
+    "semantic_positive_only": 0.7544846363771233,
+    "content_current": 0.4629998600859364,
+    "content_positive_only": 0.7000885090990012
+  },
+  {
+    "item_id": "B07CRN593Y",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3679817661701436,
+    "semantic_positive_only": 0.6832792932848113,
+    "content_current": 0.37828978120280765,
+    "content_positive_only": 0.5674682974716083
+  },
+  {
+    "item_id": "B07DBYS7DG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.38250085935815187,
+    "semantic_positive_only": 0.773668178395812,
+    "content_current": 0.47837835652398203,
+    "content_positive_only": 0.7130787479465781
+  },
+  {
+    "item_id": "B07DDJYBSW",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3460085548822786,
+    "semantic_positive_only": 0.736322232222253,
+    "content_current": 0.45352274656573077,
+    "content_positive_only": 0.6877109529697154
+  },
+  {
+    "item_id": "B07DXMDV9F",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3487250671493275,
+    "semantic_positive_only": 0.6440760514195307,
+    "content_current": 0.36029564635020256,
+    "content_positive_only": 0.5375062369123245
+  },
+  {
+    "item_id": "B07DZTLLDD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2457233119525723,
+    "semantic_positive_only": 0.6067721738300922,
+    "content_current": 0.26833586307341933,
+    "content_positive_only": 0.48496518019993123
+  },
+  {
+    "item_id": "B07FNBYS5K",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.41788725211436295,
+    "semantic_positive_only": 0.7367602732001022,
+    "content_current": 0.4996101921777087,
+    "content_positive_only": 0.6909340048291522
+  },
+  {
+    "item_id": "B07G317NY7",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.3701695526695527,
+    "semantic_signed": 0.322157558378461,
+    "semantic_positive_only": 0.6541432503390598,
+    "content_current": 0.3413623560948977,
+    "content_positive_only": 0.540553771271257
+  },
+  {
+    "item_id": "B07G8S96F8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.30323199085177166,
+    "semantic_positive_only": 0.635989175939949,
+    "content_current": 0.33299980057166906,
+    "content_positive_only": 0.5326541116245754
+  },
+  {
+    "item_id": "B07GCK667G",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.3146025504170115,
+    "semantic_positive_only": 0.5874808436429599,
+    "content_current": 0.3000486875373642,
+    "content_positive_only": 0.46377566347293325
+  },
+  {
+    "item_id": "B07GJXF562",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.23198739981748018,
+    "semantic_positive_only": 0.6642401042087097,
+    "content_current": 0.2504795971776454,
+    "content_positive_only": 0.5098312198123831
+  },
+  {
+    "item_id": "B07H3MR64X",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.354202253043747,
+    "semantic_positive_only": 0.7064023319212995,
+    "content_current": 0.3635819578868542,
+    "content_positive_only": 0.5749020052133857
+  },
+  {
+    "item_id": "B07HSW7J7C",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.36154473377385554,
+    "semantic_positive_only": 0.6762740221610456,
+    "content_current": 0.3744275617650349,
+    "content_positive_only": 0.5632651347973489
+  },
+  {
+    "item_id": "B07HY24YBR",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3467628820266935,
+    "semantic_positive_only": 0.7289030890279107,
+    "content_current": 0.3670548432131301,
+    "content_positive_only": 0.5963389674138604
+  },
+  {
+    "item_id": "B07JMKLPP6",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.2942793291173205,
+    "semantic_positive_only": 0.7085477469749084,
+    "content_current": 0.33406831897111383,
+    "content_positive_only": 0.5826293696856666
+  },
+  {
+    "item_id": "B07KFCD9V5",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.37777311034751043,
+    "semantic_positive_only": 0.6973454894965778,
+    "content_current": 0.3777244722691123,
+    "content_positive_only": 0.5694678997585527
+  },
+  {
+    "item_id": "B07KPZVVY2",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.40123376623376616,
+    "semantic_signed": 0.32561088321115267,
+    "semantic_positive_only": 0.708481696366628,
+    "content_current": 0.35586003642019803,
+    "content_positive_only": 0.5855825243134833
+  },
+  {
+    "item_id": "B07KRWJCQW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.41089547764293877,
+    "semantic_positive_only": 0.7211051004763092,
+    "content_current": 0.45874609340394507,
+    "content_positive_only": 0.6448718671039673
+  },
+  {
+    "item_id": "B07KXQS738",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.43447154151755535,
+    "semantic_positive_only": 0.7030870394835664,
+    "content_current": 0.47141587945598773,
+    "content_positive_only": 0.6325851782355945
+  },
+  {
+    "item_id": "B07L5RF5CW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3223300129111466,
+    "semantic_positive_only": 0.7204425289749241,
+    "content_current": 0.35239512174380194,
+    "content_positive_only": 0.5912626313820685
+  },
+  {
+    "item_id": "B07L9HTGBF",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2821295441789664,
+    "semantic_positive_only": 0.6021008790082132,
+    "content_current": 0.2790684912981447,
+    "content_positive_only": 0.47105129219569275
+  },
+  {
+    "item_id": "B07LBBX1X7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.31195068347164195,
+    "semantic_positive_only": 0.7076707396048239,
+    "content_current": 0.34616752408009915,
+    "content_positive_only": 0.5835995577600083
+  },
+  {
+    "item_id": "B07LCZ5MZS",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.2675738936646529,
+    "semantic_positive_only": 0.5841336062745913,
+    "content_current": 0.26883870849316405,
+    "content_positive_only": 0.45877453605912705
+  },
+  {
+    "item_id": "B07LD8DP7Y",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.40123376623376616,
+    "semantic_signed": 0.36325180258259776,
+    "semantic_positive_only": 0.6877286827033823,
+    "content_current": 0.37844458804306513,
+    "content_positive_only": 0.5731307161155359
+  },
+  {
+    "item_id": "B07MFCVL28",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3182535524993934,
+    "semantic_positive_only": 0.7404930892856934,
+    "content_current": 0.34994924549675005,
+    "content_positive_only": 0.60329296756853
+  },
+  {
+    "item_id": "B07MTW4X2N",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.3652706245966862,
+    "semantic_positive_only": 0.7779328671325605,
+    "content_current": 0.428419477030739,
+    "content_positive_only": 0.6760168225522636
+  },
+  {
+    "item_id": "B07N4PCYTD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.30489720537373294,
+    "semantic_positive_only": 0.6096003842636638,
+    "content_current": 0.3038401991261157,
+    "content_positive_only": 0.48666210646007424
+  },
+  {
+    "item_id": "B07NLJ9Q57",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.2779657473171324,
+    "semantic_positive_only": 0.6005140256665001,
+    "content_current": 0.27806660567743674,
+    "content_positive_only": 0.4715955726870574
+  },
+  {
+    "item_id": "B07NW72QY9",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.4171854715984956,
+    "semantic_positive_only": 0.7371641572890287,
+    "content_current": 0.496228896595461,
+    "content_positive_only": 0.6882161080097808
+  },
+  {
+    "item_id": "B07P9MN9S2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.41125874392194717,
+    "semantic_positive_only": 0.7616091572998901,
+    "content_current": 0.4941529736258956,
+    "content_positive_only": 0.7043632216526614
+  },
+  {
+    "item_id": "B07PQBGQTB",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.27519296068321275,
+    "semantic_positive_only": 0.6594597532262557,
+    "content_current": 0.2875140448081961,
+    "content_positive_only": 0.5180741203340219
+  },
+  {
+    "item_id": "B07Q9DQ2Z2",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3491695313625246,
+    "semantic_positive_only": 0.7319965525188894,
+    "content_current": 0.456899446090242,
+    "content_positive_only": 0.6865956587840609
+  },
+  {
+    "item_id": "B07QHVHN29",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.45111224164252645,
+    "semantic_positive_only": 0.5730914591709284,
+    "content_current": 0.4202315585497295,
+    "content_positive_only": 0.4934190890667707
+  },
+  {
+    "item_id": "B07RMRN4C4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.38152273012504967,
+    "semantic_positive_only": 0.6825352122029467,
+    "content_current": 0.38791075207214376,
+    "content_positive_only": 0.568518241318882
+  },
+  {
+    "item_id": "B07RTYW3MZ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.4419041661872197,
+    "semantic_positive_only": 0.6914997939102299,
+    "content_current": 0.5140203406214228,
+    "content_positive_only": 0.6637777172552288
+  },
+  {
+    "item_id": "B07RYNFR2B",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.39927589721766166,
+    "semantic_positive_only": 0.7541338597731362,
+    "content_current": 0.4854831519669606,
+    "content_positive_only": 0.6983979295002454
+  },
+  {
+    "item_id": "B07S19NH28",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.39001082251082253,
+    "semantic_signed": 0.32085180353722076,
+    "semantic_positive_only": 0.6808417682744663,
+    "content_current": 0.3485154111266615,
+    "content_positive_only": 0.5645093899690088
+  },
+  {
+    "item_id": "B07S1YCPCJ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3606714516188118,
+    "semantic_positive_only": 0.675147695525805,
+    "content_current": 0.3753999849684011,
+    "content_positive_only": 0.564085731312597
+  },
+  {
+    "item_id": "B07S67X3DZ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3904171844215615,
+    "semantic_positive_only": 0.7761578475975497,
+    "content_current": 0.4816480379256642,
+    "content_positive_only": 0.7130924358312571
+  },
+  {
+    "item_id": "B07S764D9V",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3873967363560361,
+    "semantic_positive_only": 0.7247914741714414,
+    "content_current": 0.47983576908634895,
+    "content_positive_only": 0.6822726117755922
+  },
+  {
+    "item_id": "B07SHD24G5",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.24514932887493512,
+    "semantic_positive_only": 0.6826640915834858,
+    "content_current": 0.26948786572322947,
+    "content_positive_only": 0.5319967233483599
+  },
+  {
+    "item_id": "B07SQRZZ44",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.2522570877503304,
+    "semantic_positive_only": 0.6154147062391873,
+    "content_current": 0.2626414099373555,
+    "content_positive_only": 0.4805359810306697
+  },
+  {
+    "item_id": "B07STWQ38X",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4058179276615672,
+    "semantic_positive_only": 0.7156276690276897,
+    "content_current": 0.4542237111423949,
+    "content_positive_only": 0.6401095559620684
+  },
+  {
+    "item_id": "B07TQLK6SH",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3247654140361872,
+    "semantic_positive_only": 0.6532798515452047,
+    "content_current": 0.3459198544823184,
+    "content_positive_only": 0.5430285169877289
+  },
+  {
+    "item_id": "B07TVH53G1",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3372050252027329,
+    "semantic_positive_only": 0.6729172714565884,
+    "content_current": 0.3613201291187537,
+    "content_positive_only": 0.5627474768710671
+  },
+  {
+    "item_id": "B07V3T7WF1",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3566020417229819,
+    "semantic_positive_only": 0.8020841417463664,
+    "content_current": 0.4246941795792437,
+    "content_positive_only": 0.6919834395932745
+  },
+  {
+    "item_id": "B07V5PZKXM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3550832541628196,
+    "semantic_positive_only": 0.7189459364804096,
+    "content_current": 0.46044767977041906,
+    "content_positive_only": 0.678765289160973
+  },
+  {
+    "item_id": "B07V5WR9RM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3519272000257791,
+    "semantic_positive_only": 0.7764031201246071,
+    "content_current": 0.4585540472881947,
+    "content_positive_only": 0.7132395993474916
+  },
+  {
+    "item_id": "B07VTGMNNJ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.39001082251082253,
+    "semantic_signed": 0.3004643950155722,
+    "semantic_positive_only": 0.6892725460241146,
+    "content_current": 0.33628296601367236,
+    "content_positive_only": 0.5695678566187978
+  },
+  {
+    "item_id": "B07WJ1FSL1",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3733849705277076,
+    "semantic_positive_only": 0.6865194073436529,
+    "content_current": 0.4699485959529882,
+    "content_positive_only": 0.6578292580425553
+  },
+  {
+    "item_id": "B07WP65XLW",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.31734258393790304,
+    "semantic_positive_only": 0.7461240943200853,
+    "content_current": 0.3494026643598558,
+    "content_positive_only": 0.6066715705891652
+  },
+  {
+    "item_id": "B07X84RQMR",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2935979452260894,
+    "semantic_positive_only": 0.7647012112345458,
+    "content_current": 0.3351558811327676,
+    "content_positive_only": 0.6178178407378415
+  },
+  {
+    "item_id": "B07XJZ5X8V",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3312541635620927,
+    "semantic_positive_only": 0.6945227329180219,
+    "content_current": 0.3562532196379772,
+    "content_positive_only": 0.5742143612515347
+  },
+  {
+    "item_id": "B07XVVSL6M",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.32004636494625494,
+    "semantic_positive_only": 0.5907022731099203,
+    "content_current": 0.3018185837585178,
+    "content_positive_only": 0.464212128656717
+  },
+  {
+    "item_id": "B07Y11DYJ1",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.28902353837825956,
+    "semantic_positive_only": 0.579317182189946,
+    "content_current": 0.29431599892883165,
+    "content_positive_only": 0.4684921852158435
+  },
+  {
+    "item_id": "B07YFFFPCZ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.40682637339269145,
+    "semantic_positive_only": 0.670371527904908,
+    "content_current": 0.49149355130834216,
+    "content_positive_only": 0.649620644015672
+  },
+  {
+    "item_id": "B07YJMF7N3",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3928564808769212,
+    "semantic_positive_only": 0.7837402253023125,
+    "content_current": 0.48311161579888,
+    "content_positive_only": 0.7176418624541148
+  },
+  {
+    "item_id": "B07ZSDK651",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.36889909434430695,
+    "semantic_positive_only": 0.7036522059559766,
+    "content_current": 0.3803365706036982,
+    "content_positive_only": 0.5811884375706999
+  },
+  {
+    "item_id": "B07ZV51P9H",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.3701695526695527,
+    "semantic_signed": 0.36165882776222014,
+    "semantic_positive_only": 0.7097101651397975,
+    "content_current": 0.3650631177251532,
+    "content_positive_only": 0.5738939201516996
+  },
+  {
+    "item_id": "B081625TSZ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2826563284187545,
+    "semantic_positive_only": 0.6884177206947273,
+    "content_current": 0.3285909110483667,
+    "content_positive_only": 0.5720477464139504
+  },
+  {
+    "item_id": "B0819DYM8Q",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.3180013457859714,
+    "semantic_positive_only": 0.7621991293153827,
+    "content_current": 0.4030096142897647,
+    "content_positive_only": 0.6695282844074114
+  },
+  {
+    "item_id": "B081DQ1HSX",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4195217092320021,
+    "semantic_positive_only": 0.7552933984057453,
+    "content_current": 0.46244598008465587,
+    "content_positive_only": 0.6639089935889018
+  },
+  {
+    "item_id": "B081J3BB63",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3678972855487089,
+    "semantic_positive_only": 0.7634374614173802,
+    "content_current": 0.4681360986019526,
+    "content_positive_only": 0.7054602041231555
+  },
+  {
+    "item_id": "B081R3C6KP",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2855513774635975,
+    "semantic_positive_only": 0.7442087342229691,
+    "content_current": 0.3303279404752725,
+    "content_positive_only": 0.6055223545308954
+  },
+  {
+    "item_id": "B08224F54Q",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3718419371433294,
+    "semantic_positive_only": 0.6531963785201554,
+    "content_current": 0.3741657683466037,
+    "content_positive_only": 0.5429784331726993
+  },
+  {
+    "item_id": "B0824V5C37",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.38139249639249634,
+    "semantic_signed": 0.29875894458346264,
+    "semantic_positive_only": 0.7030647019308696,
+    "content_current": 0.33181236530707614,
+    "content_positive_only": 0.5743958197155203
+  },
+  {
+    "item_id": "B082J8LWVT",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.3148047925832049,
+    "semantic_positive_only": 0.6712242582346909,
+    "content_current": 0.30978475145179885,
+    "content_positive_only": 0.5236364308426904
+  },
+  {
+    "item_id": "B082NMKX7K",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.5201562500000001,
+    "semantic_signed": 0.4175325600430351,
+    "semantic_positive_only": 0.7486940499565384,
+    "content_current": 0.4585820360258211,
+    "content_positive_only": 0.657278929973923
+  },
+  {
+    "item_id": "B08345MZBW",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3744528182462642,
+    "semantic_positive_only": 0.7726329608220567,
+    "content_current": 0.4720694182204858,
+    "content_positive_only": 0.7109775037659614
+  },
+  {
+    "item_id": "B083STHTMY",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.2789959035697477,
+    "semantic_positive_only": 0.6340619820851756,
+    "content_current": 0.2786846994290059,
+    "content_positive_only": 0.4917243465382627
+  },
+  {
+    "item_id": "B084H1D9R7",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.28869144028239274,
+    "semantic_positive_only": 0.7412558694095646,
+    "content_current": 0.33071558567015713,
+    "content_positive_only": 0.6022542431464603
+  },
+  {
+    "item_id": "B087QRXT41",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.21607009595771037,
+    "semantic_positive_only": 0.6579858384990158,
+    "content_current": 0.2379364298689985,
+    "content_positive_only": 0.5030858753937818
+  },
+  {
+    "item_id": "B087SHFL9B",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3953357818155796,
+    "semantic_positive_only": 0.7306753080130872,
+    "content_current": 0.4479344236348023,
+    "content_positive_only": 0.6491381393533069
+  },
+  {
+    "item_id": "B088C3KRH3",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.43156909905697904,
+    "semantic_positive_only": 0.7203790407624533,
+    "content_current": 0.5063391867069147,
+    "content_positive_only": 0.6796251517301992
+  },
+  {
+    "item_id": "B089CW82ZR",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.23830382950024193,
+    "semantic_positive_only": 0.644898458486117,
+    "content_current": 0.2512766699945174,
+    "content_positive_only": 0.49523344738604247
+  },
+  {
+    "item_id": "B089P358V2",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.42115674548740456,
+    "semantic_positive_only": 0.6414330602550549,
+    "content_current": 0.4037546533530488,
+    "content_positive_only": 0.535920442213639
+  },
+  {
+    "item_id": "B089Q2NW99",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3999840104916573,
+    "semantic_positive_only": 0.6661382952903723,
+    "content_current": 0.39105101235560047,
+    "content_positive_only": 0.5507435832348294
+  },
+  {
+    "item_id": "B08BKCKQHT",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.45756543614988887,
+    "semantic_positive_only": 0.669734854074858,
+    "content_current": 0.48674806850811514,
+    "content_positive_only": 0.6140497192630966
+  },
+  {
+    "item_id": "B08BWN7F7Q",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.40948361050284027,
+    "semantic_positive_only": 0.7582203974890254,
+    "content_current": 0.49308789357443145,
+    "content_positive_only": 0.7023299657661425
+  },
+  {
+    "item_id": "B08G8K43Q7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.31230899224709086,
+    "semantic_positive_only": 0.6773777911330767,
+    "content_current": 0.3384460014088606,
+    "content_positive_only": 0.5574872807404521
+  },
+  {
+    "item_id": "B08GL577W7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.23622955476705226,
+    "semantic_positive_only": 0.6146482942788095,
+    "content_current": 0.25152849765099616,
+    "content_positive_only": 0.47857974135805054
+  },
+  {
+    "item_id": "B08HK167QV",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.34279807010133156,
+    "semantic_positive_only": 0.7769001163559709,
+    "content_current": 0.4164117966062535,
+    "content_positive_only": 0.6768730243590371
+  },
+  {
+    "item_id": "B08JX662Y7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3165200618981456,
+    "semantic_positive_only": 0.7348015830881065,
+    "content_current": 0.34890915113600135,
+    "content_positive_only": 0.5998780638499779
+  },
+  {
+    "item_id": "B08JZ6VJBV",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.3701695526695527,
+    "semantic_signed": 0.3097940631089872,
+    "semantic_positive_only": 0.699850671454643,
+    "content_current": 0.33394425893321344,
+    "content_positive_only": 0.5679782239406068
+  },
+  {
+    "item_id": "B08K33F8Q8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3383597387238155,
+    "semantic_positive_only": 0.6414410343827294,
+    "content_current": 0.35407644929489535,
+    "content_positive_only": 0.5359252266902437
+  },
+  {
+    "item_id": "B08KD59WLQ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3745789466749866,
+    "semantic_positive_only": 0.7075068504058375,
+    "content_current": 0.383744482002106,
+    "content_positive_only": 0.5835012242406165
+  },
+  {
+    "item_id": "B08L5PY29Q",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.3169909949644698,
+    "semantic_positive_only": 0.5441975017186855,
+    "content_current": 0.3014817542658392,
+    "content_positive_only": 0.43780565831836865
+  },
+  {
+    "item_id": "B08L6L6KQL",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.35733536875108546,
+    "semantic_positive_only": 0.7407676803435363,
+    "content_current": 0.42513417579610585,
+    "content_positive_only": 0.6551935627515764
+  },
+  {
+    "item_id": "B08L7P6155",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.4251048739261206,
+    "semantic_positive_only": 0.7036875684007938,
+    "content_current": 0.49978167435567233,
+    "content_positive_only": 0.6669312910404763
+  },
+  {
+    "item_id": "B08LKG6CWL",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.29803686874253277,
+    "semantic_positive_only": 0.6530830583792064,
+    "content_current": 0.29822760465100306,
+    "content_positive_only": 0.5112553184330073
+  },
+  {
+    "item_id": "B08LTZQKYJ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2637435178411573,
+    "semantic_positive_only": 0.7551423571075224,
+    "content_current": 0.3172432247018084,
+    "content_positive_only": 0.6120825282616275
+  },
+  {
+    "item_id": "B08MJ3DQLQ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2936253169606775,
+    "semantic_positive_only": 0.6749195826349716,
+    "content_current": 0.29707706607828244,
+    "content_positive_only": 0.5258536254828589
+  },
+  {
+    "item_id": "B08NTXB3Y9",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.3816465968014069,
+    "semantic_positive_only": 0.6710895424563007,
+    "content_current": 0.47370670808084414,
+    "content_positive_only": 0.6473724754737804
+  },
+  {
+    "item_id": "B08SCJFVZ4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.2548708866888856,
+    "semantic_positive_only": 0.6420657899374831,
+    "content_current": 0.2612169043077036,
+    "content_positive_only": 0.49353384625686214
+  },
+  {
+    "item_id": "B08TJ3JC8Y",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.40730304973911496,
+    "semantic_positive_only": 0.7001988510160366,
+    "content_current": 0.4932596707525599,
+    "content_positive_only": 0.668997151518713
+  },
+  {
+    "item_id": "B08V31HFVJ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.31028292501792076,
+    "semantic_positive_only": 0.7071326909361453,
+    "content_current": 0.3451668690078664,
+    "content_positive_only": 0.5832767285588012
+  },
+  {
+    "item_id": "B08VF6J3Q9",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.272568620100958,
+    "semantic_positive_only": 0.6965899646245535,
+    "content_current": 0.3210418935612963,
+    "content_positive_only": 0.5754547002754535
+  },
+  {
+    "item_id": "B08XQK4ZP9",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2949613768281941,
+    "semantic_positive_only": 0.6249548778760802,
+    "content_current": 0.28676759088768133,
+    "content_positive_only": 0.4847636915164129
+  },
+  {
+    "item_id": "B08XXBBJNC",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.3015117011671873,
+    "semantic_positive_only": 0.6906070034550851,
+    "content_current": 0.33047123426452596,
+    "content_positive_only": 0.5639284156372646
+  },
+  {
+    "item_id": "B08Y8XW37R",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.38164585760676933,
+    "semantic_positive_only": 0.7571299338238453,
+    "content_current": 0.4749051282004252,
+    "content_positive_only": 0.7001955739306708
+  },
+  {
+    "item_id": "B08YXBGS4L",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.21041206858758266,
+    "semantic_positive_only": 0.724533056609924,
+    "content_current": 0.24714911705442555,
+    "content_positive_only": 0.5556217098678303
+  },
+  {
+    "item_id": "B08ZDPZG8G",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.313544949573037,
+    "semantic_positive_only": 0.7190746654983848,
+    "content_current": 0.3471240837409362,
+    "content_positive_only": 0.5904419132961449
+  },
+  {
+    "item_id": "B08ZJSN4ZM",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.25132647641920347,
+    "semantic_positive_only": 0.674971702550951,
+    "content_current": 0.2702013692570055,
+    "content_positive_only": 0.524388504936054
+  },
+  {
+    "item_id": "B08ZS2GH3Q",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3063971754758157,
+    "semantic_positive_only": 0.6159652678169537,
+    "content_current": 0.3348989113460955,
+    "content_positive_only": 0.5206397667507783
+  },
+  {
+    "item_id": "B0928M36LR",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2835903546302341,
+    "semantic_positive_only": 0.6627626251937029,
+    "content_current": 0.29105608868001637,
+    "content_positive_only": 0.5185594510180976
+  },
+  {
+    "item_id": "B093C6DW8H",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.3645702511476543,
+    "semantic_positive_only": 0.7574317629811996,
+    "content_current": 0.4676199915976835,
+    "content_positive_only": 0.7033368986978107
+  },
+  {
+    "item_id": "B094PYHLSJ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.39001082251082253,
+    "semantic_signed": 0.26722115461563906,
+    "semantic_positive_only": 0.700209188167691,
+    "content_current": 0.3163370217737125,
+    "content_positive_only": 0.5761298419049437
+  },
+  {
+    "item_id": "B095WDDH4N",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.4188529151939398,
+    "semantic_positive_only": 0.755864289837914,
+    "content_current": 0.4635205559345457,
+    "content_positive_only": 0.6657273807209302
+  },
+  {
+    "item_id": "B09834BS9R",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.4238802602492511,
+    "semantic_positive_only": 0.7478561814344967,
+    "content_current": 0.5002457697859143,
+    "content_positive_only": 0.6946313224970616
+  },
+  {
+    "item_id": "B098TX4RMD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2714779687381569,
+    "semantic_positive_only": 0.6799196839532362,
+    "content_current": 0.27267754603365896,
+    "content_positive_only": 0.5177425751627065
+  },
+  {
+    "item_id": "B098ZMDTR4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.2963569433828501,
+    "semantic_positive_only": 0.5920358054397163,
+    "content_current": 0.28610853832408234,
+    "content_positive_only": 0.4635158555582021
+  },
+  {
+    "item_id": "B09B5DHQZC",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.39901751072102354,
+    "semantic_positive_only": 0.6495590868686105,
+    "content_current": 0.3889747199968277,
+    "content_positive_only": 0.5392996656853799
+  },
+  {
+    "item_id": "B09B8VJ2XD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2321497423916422,
+    "semantic_positive_only": 0.6637735409235817,
+    "content_current": 0.26019172133686125,
+    "content_positive_only": 0.5191660004560249
+  },
+  {
+    "item_id": "B09BC4JFHL",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.31587414111429923,
+    "semantic_positive_only": 0.711980840742199,
+    "content_current": 0.34058509072918564,
+    "content_positive_only": 0.5782491105059255
+  },
+  {
+    "item_id": "B09C1PZPND",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.37811847920299246,
+    "semantic_positive_only": 0.7434513151386659,
+    "content_current": 0.4390798943399773,
+    "content_positive_only": 0.6582795959013814
+  },
+  {
+    "item_id": "B09CDNM3VW",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.43839941862032783,
+    "semantic_positive_only": 0.7160377440994115,
+    "content_current": 0.5089572648085603,
+    "content_positive_only": 0.6755402600960105
+  },
+  {
+    "item_id": "B09CDTZ9BD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.3284986799247708,
+    "semantic_positive_only": 0.5518430287426257,
+    "content_current": 0.3068899727456273,
+    "content_positive_only": 0.44089658203634025
+  },
+  {
+    "item_id": "B09CH8W31W",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.2808429693871471,
+    "semantic_positive_only": 0.6812158265371695,
+    "content_current": 0.3260065031330098,
+    "content_positive_only": 0.5662302174230232
+  },
+  {
+    "item_id": "B09F9L5K9D",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3274439451272966,
+    "semantic_positive_only": 0.6877468438497399,
+    "content_current": 0.347526973136984,
+    "content_positive_only": 0.5637087123704501
+  },
+  {
+    "item_id": "B09FLS28VF",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.37030109872222594,
+    "semantic_positive_only": 0.7722079306913359,
+    "content_current": 0.4329136137787901,
+    "content_positive_only": 0.6740577129602561
+  },
+  {
+    "item_id": "B09G1YFP5D",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.38139249639249634,
+    "semantic_signed": 0.28122994366557175,
+    "semantic_positive_only": 0.7353363362738365,
+    "content_current": 0.32129496475634156,
+    "content_positive_only": 0.5937588003213005
+  },
+  {
+    "item_id": "B09G49LTV8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2849918916624198,
+    "semantic_positive_only": 0.6584082973522932,
+    "content_current": 0.28078589978821666,
+    "content_positive_only": 0.5048357432021408
+  },
+  {
+    "item_id": "B09GX9QQXX",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.22335346522197552,
+    "semantic_positive_only": 0.6602362865819819,
+    "content_current": 0.25341756253866876,
+    "content_positive_only": 0.5155472553546725
+  },
+  {
+    "item_id": "B09H21JL3X",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.31931818874580603,
+    "semantic_positive_only": 0.707613674223693,
+    "content_current": 0.34909163474820515,
+    "content_positive_only": 0.5820689260349373
+  },
+  {
+    "item_id": "B09HCP37PR",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.34914538784067195,
+    "semantic_positive_only": 0.6973150842007876,
+    "content_current": 0.3669879542051247,
+    "content_positive_only": 0.5758897720211941
+  },
+  {
+    "item_id": "B09HZLFF8L",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.33223502278727723,
+    "semantic_positive_only": 0.6658820625150357,
+    "content_current": 0.3504016197329724,
+    "content_positive_only": 0.5505898435696275
+  },
+  {
+    "item_id": "B09J92H67M",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.423472309498589,
+    "semantic_positive_only": 0.7429527143509148,
+    "content_current": 0.49880213569915344,
+    "content_positive_only": 0.6904903786105488
+  },
+  {
+    "item_id": "B09JL7VKXB",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3195382497310988,
+    "semantic_positive_only": 0.6769214534371982,
+    "content_current": 0.35072006383577325,
+    "content_positive_only": 0.5651499860594329
+  },
+  {
+    "item_id": "B09JM3XC77",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.24567767482920683,
+    "semantic_positive_only": 0.6597514242814989,
+    "content_current": 0.2683084807994,
+    "content_positive_only": 0.5167527304707753
+  },
+  {
+    "item_id": "B09JT294JC",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.2814703122657881,
+    "semantic_positive_only": 0.623562432429053,
+    "content_current": 0.27717655965384513,
+    "content_positive_only": 0.48243183175180404
+  },
+  {
+    "item_id": "B09KC69RSH",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2624539212314204,
+    "semantic_positive_only": 0.6434921629624947,
+    "content_current": 0.26726311752961707,
+    "content_positive_only": 0.4958860625682616
+  },
+  {
+    "item_id": "B09KX5GC65",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.26997008924908256,
+    "semantic_positive_only": 0.5726616464341964,
+    "content_current": 0.28288392945132546,
+    "content_positive_only": 0.46449886376239374
+  },
+  {
+    "item_id": "B09L13KXT3",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.25801203271607287,
+    "semantic_positive_only": 0.6522797174345776,
+    "content_current": 0.2757090955315197,
+    "content_positive_only": 0.5122697063626225
+  },
+  {
+    "item_id": "B09LHQ8879",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.26870441180400995,
+    "semantic_positive_only": 0.6556273834779623,
+    "content_current": 0.2710134118731708,
+    "content_positive_only": 0.5031671948775422
+  },
+  {
+    "item_id": "B09LRQDMHN",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3991764266298268,
+    "semantic_positive_only": 0.775067573474045,
+    "content_current": 0.45023881052335063,
+    "content_positive_only": 0.6757734986298816
+  },
+  {
+    "item_id": "B09NGQS2NK",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.23839073843194913,
+    "semantic_positive_only": 0.6749834497621483,
+    "content_current": 0.2639363189610454,
+    "content_positive_only": 0.5258919457591649
+  },
+  {
+    "item_id": "B09P2B6VSS",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.43024640567242384,
+    "semantic_positive_only": 0.6816866657820906,
+    "content_current": 0.4688807979489089,
+    "content_positive_only": 0.6197449540147089
+  },
+  {
+    "item_id": "B09PNGCB94",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3226291169389468,
+    "semantic_positive_only": 0.6282780625118245,
+    "content_current": 0.34463807622397413,
+    "content_positive_only": 0.5280274435677008
+  },
+  {
+    "item_id": "B09PSVCKXS",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.28811640616345496,
+    "semantic_positive_only": 0.6577885288768779,
+    "content_current": 0.2826606084888378,
+    "content_positive_only": 0.5044638821168915
+  },
+  {
+    "item_id": "B09Q3XL6S9",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2680562556589732,
+    "semantic_positive_only": 0.6534840342711278,
+    "content_current": 0.2817356292972598,
+    "content_positive_only": 0.5129922964645526
+  },
+  {
+    "item_id": "B09Q4RTSLX",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.4151839873416422,
+    "semantic_positive_only": 0.7461812768087391,
+    "content_current": 0.4965081196777126,
+    "content_positive_only": 0.6951064933579707
+  },
+  {
+    "item_id": "B09QD7MVDG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.4199266554532786,
+    "semantic_positive_only": 0.6332818842891385,
+    "content_current": 0.4030165993325732,
+    "content_positive_only": 0.5310297366340891
+  },
+  {
+    "item_id": "B09SHNCNLL",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.3005265019727456,
+    "semantic_positive_only": 0.648464342297322,
+    "content_current": 0.3012177770855233,
+    "content_positive_only": 0.5099804812802691
+  },
+  {
+    "item_id": "B09SNT1XD1",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.2707359307359307,
+    "semantic_signed": 0.2909989949153431,
+    "semantic_positive_only": 0.6376737387835838,
+    "content_current": 0.2828937692435781,
+    "content_positive_only": 0.4908986155645225
+  },
+  {
+    "item_id": "B09SS1NK1B",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.24863704669825248,
+    "semantic_positive_only": 0.7407072764900156,
+    "content_current": 0.306682949519673,
+    "content_positive_only": 0.6019250873947308
+  },
+  {
+    "item_id": "B09SSMLJJR",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.37391053391053397,
+    "semantic_signed": 0.3261566672593499,
+    "semantic_positive_only": 0.6904753613840336,
+    "content_current": 0.34525821391982353,
+    "content_positive_only": 0.5638494303946338
+  },
+  {
+    "item_id": "B09T371VK5",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3502179463715235,
+    "semantic_positive_only": 0.7028865254818287,
+    "content_current": 0.3691278818200281,
+    "content_positive_only": 0.5807290292862112
+  },
+  {
+    "item_id": "B09V71GV98",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.39970381434962815,
+    "semantic_positive_only": 0.7667942777379246,
+    "content_current": 0.45055524315523143,
+    "content_positive_only": 0.6708095211882094
+  },
+  {
+    "item_id": "B09V8D73Q3",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2906454303937476,
+    "semantic_positive_only": 0.606675397386355,
+    "content_current": 0.28417802302701334,
+    "content_positive_only": 0.4737960032225778
+  },
+  {
+    "item_id": "B09VVBJ426",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.32839524569939404,
+    "semantic_positive_only": 0.5891935973058625,
+    "content_current": 0.3068279122104013,
+    "content_positive_only": 0.46330692317428235
+  },
+  {
+    "item_id": "B09WN1R8Y7",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.401796063758263,
+    "semantic_positive_only": 0.7421049187272084,
+    "content_current": 0.4884753655276851,
+    "content_positive_only": 0.6926606785090523
+  },
+  {
+    "item_id": "B09XDVNGDF",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.39001082251082253,
+    "semantic_signed": 0.3057208599397581,
+    "semantic_positive_only": 0.7613957316845152,
+    "content_current": 0.33943684496818394,
+    "content_positive_only": 0.6128417680150382
+  },
+  {
+    "item_id": "B09XPPVSCD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.2815147427278774,
+    "semantic_positive_only": 0.7293118743044654,
+    "content_current": 0.3199694516973325,
+    "content_positive_only": 0.5886477306432853
+  },
+  {
+    "item_id": "B09XV43K48",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.32441125242194097,
+    "semantic_positive_only": 0.687813206530375,
+    "content_current": 0.3521474729538861,
+    "content_positive_only": 0.5701886454189465
+  },
+  {
+    "item_id": "B09Y8F819V",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4533520448119872,
+    "semantic_positive_only": 0.75172677800741,
+    "content_current": 0.48274418143264686,
+    "content_positive_only": 0.6617690213499006
+  },
+  {
+    "item_id": "B09Y8GDTNR",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.6221946022727273,
+    "semantic_signed": 0.3450421483660582,
+    "semantic_positive_only": 0.742361060411623,
+    "content_current": 0.45590312992872584,
+    "content_positive_only": 0.6942944771560646
+  },
+  {
+    "item_id": "B09YKYGG26",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.28911021013840393,
+    "semantic_positive_only": 0.6905145163755028,
+    "content_current": 0.2943680019849183,
+    "content_positive_only": 0.5352105857271776
+  },
+  {
+    "item_id": "B09YT7LYPC",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2897355986059451,
+    "semantic_positive_only": 0.7207646838897637,
+    "content_current": 0.33283847316068105,
+    "content_positive_only": 0.5914559243309722
+  },
+  {
+    "item_id": "B09YZ7HRDC",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.33746873206244926,
+    "semantic_positive_only": 0.6936257803641337,
+    "content_current": 0.36147835323458355,
+    "content_positive_only": 0.5751725822155942
+  },
+  {
+    "item_id": "B09ZKPGPDT",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.31968545360213885,
+    "semantic_positive_only": 0.6973312296852918,
+    "content_current": 0.31271314806315925,
+    "content_positive_only": 0.539300613713051
+  },
+  {
+    "item_id": "B09ZQDFFCY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2793705816888824,
+    "semantic_positive_only": 0.6138992794904619,
+    "content_current": 0.28852422491520535,
+    "content_positive_only": 0.48924144359615307
+  },
+  {
+    "item_id": "B09ZXKY3TQ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.31493116726708253,
+    "semantic_positive_only": 0.702078418948935,
+    "content_current": 0.34001930642085554,
+    "content_positive_only": 0.572307657429967
+  },
+  {
+    "item_id": "B0B15374TC",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.5305220170454545,
+    "semantic_signed": 0.37833721917864754,
+    "semantic_positive_only": 0.7388651584584153,
+    "content_current": 0.43921113832537034,
+    "content_positive_only": 0.655527901893231
+  },
+  {
+    "item_id": "B0B15BWY1Z",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.22792084609342456,
+    "semantic_positive_only": 0.6324720315957697,
+    "content_current": 0.24654327244681956,
+    "content_positive_only": 0.4892739837482266
+  },
+  {
+    "item_id": "B0B1LRGRW1",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2804891316161497,
+    "semantic_positive_only": 0.6456728530530983,
+    "content_current": 0.2780842437604546,
+    "content_positive_only": 0.4971944766226238
+  },
+  {
+    "item_id": "B0B1TDBLHP",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.28127880222337204,
+    "semantic_positive_only": 0.651325831080368,
+    "content_current": 0.28966915723589914,
+    "content_positive_only": 0.5116973745500967
+  },
+  {
+    "item_id": "B0B1VJZQXN",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2672701558666591,
+    "semantic_positive_only": 0.5933958272208962,
+    "content_current": 0.2701528583107603,
+    "content_positive_only": 0.46582826112330256
+  },
+  {
+    "item_id": "B0B1YBHS7T",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.41756539289874367,
+    "semantic_positive_only": 0.7229075277137982,
+    "content_current": 0.4979369630119735,
+    "content_positive_only": 0.6811422439010062
+  },
+  {
+    "item_id": "B0B25S4KTN",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.25087401783719004,
+    "semantic_positive_only": 0.6471906536015808,
+    "content_current": 0.2603151754930788,
+    "content_positive_only": 0.4981051569517133
+  },
+  {
+    "item_id": "B0B298W9PJ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3137058043839608,
+    "semantic_positive_only": 0.7782424528243623,
+    "content_current": 0.43414109626674013,
+    "content_positive_only": 0.712863085330981
+  },
+  {
+    "item_id": "B0B2J3ZZJ4",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.239394910675442,
+    "semantic_positive_only": 0.6690462372533762,
+    "content_current": 0.26453882230714115,
+    "content_positive_only": 0.5223296182539017
+  },
+  {
+    "item_id": "B0B2WJ67JX",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.32047130705856114,
+    "semantic_positive_only": 0.6688379292089421,
+    "content_current": 0.3131846601370126,
+    "content_positive_only": 0.5222046334272412
+  },
+  {
+    "item_id": "B0B2ZFSDDX",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4356556404954352,
+    "semantic_positive_only": 0.7407848938207804,
+    "content_current": 0.4721263388427157,
+    "content_positive_only": 0.6552038908379227
+  },
+  {
+    "item_id": "B0B319JF29",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.38504387061608514,
+    "semantic_positive_only": 0.6801962035893688,
+    "content_current": 0.3805905359338646,
+    "content_positive_only": 0.5576819357178349
+  },
+  {
+    "item_id": "B0B31CBNKL",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.32434699819030455,
+    "semantic_positive_only": 0.6908459811420756,
+    "content_current": 0.3456688049747888,
+    "content_positive_only": 0.5655681947458514
+  },
+  {
+    "item_id": "B0B35DJNCF",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.29851370851370856,
+    "semantic_signed": 0.22343559617107883,
+    "semantic_positive_only": 0.7159659418070361,
+    "content_current": 0.2534668411081307,
+    "content_positive_only": 0.5489850484897051
+  },
+  {
+    "item_id": "B0B4BSN178",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.2444505306655227,
+    "semantic_positive_only": 0.6843479596412276,
+    "content_current": 0.26906858679758205,
+    "content_positive_only": 0.533007044183005
+  },
+  {
+    "item_id": "B0B4S3ZX1F",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.3681888676445642,
+    "semantic_positive_only": 0.6646022892829186,
+    "content_current": 0.3704775341509521,
+    "content_positive_only": 0.5483255871339647
+  },
+  {
+    "item_id": "B0B4SPVK2J",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.24068291361654914,
+    "semantic_positive_only": 0.6578932271385471,
+    "content_current": 0.2556969054570868,
+    "content_positive_only": 0.5060230935702855
+  },
+  {
+    "item_id": "B0B5CFN33J",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.25385968078525706,
+    "semantic_positive_only": 0.6029023253353758,
+    "content_current": 0.26210657326191905,
+    "content_positive_only": 0.4715321599919903
+  },
+  {
+    "item_id": "B0B5GLCRF4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.329294970624633,
+    "semantic_positive_only": 0.6998430722704738,
+    "content_current": 0.34714119593899334,
+    "content_positive_only": 0.5694700569264979
+  },
+  {
+    "item_id": "B0B5JNVWJP",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.30637539399141334,
+    "semantic_positive_only": 0.7133902884858129,
+    "content_current": 0.34282235039196196,
+    "content_positive_only": 0.5870312870886017
+  },
+  {
+    "item_id": "B0B5SVQH66",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2099482308256252,
+    "semantic_positive_only": 0.657931643473769,
+    "content_current": 0.23575970328613993,
+    "content_positive_only": 0.5045497508750262
+  },
+  {
+    "item_id": "B0B6QVGZ4X",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.3335894188052507,
+    "semantic_positive_only": 0.6718850599854103,
+    "content_current": 0.3210555271850264,
+    "content_positive_only": 0.5240329118931221
+  },
+  {
+    "item_id": "B0B752NSBC",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.611796875,
+    "semantic_signed": 0.3548730825633505,
+    "semantic_positive_only": 0.7215178696174301,
+    "content_current": 0.4576425995380103,
+    "content_positive_only": 0.6776294717704581
+  },
+  {
+    "item_id": "B0B76N5Z2Y",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.24419376778535073,
+    "semantic_positive_only": 0.6824854873391079,
+    "content_current": 0.2674181365730864,
+    "content_positive_only": 0.5303931683053407
+  },
+  {
+    "item_id": "B0B79WK8GN",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2359666480631552,
+    "semantic_positive_only": 0.6366853894707839,
+    "content_current": 0.26248186473976903,
+    "content_positive_only": 0.5029131095843462
+  },
+  {
+    "item_id": "B0B7PBVC2R",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.38220000764041867,
+    "semantic_positive_only": 0.6638235680726736,
+    "content_current": 0.3803806106448573,
+    "content_positive_only": 0.5493547469042102
+  },
+  {
+    "item_id": "B0B7R599JJ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2501066888824335,
+    "semantic_positive_only": 0.6368414439261791,
+    "content_current": 0.270965889231336,
+    "content_positive_only": 0.5030067422575834
+  },
+  {
+    "item_id": "B0B8CD25WH",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.31519662725723296,
+    "semantic_positive_only": 0.7103616013791523,
+    "content_current": 0.33868218991855337,
+    "content_positive_only": 0.575781174391705
+  },
+  {
+    "item_id": "B0B8S6VW15",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.2928109439903966,
+    "semantic_positive_only": 0.7217112674484235,
+    "content_current": 0.32674717245484397,
+    "content_positive_only": 0.5840873665296602
+  },
+  {
+    "item_id": "B0B97KFYTR",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.294648757559026,
+    "semantic_positive_only": 0.6648361633955389,
+    "content_current": 0.2880764118225729,
+    "content_positive_only": 0.5101888553244806
+  },
+  {
+    "item_id": "B0B9GH8Y5W",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.26858116729759035,
+    "semantic_positive_only": 0.6332697911611943,
+    "content_current": 0.2820505762804301,
+    "content_positive_only": 0.5008637505985924
+  },
+  {
+    "item_id": "B0B9JRNVXJ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.5231427556818182,
+    "semantic_signed": 0.32638021591759114,
+    "semantic_positive_only": 0.7566304951652496,
+    "content_current": 0.405085231823282,
+    "content_positive_only": 0.663235399371877
+  },
+  {
+    "item_id": "B0B9KL86JJ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.36708359577703287,
+    "semantic_positive_only": 0.656994491431298,
+    "content_current": 0.36981437103043324,
+    "content_positive_only": 0.5437609084229924
+  },
+  {
+    "item_id": "B0B9MZ7G6P",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.24573135464070173,
+    "semantic_positive_only": 0.6287565045518375,
+    "content_current": 0.2587259700715783,
+    "content_positive_only": 0.4885410600182598
+  },
+  {
+    "item_id": "B0BBBWR2H6",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3937518037518038,
+    "semantic_signed": 0.3166993383020432,
+    "semantic_positive_only": 0.7040506351381461,
+    "content_current": 0.3475203244819475,
+    "content_positive_only": 0.5799311025836091
+  },
+  {
+    "item_id": "B0BBGSD6R7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.3186714340951277,
+    "semantic_positive_only": 0.6806985632397342,
+    "content_current": 0.3501999744541906,
+    "content_positive_only": 0.5674162519409545
+  },
+  {
+    "item_id": "B0BCNFFND4",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.30421476441978945,
+    "semantic_positive_only": 0.6780608316803831,
+    "content_current": 0.3320930722160872,
+    "content_positive_only": 0.5564007125724435
+  },
+  {
+    "item_id": "B0BFR3QPWR",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3258294524667361,
+    "semantic_positive_only": 0.7759536220688067,
+    "content_current": 0.44289539875276895,
+    "content_positive_only": 0.7129699005140113
+  },
+  {
+    "item_id": "B0BFZ11JV7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2375281508388365,
+    "semantic_positive_only": 0.7144980550751953,
+    "content_current": 0.2634187664051778,
+    "content_positive_only": 0.5496007089469931
+  },
+  {
+    "item_id": "B0BG2RHLG1",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.38139249639249634,
+    "semantic_signed": 0.27743279215636785,
+    "semantic_positive_only": 0.6546500390691629,
+    "content_current": 0.3190166738508192,
+    "content_positive_only": 0.5453470219984963
+  },
+  {
+    "item_id": "B0BG8W4FV8",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2554351839862331,
+    "semantic_positive_only": 0.676797971617295,
+    "content_current": 0.2741629862936158,
+    "content_positive_only": 0.526980658872253
+  },
+  {
+    "item_id": "B0BGWS2HZZ",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.438570833927656,
+    "semantic_positive_only": 0.7161327666463382,
+    "content_current": 0.5090601139929573,
+    "content_positive_only": 0.6755972736241665
+  },
+  {
+    "item_id": "B0BHDKYXW7",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.28485593327546793,
+    "semantic_positive_only": 0.6225848878856208,
+    "content_current": 0.2933118283635492,
+    "content_positive_only": 0.4959492011296409
+  },
+  {
+    "item_id": "B0BJCQ3VLD",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2606513337754035,
+    "semantic_positive_only": 0.671386370923656,
+    "content_current": 0.27729267616711806,
+    "content_positive_only": 0.5237336984560695
+  },
+  {
+    "item_id": "B0BJKKN8GG",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.3590120926908424,
+    "semantic_positive_only": 0.7838521218907173,
+    "content_current": 0.42614021015996,
+    "content_positive_only": 0.6810442276798849
+  },
+  {
+    "item_id": "B0BLF8B33M",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2583520602023365,
+    "semantic_positive_only": 0.6390288440685485,
+    "content_current": 0.27591311202327784,
+    "content_positive_only": 0.504319182343005
+  },
+  {
+    "item_id": "B0BMQJYLQV",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3668017682154915,
+    "semantic_positive_only": 0.7250878177153057,
+    "content_current": 0.4659986745656585,
+    "content_positive_only": 0.680970304265547
+  },
+  {
+    "item_id": "B0BN3Y8JYT",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.40123376623376616,
+    "semantic_signed": 0.28500958148454536,
+    "semantic_positive_only": 0.7115170760972187,
+    "content_current": 0.33149925538423364,
+    "content_positive_only": 0.5874037521518376
+  },
+  {
+    "item_id": "B0BN9T3RZF",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.24252506632514836,
+    "semantic_positive_only": 0.6974469581107177,
+    "content_current": 0.26791330819335746,
+    "content_positive_only": 0.540866443264699
+  },
+  {
+    "item_id": "B0BNK168DK",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.33269601533088167,
+    "semantic_positive_only": 0.6687178075198916,
+    "content_current": 0.35067821525913506,
+    "content_positive_only": 0.552291290572541
+  },
+  {
+    "item_id": "B0BNLVLWG6",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.24440268069622983,
+    "semantic_positive_only": 0.6137355098081912,
+    "content_current": 0.25643237320850276,
+    "content_positive_only": 0.47803207067567954
+  },
+  {
+    "item_id": "B0BNWT6HND",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2462703192926684,
+    "semantic_positive_only": 0.662552924634285,
+    "content_current": 0.26866406747747695,
+    "content_positive_only": 0.5184336306824469
+  },
+  {
+    "item_id": "B0BQQFPVH7",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.31788387739657165,
+    "semantic_positive_only": 0.6031385209706068,
+    "content_current": 0.30052109122870785,
+    "content_positive_only": 0.47167387737312894
+  },
+  {
+    "item_id": "B0BQTKVGS8",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.3491673939922637,
+    "semantic_positive_only": 0.765430539614341,
+    "content_current": 0.45689816366808556,
+    "content_positive_only": 0.7066560510413319
+  },
+  {
+    "item_id": "B0BR9NC932",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.30843452185149167,
+    "semantic_positive_only": 0.7360324689925881,
+    "content_current": 0.34405782710800903,
+    "content_positive_only": 0.6006165953926669
+  },
+  {
+    "item_id": "B0BRKYQSR5",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.29331790670229785,
+    "semantic_positive_only": 0.6298041219478552,
+    "content_current": 0.29689261992325466,
+    "content_positive_only": 0.49878434907058905
+  },
+  {
+    "item_id": "B0BRQDRVHB",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.38565674536576844,
+    "semantic_positive_only": 0.7606216700960833,
+    "content_current": 0.47879177449218835,
+    "content_positive_only": 0.7037707293303772
+  },
+  {
+    "item_id": "B0BS4CNBDQ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.35211241704391016,
+    "semantic_positive_only": 0.6530285780886256,
+    "content_current": 0.3702645642234601,
+    "content_positive_only": 0.5508142608502893
+  },
+  {
+    "item_id": "B0BSGLTF72",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.27821789321789325,
+    "semantic_signed": 0.2442812415875658,
+    "semantic_positive_only": 0.7003400448913158,
+    "content_current": 0.2578559022396968,
+    "content_positive_only": 0.5314911842219467
+  },
+  {
+    "item_id": "B0BSKYMN1P",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.28252513100227133,
+    "semantic_positive_only": 0.6142244975663443,
+    "content_current": 0.29041695450323873,
+    "content_positive_only": 0.48943657444168254
+  },
+  {
+    "item_id": "B0BSS7QMC9",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2720589592510643,
+    "semantic_positive_only": 0.6436321518971011,
+    "content_current": 0.2730261403414034,
+    "content_positive_only": 0.4959700559290255
+  },
+  {
+    "item_id": "B0BT11575D",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.2635442816486205,
+    "semantic_positive_only": 0.6067427439973904,
+    "content_current": 0.2790284448910482,
+    "content_positive_only": 0.4849475223003102
+  },
+  {
+    "item_id": "B0BT1R3MGQ",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2992986360933475,
+    "semantic_positive_only": 0.633873985312024,
+    "content_current": 0.28936994644677333,
+    "content_positive_only": 0.4901151559779792
+  },
+  {
+    "item_id": "B0BVLPGS2Z",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3616624806202811,
+    "semantic_positive_only": 0.6958585962055006,
+    "content_current": 0.3680580944327747,
+    "content_positive_only": 0.5685757637839064
+  },
+  {
+    "item_id": "B0BW4HHFX2",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.33043845936854244,
+    "semantic_positive_only": 0.6414482108598695,
+    "content_current": 0.34932368168173156,
+    "content_positive_only": 0.5359295325765278
+  },
+  {
+    "item_id": "B0BWS8V1DR",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2818351479148449,
+    "semantic_positive_only": 0.6287857611168641,
+    "content_current": 0.2788918535396717,
+    "content_positive_only": 0.4870622214608833
+  },
+  {
+    "item_id": "B0BXTB1F27",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.2946364509527954,
+    "semantic_positive_only": 0.705375327806361,
+    "content_current": 0.32634608413589083,
+    "content_positive_only": 0.5727894102480302
+  },
+  {
+    "item_id": "B0BY2HGNPY",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.38139249639249634,
+    "semantic_signed": 0.36854058425615466,
+    "semantic_positive_only": 0.6161086195465021,
+    "content_current": 0.37368134911069134,
+    "content_positive_only": 0.5222221702848998
+  },
+  {
+    "item_id": "B0BYQQNH4P",
+    "label": 0,
+    "center_without_target": 2.8236363636363637,
+    "category_only": 0.30599567099567104,
+    "semantic_signed": 0.2753836184054381,
+    "semantic_positive_only": 0.6170823181003026,
+    "content_current": 0.28762843944153127,
+    "content_positive_only": 0.49264765925845
+  },
+  {
+    "item_id": "B0BZ7NZ1KP",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.3234100065437524,
+    "semantic_positive_only": 0.5727317611266034,
+    "content_current": 0.30383676871701626,
+    "content_positive_only": 0.45342982146672683
+  },
+  {
+    "item_id": "B0BZFWMYSQ",
+    "label": 1,
+    "center_without_target": 2.82,
+    "category_only": 0.5201562500000001,
+    "semantic_signed": 0.41643150963544073,
+    "semantic_positive_only": 0.7479627821045662,
+    "content_current": 0.4579214057812645,
+    "content_positive_only": 0.6568401692627397
+  },
+  {
+    "item_id": "B0C1B3Z49Y",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.24148629263300248,
+    "semantic_positive_only": 0.6627993298334597,
+    "content_current": 0.26579365148167744,
+    "content_positive_only": 0.5185814738019517
+  },
+  {
+    "item_id": "B0C1HG2TN9",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.3739105339105339,
+    "semantic_signed": 0.3684539455171546,
+    "semantic_positive_only": 0.6823635875700917,
+    "content_current": 0.37063658087450635,
+    "content_positive_only": 0.5589823661062686
+  },
+  {
+    "item_id": "B0C1THXD34",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.39749278499278495,
+    "semantic_signed": 0.2921714681166723,
+    "semantic_positive_only": 0.7420058938438261,
+    "content_current": 0.33429999486711737,
+    "content_positive_only": 0.6042006503034096
+  },
+  {
+    "item_id": "B0C2X9WXPR",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.39890949386577024,
+    "semantic_positive_only": 0.7170998117429597,
+    "content_current": 0.4852633099558258,
+    "content_positive_only": 0.6761775006821394
+  },
+  {
+    "item_id": "B0C31VMPGY",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3353078309598049,
+    "semantic_positive_only": 0.6796098790602072,
+    "content_current": 0.35224530463648895,
+    "content_positive_only": 0.5588265334967304
+  },
+  {
+    "item_id": "B0C3HRBLGB",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2831812852731083,
+    "semantic_positive_only": 0.586585239424954,
+    "content_current": 0.2796995359546298,
+    "content_positive_only": 0.4617419084457372
+  },
+  {
+    "item_id": "B0C3PV7YFK",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.3776515151515151,
+    "semantic_signed": 0.3398530822996168,
+    "semantic_positive_only": 0.6494634200937068,
+    "content_current": 0.35497245544037614,
+    "content_positive_only": 0.5407386581168301
+  },
+  {
+    "item_id": "B0C3Y5S1KG",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2873954973243286,
+    "semantic_positive_only": 0.6376576367276998,
+    "content_current": 0.282228063185362,
+    "content_positive_only": 0.4923853468273847
+  },
+  {
+    "item_id": "B0C4114MZL",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2968760913130884,
+    "semantic_positive_only": 0.5843928149762299,
+    "content_current": 0.28791641957861785,
+    "content_positive_only": 0.4604264537765027
+  },
+  {
+    "item_id": "B0C49HDGBZ",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.6184943181818182,
+    "semantic_signed": 0.38393940457296893,
+    "semantic_positive_only": 0.6996832520797461,
+    "content_current": 0.47776137001650865,
+    "content_positive_only": 0.6672076785205749
+  },
+  {
+    "item_id": "B0C49KQRX4",
+    "label": 1,
+    "center_without_target": 2.820909090909091,
+    "category_only": 0.614794034090909,
+    "semantic_signed": 0.3946761117004512,
+    "semantic_positive_only": 0.7388075617150314,
+    "content_current": 0.48272328065663433,
+    "content_positive_only": 0.6892021506653825
+  },
+  {
+    "item_id": "B0C4CDPJ2C",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.3087176837917548,
+    "semantic_positive_only": 0.6877853939228643,
+    "content_current": 0.3061324861769288,
+    "content_positive_only": 0.5335731122555945
+  },
+  {
+    "item_id": "B0C4HD8GDN",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.24851014347107858,
+    "semantic_positive_only": 0.6741929220297004,
+    "content_current": 0.2700079619845231,
+    "content_positive_only": 0.5254176291196961
+  },
+  {
+    "item_id": "B0C58CL99Q",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.2882952572364237,
+    "semantic_positive_only": 0.591064606231396,
+    "content_current": 0.282767919132619,
+    "content_positive_only": 0.4644295285296024
+  },
+  {
+    "item_id": "B0C5NHZN68",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.27447691197691204,
+    "semantic_signed": 0.23425895682527387,
+    "semantic_positive_only": 0.6323858368310598,
+    "content_current": 0.25034613888592916,
+    "content_positive_only": 0.4892222668894007
+  },
+  {
+    "item_id": "B0C5Z9C79Y",
+    "label": 0,
+    "center_without_target": 2.8227272727272728,
+    "category_only": 0.30225468975468983,
+    "semantic_signed": 0.28204612553496755,
+    "semantic_positive_only": 0.6658497388043285,
+    "content_current": 0.29012955122285644,
+    "content_positive_only": 0.520411719184473
+  },
+  {
+    "item_id": "B0C65WZ4C6",
+    "label": 0,
+    "center_without_target": 2.821818181818182,
+    "category_only": 0.5268323863636364,
+    "semantic_signed": 0.4004170056651871,
+    "semantic_positive_only": 0.7180647092677219,
+    "content_current": 0.45098315794456684,
+    "content_positive_only": 0.6415717801060877
+  }
+]

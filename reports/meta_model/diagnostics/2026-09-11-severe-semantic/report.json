@@ -1,0 +1,154 @@
+{
+  "protocol": "Read-only diagnostics. Cohorts use observed profile positive-rate <=20%, >20..50%, >50%, and >=6 ratings; validation calibration users excluded. Test not evaluated. Local leave-one-out compares content signals only, removes target before center/profile calculation, not a new calibration or deployment evaluation.",
+  "caveats": [
+    "Local ratings may include previous simulation batches; provenance cannot be inferred from rating values.",
+    "Local LOO is one user with overlapping histories, not independent multi-user validation.",
+    "Positive-only semantic variant means q>0, including 3-star votes above the attenuated center, not exclusively binary-positive labels.",
+    "Alternative content features cannot be installed with existing logistic coefficients without retraining and calibration.",
+    "No automatic model, threshold or rating changes."
+  ],
+  "validation_cohorts": {
+    "positive_rate_0_to_20pct": {
+      "training_examples": 385,
+      "training_users": 52,
+      "validation": {
+        "examples": 5,
+        "users": 5,
+        "positives": 0,
+        "negatives": 5,
+        "observed_positive_rate": 0.0,
+        "mean_probability": 0.3861730096888136,
+        "log_loss": 0.5014884800336127,
+        "brier_score": 0.15941002110368124,
+        "roc_auc": null,
+        "recall": null,
+        "specificity": 1.0,
+        "precision": null,
+        "admitted": 0,
+        "true_positive": 0,
+        "true_negative": 5,
+        "false_positive": 0,
+        "false_negative": 0
+      }
+    },
+    "positive_rate_over20_to50pct": {
+      "training_examples": 1993,
+      "training_users": 287,
+      "validation": {
+        "examples": 41,
+        "users": 41,
+        "positives": 26,
+        "negatives": 15,
+        "observed_positive_rate": 0.6341463414634146,
+        "mean_probability": 0.6321900119627807,
+        "log_loss": 0.672539304572397,
+        "brier_score": 0.24069665857774117,
+        "roc_auc": 0.5102564102564102,
+        "recall": 0.3076923076923077,
+        "specificity": 0.8666666666666667,
+        "precision": 0.8,
+        "admitted": 10,
+        "true_positive": 8,
+        "true_negative": 13,
+        "false_positive": 2,
+        "false_negative": 18
+      }
+    },
+    "positive_rate_over50pct": {
+      "training_examples": 13507,
+      "training_users": 2151,
+      "validation": {
+        "examples": 386,
+        "users": 386,
+        "positives": 327,
+        "negatives": 59,
+        "observed_positive_rate": 0.8471502590673575,
+        "mean_probability": 0.8121540922223888,
+        "log_loss": 0.4047756134095178,
+        "brier_score": 0.12283558454181134,
+        "roc_auc": 0.68682941999689,
+        "recall": 0.8929663608562691,
+        "specificity": 0.288135593220339,
+        "precision": 0.874251497005988,
+        "admitted": 334,
+        "true_positive": 292,
+        "true_negative": 17,
+        "false_positive": 42,
+        "false_negative": 35
+      }
+    }
+  },
+  "training_full_total": 15885,
+  "local": {
+    "username": "mirkoA",
+    "ratings": 386,
+    "mean_rating": 2.4922279792746114,
+    "positive_rating_count": 43,
+    "rating_center": 2.822279792746114,
+    "positive_semantic_weights": 168,
+    "negative_semantic_weights": 218,
+    "positive_weight_mass": 40.12875647668393,
+    "negative_weight_mass": 104.62849740932643,
+    "candidate_cosine_negative_fraction": 1.0,
+    "candidate_cosine_quantiles": {
+      "min": -0.6364308124046687,
+      "p50": -0.3462734190147549,
+      "p95": -0.1497832563022598,
+      "max": -0.0044898637843613694
+    },
+    "top": {
+      "item_id": "B0B1Y93NPP",
+      "title": "StarTech.com 10ft (3m) Computer Power Cord, NEMA 5-15P to C13, 10A 125V, 18AWG, 10 Pack, Black Replacement AC Power Cor…",
+      "recommendation_score": 0.5679752477187449,
+      "category_content_score": 0.6172518931845354,
+      "semantic_score": 0.38321273773908615,
+      "semantic_cosine": -0.2335745245218277,
+      "semantic_content_weight": 0.6,
+      "content_score": 0.4768283999172659
+    },
+    "local_loo_content_signals": {
+      "category_only": {
+        "examples": 386,
+        "roc_auc": 0.7468980947860872,
+        "average_precision": 0.255855498328046,
+        "mean_for_positive": 0.5396970155772844,
+        "mean_for_negative": 0.4009965003994022
+      },
+      "semantic_signed": {
+        "examples": 386,
+        "roc_auc": 0.7476439080615634,
+        "average_precision": 0.2506892875137707,
+        "mean_for_positive": 0.3786195095602949,
+        "mean_for_negative": 0.32630216043315446
+      },
+      "semantic_positive_only": {
+        "examples": 386,
+        "roc_auc": 0.7424910163400908,
+        "average_precision": 0.1987493774961478,
+        "mean_for_positive": 0.7263361052275371,
+        "mean_for_negative": 0.6845902445158517
+      },
+      "content_current": {
+        "examples": 386,
+        "roc_auc": 0.7989016204488439,
+        "average_precision": 0.31978958197346324,
+        "mean_for_positive": 0.44305051196709067,
+        "mean_for_negative": 0.3561798964196536
+      },
+      "content_positive_only": {
+        "examples": 386,
+        "roc_auc": 0.8016136687233033,
+        "average_precision": 0.2429173061358028,
+        "mean_for_positive": 0.6516804693674361,
+        "mean_for_negative": 0.5711527468692719
+      }
+    }
+  },
+  "input_sha256": {
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\meta_model.json": "f1cae422b320c11b9bab0b8449dbd2bb93b95d5da14bb5d656c5826fe92b1e11",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\collaborative_support.json": "f187769d9294c435b5a60f9045448b115eb1f0b82d0a9adcbece61c9f639afc3",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\support_popularity.json": "3a6d6e143ef48cfc8849383a4c5d9dff382ab54b81f310ae65eb7eba309f0ec0",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\reports\\meta_model\\experiments\\2026-09-08-expanded60k\\classification.npz": "4136558dd57c1bc96c79f31984705cf8b1871faaa2ce01edf434d2eb64ec77e0"
+  },
+  "script_sha256": "3c262d3551eb351d500a3426d1bf5184d98004e2d4777df50c6125e055b9720c"
+}

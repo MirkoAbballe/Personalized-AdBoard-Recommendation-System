@@ -1,0 +1,448 @@
+{
+  "created_at": "2026-09-08T14:35:59.009051+00:00",
+  "manifest": {
+    "version": 1,
+    "created_for": "fixed catalog rating availability audit",
+    "catalog_sha256": "945e6a70e1431f0af68a7920c254dad12d8f6d66951c5588955f256d7957b0e7",
+    "baseline_sha256": "aad249e6b1f8e0d133874a6173d9159bf096fce74ab739162cd8721729a4cfeb",
+    "sources": {
+      "Sports_and_Outdoors.csv": {
+        "bytes": 201385322,
+        "sha256": "572b2046ec1c67f9b9d041fae36256e20da6785e0e79fc688d7a81b11667b3e8"
+      },
+      "Electronics.csv": {
+        "bytes": 897479537,
+        "sha256": "70bc096a7c908c90b1da5b8ab9d880f0ed9590fb1b523d10374b977cd1996257"
+      },
+      "Grocery_and_Gourmet_Food.csv": {
+        "bytes": 229036007,
+        "sha256": "193ad9f17377666565dae8f5500e1355ca5182534557798e0bf024aa2b991595"
+      },
+      "Automotive.csv": {
+        "bytes": 352192627,
+        "sha256": "6298cee0157f7c2a0b96d3e3d9895968be49a118eeeac0a4312f3dc070631a06"
+      },
+      "Video_Games.csv": {
+        "bytes": 47244051,
+        "sha256": "2fb8fd6fb8b93a1a555e1aa4d46e3327e2bf345e9fb02a3bea184a9bce2ba4fa"
+      },
+      "Beauty_and_Personal_Care.csv": {
+        "bytes": 384249280,
+        "sha256": "14a2bacd6b4e18521ba45705d0a0e672ea82d2878fff2c8897ec8056c24cd6c1"
+      }
+    },
+    "split": "split_name(anonymize_user(raw_user_id)); preserve all original assignments",
+    "deduplication": "one user-item pair, largest timestamp; ties retain first source occurrence",
+    "sampling": "preserve baseline users and item pairs; additional users ranked by catalog activity within fixed split quotas",
+    "outputs_do_not_modify": "catalog, baseline historical ratings, collaborative model, meta-model, local user database"
+  },
+  "sources": [
+    {
+      "source": "Sports_and_Outdoors.csv",
+      "scanned": 3472020,
+      "matched_before_dedup": 183637
+    },
+    {
+      "source": "Electronics.csv",
+      "scanned": 15473536,
+      "matched_before_dedup": 512050
+    },
+    {
+      "source": "Grocery_and_Gourmet_Food.csv",
+      "scanned": 3948741,
+      "matched_before_dedup": 454145
+    },
+    {
+      "source": "Automotive.csv",
+      "scanned": 6072233,
+      "matched_before_dedup": 158873
+    },
+    {
+      "source": "Video_Games.csv",
+      "scanned": 814586,
+      "matched_before_dedup": 224312
+    },
+    {
+      "source": "Beauty_and_Personal_Care.csv",
+      "scanned": 6624441,
+      "matched_before_dedup": 454616
+    }
+  ],
+  "original_rows_scanned": 36405557,
+  "matched_before_dedup": 1987633,
+  "available": {
+    "ratings": 1987633,
+    "users": 1137658,
+    "catalog_items": 20000,
+    "positives": 1618168,
+    "negatives": 369465,
+    "mean_history": 1.7471269924704964,
+    "median_history": 1.0,
+    "max_history": 174,
+    "users_at_least": {
+      "2": 414951,
+      "5": 50012,
+      "10": 7169,
+      "20": 1039,
+      "50": 80
+    },
+    "by_split": {
+      "support": {
+        "users": 455212,
+        "ratings": 796792,
+        "negatives": 147981
+      },
+      "test": {
+        "users": 137345,
+        "ratings": 239987,
+        "negatives": 44491
+      },
+      "train": {
+        "users": 397538,
+        "ratings": 693570,
+        "negatives": 129344
+      },
+      "validation": {
+        "users": 147563,
+        "ratings": 257284,
+        "negatives": 47649
+      }
+    }
+  },
+  "baseline": {
+    "users": 30000,
+    "ratings": 223407,
+    "positives": 183369,
+    "negatives": 40038,
+    "mean_history": 7.4469,
+    "catalog_items_with_3_support_users": 6828,
+    "support_pair_operations": 366299
+  },
+  "existing_users_full_history": {
+    "users": 30000,
+    "ratings": 256145,
+    "additional_ratings": 32738,
+    "mean_history": 8.538166666666667,
+    "median_history": 7.0,
+    "users_over_old_cap": 899
+  },
+  "integrity": {
+    "missing_baseline_pairs": 0,
+    "baseline_rating_changes_latest_timestamp": 0,
+    "existing_split_assignments_preserved": true
+  },
+  "scenarios": [
+    {
+      "name": "same_users_full_history",
+      "requested_users": 30000,
+      "users": 30000,
+      "ratings": 256145,
+      "max_ratings_per_user": null,
+      "mean_history": 8.538166666666667,
+      "median_history": 7.0,
+      "positives": 210788,
+      "negatives": 45357,
+      "split_distribution": {
+        "support": {
+          "ratings": 103397,
+          "users": 12074,
+          "positives": 85227,
+          "negatives": 18170,
+          "items": 14024
+        },
+        "test": {
+          "ratings": 30697,
+          "users": 3626,
+          "positives": 25322,
+          "negatives": 5375,
+          "items": 8911
+        },
+        "train": {
+          "ratings": 89691,
+          "users": 10507,
+          "positives": 73735,
+          "negatives": 15956,
+          "items": 13439
+        },
+        "validation": {
+          "ratings": 32360,
+          "users": 3793,
+          "positives": 26504,
+          "negatives": 5856,
+          "items": 9318
+        }
+      },
+      "category_distribution": [
+        {
+          "category": "automotive",
+          "ratings": 6878,
+          "negatives": 956
+        },
+        {
+          "category": "beauty",
+          "ratings": 48918,
+          "negatives": 9016
+        },
+        {
+          "category": "entertainment",
+          "ratings": 79484,
+          "negatives": 16255
+        },
+        {
+          "category": "food",
+          "ratings": 81544,
+          "negatives": 13747
+        },
+        {
+          "category": "sport",
+          "ratings": 14762,
+          "negatives": 1778
+        },
+        {
+          "category": "technology",
+          "ratings": 24559,
+          "negatives": 3605
+        }
+      ],
+      "support_pair_operations": 590933,
+      "catalog_items_with_3_support_users": 7619,
+      "support_item_coverage_3": 0.38095,
+      "baseline_users_preserved": 30000,
+      "support_pair_work_vs_baseline": 1.6132531074340908
+    },
+    {
+      "name": "60000_users_cap20",
+      "requested_users": 60000,
+      "users": 60000,
+      "ratings": 396022,
+      "max_ratings_per_user": 20,
+      "mean_history": 6.600366666666667,
+      "median_history": 6.0,
+      "positives": 325849,
+      "negatives": 70173,
+      "split_distribution": {
+        "support": {
+          "ratings": 159377,
+          "users": 24074,
+          "positives": 131093,
+          "negatives": 28284,
+          "items": 16530
+        },
+        "test": {
+          "ratings": 47646,
+          "users": 7226,
+          "positives": 39202,
+          "negatives": 8444,
+          "items": 11405
+        },
+        "train": {
+          "ratings": 138556,
+          "users": 21007,
+          "positives": 114118,
+          "negatives": 24438,
+          "items": 16026
+        },
+        "validation": {
+          "ratings": 50443,
+          "users": 7693,
+          "positives": 41436,
+          "negatives": 9007,
+          "items": 11906
+        }
+      },
+      "category_distribution": [
+        {
+          "category": "automotive",
+          "ratings": 14620,
+          "negatives": 2114
+        },
+        {
+          "category": "beauty",
+          "ratings": 75868,
+          "negatives": 14632
+        },
+        {
+          "category": "entertainment",
+          "ratings": 102068,
+          "negatives": 20586
+        },
+        {
+          "category": "food",
+          "ratings": 123272,
+          "negatives": 21185
+        },
+        {
+          "category": "sport",
+          "ratings": 29258,
+          "negatives": 3827
+        },
+        {
+          "category": "technology",
+          "ratings": 50936,
+          "negatives": 7829
+        }
+      ],
+      "support_pair_operations": 564764,
+      "catalog_items_with_3_support_users": 10491,
+      "support_item_coverage_3": 0.52455,
+      "baseline_users_preserved": 30000,
+      "support_pair_work_vs_baseline": 1.5418114709567867
+    },
+    {
+      "name": "60000_users_cap50",
+      "requested_users": 60000,
+      "users": 60000,
+      "ratings": 405086,
+      "max_ratings_per_user": 50,
+      "mean_history": 6.751433333333333,
+      "median_history": 6.0,
+      "positives": 333460,
+      "negatives": 71626,
+      "split_distribution": {
+        "support": {
+          "ratings": 163173,
+          "users": 24074,
+          "positives": 134340,
+          "negatives": 28833,
+          "items": 16558
+        },
+        "test": {
+          "ratings": 48729,
+          "users": 7226,
+          "positives": 40134,
+          "negatives": 8595,
+          "items": 11492
+        },
+        "train": {
+          "ratings": 141559,
+          "users": 21007,
+          "positives": 116562,
+          "negatives": 24997,
+          "items": 16069
+        },
+        "validation": {
+          "ratings": 51625,
+          "users": 7693,
+          "positives": 42424,
+          "negatives": 9201,
+          "items": 12010
+        }
+      },
+      "category_distribution": [
+        {
+          "category": "automotive",
+          "ratings": 14805,
+          "negatives": 2140
+        },
+        {
+          "category": "beauty",
+          "ratings": 78301,
+          "negatives": 14964
+        },
+        {
+          "category": "entertainment",
+          "ratings": 104366,
+          "negatives": 21117
+        },
+        {
+          "category": "food",
+          "ratings": 126144,
+          "negatives": 21622
+        },
+        {
+          "category": "sport",
+          "ratings": 29781,
+          "negatives": 3867
+        },
+        {
+          "category": "technology",
+          "ratings": 51689,
+          "negatives": 7916
+        }
+      ],
+      "support_pair_operations": 671907,
+      "catalog_items_with_3_support_users": 10613,
+      "support_item_coverage_3": 0.53065,
+      "baseline_users_preserved": 30000,
+      "support_pair_work_vs_baseline": 1.834312951987311
+    },
+    {
+      "name": "100000_users_cap50",
+      "requested_users": 100000,
+      "users": 100000,
+      "ratings": 554667,
+      "max_ratings_per_user": 50,
+      "mean_history": 5.54667,
+      "median_history": 5.0,
+      "positives": 455876,
+      "negatives": 98791,
+      "split_distribution": {
+        "support": {
+          "ratings": 223218,
+          "users": 40074,
+          "positives": 183622,
+          "negatives": 39596,
+          "items": 17790
+        },
+        "test": {
+          "ratings": 66766,
+          "users": 12026,
+          "positives": 54776,
+          "negatives": 11990,
+          "items": 13155
+        },
+        "train": {
+          "ratings": 193576,
+          "users": 35007,
+          "positives": 159125,
+          "negatives": 34451,
+          "items": 17408
+        },
+        "validation": {
+          "ratings": 71107,
+          "users": 12893,
+          "positives": 58353,
+          "negatives": 12754,
+          "items": 13662
+        }
+      },
+      "category_distribution": [
+        {
+          "category": "automotive",
+          "ratings": 22759,
+          "negatives": 3365
+        },
+        {
+          "category": "beauty",
+          "ratings": 109230,
+          "negatives": 21541
+        },
+        {
+          "category": "entertainment",
+          "ratings": 133116,
+          "negatives": 26901
+        },
+        {
+          "category": "food",
+          "ratings": 170484,
+          "negatives": 29512
+        },
+        {
+          "category": "sport",
+          "ratings": 42868,
+          "negatives": 5622
+        },
+        {
+          "category": "technology",
+          "ratings": 76210,
+          "negatives": 11850
+        }
+      ],
+      "support_pair_operations": 756042,
+      "catalog_items_with_3_support_users": 12707,
+      "support_item_coverage_3": 0.63535,
+      "baseline_users_preserved": 30000,
+      "support_pair_work_vs_baseline": 2.064002358728798
+    }
+  ]
+}

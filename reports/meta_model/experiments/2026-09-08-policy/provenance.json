@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-09-08T13:45:34.652501+00:00",
+  "source_sha256": {
+    "scripts/tune_ranking_policy.py": "b8d83a00a09b7c3c59b0de28fbd7add161a1add9bd2355e26c899e54e9879ed4",
+    "scripts/compare_meta_models.py": "638cca850be0dc81d9edeb264f86b03358c68e9b7ce64503e6c3a4f74a1ddb74",
+    "sii_pipeline/ranking_policy.py": "2a38f840bb97da351bb9704c4855b67e0785f5000ba506f0d8d35a8de22901c6",
+    "scripts/recommender_protocol.py": "4ce9b962d4d0d3e1222a5d0efb3b16749b8048b551bc6f194d4cd446055b088b",
+    "sii_pipeline/recommendation.py": "6148d919ea806e17377e1702711e5e7fbba554845b6983994618be144faff6be"
+  },
+  "active_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828"
+}

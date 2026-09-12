@@ -1,0 +1,101 @@
+{
+  "source": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\reports\\meta_model\\experiments\\2026-09-08-expanded60k",
+  "specs": [
+    {
+      "name": "logistic16_control",
+      "kind": "logistic",
+      "features": 16,
+      "c": 1.0
+    },
+    {
+      "name": "logistic28_c0.03",
+      "kind": "logistic",
+      "features": 28,
+      "c": 0.03
+    },
+    {
+      "name": "logistic28_c0.1",
+      "kind": "logistic",
+      "features": 28,
+      "c": 0.1
+    },
+    {
+      "name": "logistic28_c1.0",
+      "kind": "logistic",
+      "features": 28,
+      "c": 1.0
+    },
+    {
+      "name": "boosting16_leaves7",
+      "kind": "boosting",
+      "features": 16,
+      "leaves": 7
+    },
+    {
+      "name": "boosting16_leaves15",
+      "kind": "boosting",
+      "features": 16,
+      "leaves": 15
+    },
+    {
+      "name": "boosting28_leaves7",
+      "kind": "boosting",
+      "features": 28,
+      "leaves": 7
+    },
+    {
+      "name": "boosting28_leaves15",
+      "kind": "boosting",
+      "features": 28,
+      "leaves": 15
+    }
+  ],
+  "source_hashes": {
+    "classification.npz": "4136558dd57c1bc96c79f31984705cf8b1871faaa2ce01edf434d2eb64ec77e0",
+    "ranking_validation.npz": "4df6339e49bce6bdc93ceff6e987389369ff7ea8d61435e4877194dd1c0e5ca0",
+    "ranking_test.npz": "acada6c3a4ed7c611c39b3cffaad0476e615285e70bcb32f1229b7d297b27eb4",
+    "meta_model.json": "a97f645c7e94073dc0b061ee54c3d23720f82b0229dbddc06212fc9060b90c78"
+  },
+  "feature_names": [
+    "content_score",
+    "item_cf_signal",
+    "user_cf_signal",
+    "popularity_score",
+    "rating_bias",
+    "rating_dispersion",
+    "positive_rating_rate",
+    "profile_confidence",
+    "semantic_confidence",
+    "item_cf_confidence",
+    "user_cf_confidence",
+    "item_cf_available",
+    "user_cf_available",
+    "content_x_profile",
+    "item_x_confidence",
+    "user_x_confidence",
+    "history_size",
+    "category_history_size",
+    "category_rating_dispersion",
+    "item_neighbor_count",
+    "item_similarity_mass",
+    "item_common_support",
+    "user_neighbor_count",
+    "user_similarity_mass",
+    "user_common_items",
+    "user_neighbor_disagreement",
+    "user_positive_evidence",
+    "user_negative_evidence"
+  ],
+  "active_before": {
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\meta_model.json": "f1cae422b320c11b9bab0b8449dbd2bb93b95d5da14bb5d656c5826fe92b1e11",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\collaborative_support.json": "f187769d9294c435b5a60f9045448b115eb1f0b82d0a9adcbece61c9f639afc3",
+    "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\models\\recommender\\support_popularity.json": "3a6d6e143ef48cfc8849383a4c5d9dff382ab54b81f310ae65eb7eba309f0ec0"
+  },
+  "training": "Original 114059 real examples; inverse per-user target count, mean weight 1; no extra class weights or resampling. Training-only scaling. Fixed seed 42.",
+  "calibration": "Original separate 30% validation users; monotonic scalar logistic calibration C=100, unweighted.",
+  "boosting": "learning_rate=.05, max_iter=180, min_samples_leaf=150, l2=10, early_stopping=False; no random row-level validation split.",
+  "selection": "Remaining validation only: highest AUC, gain >=.002 vs current; calibrated log-loss <= current+.002; tuned BA >= retuned current-.002. Threshold max BA, recall >=.8, precision >= current at .785. Current always eligible. Ranking reported separately, not optimized.",
+  "test": "Compute only current and validation winner AFTER writing selection.json; no re-selection. Both common thresholds (.785, .725) and frozen validation thresholds.",
+  "limitations": "Validation and test previously examined: exploratory, not a new independent benchmark. Ranking distractors are unobserved products, not confirmed negatives. No demo account ratings used.",
+  "deployment": "No installation or changes to live model, operating threshold or user data."
+}

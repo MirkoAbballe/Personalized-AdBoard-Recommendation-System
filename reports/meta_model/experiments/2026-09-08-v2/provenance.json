@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "scripts/compare_meta_models.py": "fbc6168479de57764f545ac1e15f9c9f7141c7be7aafa120465eb8ed807bd307",
+    "scripts/train_meta_model.py": "c60e9eb1d6ae1b795788b1fd23b9d3dede535ee0864472f5641974710b4ba06c",
+    "scripts/evaluate_recommender.py": "3f46e0447547faa209d045834a6b5fab5bc1726810ce96e8420d425f23121123",
+    "scripts/recommender_protocol.py": "4ce9b962d4d0d3e1222a5d0efb3b16749b8048b551bc6f194d4cd446055b088b",
+    "sii_pipeline/recommendation.py": "6148d919ea806e17377e1702711e5e7fbba554845b6983994618be144faff6be",
+    "sii_pipeline/meta_model.py": "46b8ba93fe5d266ba50a6a501f30d3a966c0648f427cc77e2dbd4a6c1cc4905d"
+  },
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.0",
+  "active_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828",
+  "baseline_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828"
+}

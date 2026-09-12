@@ -1,0 +1,2173 @@
+{
+  "created_at": "2026-09-08T13:45:34.363124+00:00",
+  "manifest": {
+    "version": 1,
+    "baseline": "95b25a4c14fe5615756c816a043c854d2448e8bacf9c4d94721baeccec1d0808",
+    "candidate": "18c97b925cbea3aededa51ea50dc5faa9830508aa41c582e2ec73f310c328163",
+    "ratings_sha256": "aad249e6b1f8e0d133874a6173d9159bf096fce74ab739162cd8721729a4cfeb",
+    "classification_sha256": "01c198da384e2287522ada9be16938fa7a11b7efb456ba7c958c4f155d228f27",
+    "ranking_users": 400,
+    "profile_counts": [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    "threshold_grid": [
+      0.3,
+      0.95,
+      0.005
+    ],
+    "threshold_selection": "Max validation balanced accuracy with recall >= 0.80 and precision >= current deployed policy at 0.60",
+    "policy_selection": "Max mean validation nDCG across 1/3/6/10 observed ratings, with no scenario below current by >0.005; feasible threshold required",
+    "test_gate": "No scenario nDCG regression >0.005 vs current or fallback, mean gain >=0.005 vs both; BA >= current and precision >= current-0.02",
+    "calibration": "Existing fixed model; exclude original 30% validation calibration users from all tuning",
+    "limitation": "Same test users already examined previously; this remains exploratory, not an untouched final benchmark.",
+    "score_semantics": "Mixtures with adaptive fallback are ranking scores, not calibrated probabilities."
+  },
+  "selected": {
+    "policy": {
+      "name": "adaptive_fallback",
+      "model": "new",
+      "kind": "fallback"
+    },
+    "classification": {
+      "examples": 2680,
+      "positive_rate": 0.8067164179104478,
+      "log_loss": 0.5135602588272219,
+      "roc_auc": 0.585831883819858,
+      "accuracy": 0.7246268656716418,
+      "balanced_accuracy": 0.553346858157219,
+      "precision": 0.8272058823529411,
+      "recall": 0.8325624421831638,
+      "f1": 0.8298755186721992,
+      "true_positive": 1800,
+      "false_positive": 376,
+      "true_negative": 142,
+      "false_negative": 362,
+      "threshold": 0.635,
+      "specificity": 0.27413127413127414,
+      "admitted_fraction": 0.8119402985074626
+    },
+    "ranking": {
+      "cold_start": {
+        "cases": 400,
+        "hit_at_10": 0.5575,
+        "ndcg_at_10": 0.3419064786730825,
+        "mrr": 0.29146206297355604
+      },
+      "ratings_1": {
+        "cases": 400,
+        "hit_at_10": 0.555,
+        "ndcg_at_10": 0.3438405685616867,
+        "mrr": 0.2951048503828446
+      },
+      "ratings_10": {
+        "cases": 50,
+        "hit_at_10": 0.74,
+        "ndcg_at_10": 0.4850491229548743,
+        "mrr": 0.41535450973242966
+      },
+      "ratings_3": {
+        "cases": 400,
+        "hit_at_10": 0.5925,
+        "ndcg_at_10": 0.3777109782430658,
+        "mrr": 0.32693098375855423
+      },
+      "ratings_6": {
+        "cases": 173,
+        "hit_at_10": 0.6878612716763006,
+        "ndcg_at_10": 0.43083321650478285,
+        "mrr": 0.36315567523930653
+      }
+    },
+    "eligible": true,
+    "objective": 0.4093584715661024
+  },
+  "validation_results": [
+    {
+      "policy": {
+        "name": "current",
+        "model": "current",
+        "kind": "standard"
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5002327372112223,
+        "roc_auc": 0.6341551509220335,
+        "accuracy": 0.7223880597014926,
+        "balanced_accuracy": 0.5915943695777184,
+        "precision": 0.8438409311348206,
+        "recall": 0.8048103607770583,
+        "f1": 0.8238636363636365,
+        "true_positive": 1740,
+        "false_positive": 322,
+        "true_negative": 196,
+        "false_negative": 422,
+        "threshold": 0.65,
+        "specificity": 0.3783783783783784,
+        "admitted_fraction": 0.7694029850746269
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.34304129244557574,
+          "mrr": 0.29502903972835753
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.52,
+          "ndcg_at_10": 0.342132054871374,
+          "mrr": 0.30593941796020385
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.34599520626710856,
+          "mrr": 0.2968295467988045
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5202312138728323,
+          "ndcg_at_10": 0.3307201103706702,
+          "mrr": 0.2923953681870216
+        }
+      },
+      "eligible": true,
+      "objective": 0.34047216598868213
+    },
+    {
+      "policy": {
+        "name": "new_standard",
+        "model": "new",
+        "kind": "standard"
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.47899910656423517,
+        "roc_auc": 0.6419048392915183,
+        "accuracy": 0.7238805970149254,
+        "balanced_accuracy": 0.5859135863761211,
+        "precision": 0.8411708253358925,
+        "recall": 0.8108233117483812,
+        "f1": 0.8257183231276496,
+        "true_positive": 1753,
+        "false_positive": 331,
+        "true_negative": 187,
+        "false_negative": 409,
+        "threshold": 0.7,
+        "specificity": 0.361003861003861,
+        "admitted_fraction": 0.7776119402985074
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.33224427592419664,
+          "mrr": 0.2829786115025563
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3308431435508466,
+          "mrr": 0.2824278138056988
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6184971098265896,
+          "ndcg_at_10": 0.38785546164904244,
+          "mrr": 0.33311274900134935
+        }
+      },
+      "eligible": false,
+      "objective": 0.35492434233718173
+    },
+    {
+      "policy": {
+        "name": "adaptive_fallback",
+        "model": "new",
+        "kind": "fallback"
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5135602588272219,
+        "roc_auc": 0.585831883819858,
+        "accuracy": 0.7246268656716418,
+        "balanced_accuracy": 0.553346858157219,
+        "precision": 0.8272058823529411,
+        "recall": 0.8325624421831638,
+        "f1": 0.8298755186721992,
+        "true_positive": 1800,
+        "false_positive": 376,
+        "true_negative": 142,
+        "false_negative": 362,
+        "threshold": 0.635,
+        "specificity": 0.27413127413127414,
+        "admitted_fraction": 0.8119402985074626
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.4850491229548743,
+          "mrr": 0.41535450973242966
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.43083321650478285,
+          "mrr": 0.36315567523930653
+        }
+      },
+      "eligible": true,
+      "objective": 0.4093584715661024
+    },
+    {
+      "policy": {
+        "name": "transition_0_3_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 3,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.49723243009742746,
+        "roc_auc": 0.6134375256715682,
+        "accuracy": 0.7104477611940299,
+        "balanced_accuracy": 0.5673121912714882,
+        "precision": 0.8338150289017341,
+        "recall": 0.8006475485661425,
+        "f1": 0.8168947616800377,
+        "true_positive": 1731,
+        "false_positive": 345,
+        "true_negative": 173,
+        "false_negative": 431,
+        "threshold": 0.675,
+        "specificity": 0.333976833976834,
+        "admitted_fraction": 0.7746268656716417
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.34272942963543734,
+          "mrr": 0.29359660427648415
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5875,
+          "ndcg_at_10": 0.37141573416257123,
+          "mrr": 0.32075131398904005
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.42300404840385436,
+          "mrr": 0.3532155438826355
+        }
+      },
+      "eligible": true,
+      "objective": 0.4035499907819211
+    },
+    {
+      "policy": {
+        "name": "transition_0_3_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 3,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4841464672081951,
+        "roc_auc": 0.6349837844981231,
+        "accuracy": 0.7175373134328358,
+        "balanced_accuracy": 0.5849179759910564,
+        "precision": 0.8411850412821759,
+        "recall": 0.8011100832562442,
+        "f1": 0.8206586117033878,
+        "true_positive": 1732,
+        "false_positive": 327,
+        "true_negative": 191,
+        "false_negative": 430,
+        "threshold": 0.695,
+        "specificity": 0.3687258687258687,
+        "admitted_fraction": 0.7682835820895523
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.55,
+          "ndcg_at_10": 0.338172172689941,
+          "mrr": 0.28908118686008205
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5775,
+          "ndcg_at_10": 0.36519396842988366,
+          "mrr": 0.3161558210077676
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6647398843930635,
+          "ndcg_at_10": 0.4150991526076474,
+          "mrr": 0.35226029449619806
+        }
+      },
+      "eligible": true,
+      "objective": 0.39594754112082453
+    },
+    {
+      "policy": {
+        "name": "transition_0_3_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 3,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.47445212699281475,
+        "roc_auc": 0.6492339604041731,
+        "accuracy": 0.7365671641791045,
+        "balanced_accuracy": 0.5959786269684512,
+        "precision": 0.8446969696969697,
+        "recall": 0.8251618871415356,
+        "f1": 0.8348151614412728,
+        "true_positive": 1784,
+        "false_positive": 328,
+        "true_negative": 190,
+        "false_negative": 378,
+        "threshold": 0.705,
+        "specificity": 0.3667953667953668,
+        "admitted_fraction": 0.7880597014925373
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3316076101660625,
+          "mrr": 0.2820001339028692
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.565,
+          "ndcg_at_10": 0.3548185891716411,
+          "mrr": 0.30675326001530906
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6416184971098265,
+          "ndcg_at_10": 0.3938888351602015,
+          "mrr": 0.3329669526922595
+        }
+      },
+      "eligible": false,
+      "objective": 0.37439422910352815
+    },
+    {
+      "policy": {
+        "name": "transition_0_3_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 3,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4687977203643453,
+        "roc_auc": 0.6552058368663364,
+        "accuracy": 0.7507462686567165,
+        "balanced_accuracy": 0.6025648352197843,
+        "precision": 0.8464749536178108,
+        "recall": 0.8441258094357077,
+        "f1": 0.8452987494210283,
+        "true_positive": 1825,
+        "false_positive": 331,
+        "true_negative": 187,
+        "false_negative": 337,
+        "threshold": 0.71,
+        "specificity": 0.361003861003861,
+        "admitted_fraction": 0.8044776119402985
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.54,
+          "ndcg_at_10": 0.3265877564485298,
+          "mrr": 0.2771051198820277
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.535,
+          "ndcg_at_10": 0.3391571892355305,
+          "mrr": 0.29601503778140204
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6184971098265896,
+          "ndcg_at_10": 0.38785546164904244,
+          "mrr": 0.33311274900134935
+        }
+      },
+      "eligible": false,
+      "objective": 0.35558872388943596
+    },
+    {
+      "policy": {
+        "name": "transition_0_6_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 6,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.50237014395735,
+        "roc_auc": 0.6059691083974155,
+        "accuracy": 0.7223880597014926,
+        "balanced_accuracy": 0.5629690083899149,
+        "precision": 0.8313084112149532,
+        "recall": 0.8228492136910268,
+        "f1": 0.8270571827057184,
+        "true_positive": 1779,
+        "false_positive": 361,
+        "true_negative": 157,
+        "false_negative": 383,
+        "threshold": 0.66,
+        "specificity": 0.3030888030888031,
+        "admitted_fraction": 0.7985074626865671
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.34406994991049844,
+          "mrr": 0.29451594039457074
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.37410583714448775,
+          "mrr": 0.3231143100992706
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.42300404840385436,
+          "mrr": 0.3532155438826355
+        }
+      },
+      "eligible": true,
+      "objective": 0.40455764659616555
+    },
+    {
+      "policy": {
+        "name": "transition_0_6_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 6,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.49261604188426333,
+        "roc_auc": 0.623247189967819,
+        "accuracy": 0.7182835820895522,
+        "balanced_accuracy": 0.5780406744791574,
+        "precision": 0.8380586256607401,
+        "recall": 0.8066604995374653,
+        "f1": 0.822059863304266,
+        "true_positive": 1744,
+        "false_positive": 337,
+        "true_negative": 181,
+        "false_negative": 418,
+        "threshold": 0.68,
+        "specificity": 0.34942084942084944,
+        "admitted_fraction": 0.7764925373134328
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.34272942963543734,
+          "mrr": 0.29359660427648415
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5875,
+          "ndcg_at_10": 0.37141573416257123,
+          "mrr": 0.32075131398904005
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6647398843930635,
+          "ndcg_at_10": 0.4150991526076474,
+          "mrr": 0.35226029449619806
+        }
+      },
+      "eligible": true,
+      "objective": 0.39864229679037044
+    },
+    {
+      "policy": {
+        "name": "transition_0_6_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 6,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.48430526613039393,
+        "roc_auc": 0.6365633672525439,
+        "accuracy": 0.7175373134328358,
+        "balanced_accuracy": 0.5863859432314567,
+        "precision": 0.8418491484184915,
+        "recall": 0.8001850138760407,
+        "f1": 0.8204884989328907,
+        "true_positive": 1730,
+        "false_positive": 325,
+        "true_negative": 193,
+        "false_negative": 432,
+        "threshold": 0.695,
+        "specificity": 0.37258687258687256,
+        "admitted_fraction": 0.7667910447761194
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.3409736885827688,
+          "mrr": 0.29184511691569026
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.585,
+          "ndcg_at_10": 0.3693867949171803,
+          "mrr": 0.31906872191099234
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6416184971098265,
+          "ndcg_at_10": 0.3938888351602015,
+          "mrr": 0.3329669526922595
+        }
+      },
+      "eligible": true,
+      "objective": 0.3803778001440895
+    },
+    {
+      "policy": {
+        "name": "transition_0_6_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 6,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.47752981648366993,
+        "roc_auc": 0.6462069476639319,
+        "accuracy": 0.7242537313432836,
+        "balanced_accuracy": 0.5883468045817722,
+        "precision": 0.8422318422318422,
+        "recall": 0.8098982423681776,
+        "f1": 0.8257486441876916,
+        "true_positive": 1751,
+        "false_positive": 328,
+        "true_negative": 190,
+        "false_negative": 411,
+        "threshold": 0.7,
+        "specificity": 0.3667953667953668,
+        "admitted_fraction": 0.7757462686567164
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.55,
+          "ndcg_at_10": 0.338172172689941,
+          "mrr": 0.28908118686008205
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5775,
+          "ndcg_at_10": 0.36519396842988366,
+          "mrr": 0.3161558210077676
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6184971098265896,
+          "ndcg_at_10": 0.38785546164904244,
+          "mrr": 0.33311274900134935
+        }
+      },
+      "eligible": true,
+      "objective": 0.36499402274837706
+    },
+    {
+      "policy": {
+        "name": "transition_0_10_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 10,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5061884190616868,
+        "roc_auc": 0.5994498694544949,
+        "accuracy": 0.7141791044776119,
+        "balanced_accuracy": 0.5593490940391957,
+        "precision": 0.8301797540208137,
+        "recall": 0.8117483811285846,
+        "f1": 0.8208606173994387,
+        "true_positive": 1755,
+        "false_positive": 359,
+        "true_negative": 159,
+        "false_negative": 407,
+        "threshold": 0.66,
+        "specificity": 0.30694980694980695,
+        "admitted_fraction": 0.7888059701492537
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.34425612333791183,
+          "mrr": 0.2947929288567714
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3766863639354929,
+          "mrr": 0.32566534439553235
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.4228912192213993,
+          "mrr": 0.3526072351556232
+        }
+      },
+      "eligible": true,
+      "objective": 0.4052211143551564
+    },
+    {
+      "policy": {
+        "name": "transition_0_10_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 10,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.49942934614658113,
+        "roc_auc": 0.6119177688326625,
+        "accuracy": 0.7130597014925373,
+        "balanced_accuracy": 0.5689310626868443,
+        "precision": 0.8343734997599616,
+        "recall": 0.8038852913968547,
+        "f1": 0.8188457008244995,
+        "true_positive": 1738,
+        "false_positive": 345,
+        "true_negative": 173,
+        "false_negative": 424,
+        "threshold": 0.67,
+        "specificity": 0.333976833976834,
+        "admitted_fraction": 0.7772388059701493
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3438966413056819,
+          "mrr": 0.2942520471104779
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.37329395257231596,
+          "mrr": 0.3221182756017531
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6820809248554913,
+          "ndcg_at_10": 0.42132460316193643,
+          "mrr": 0.3536749983105318
+        }
+      },
+      "eligible": true,
+      "objective": 0.40096001694894007
+    },
+    {
+      "policy": {
+        "name": "transition_0_10_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 10,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4932816359729335,
+        "roc_auc": 0.622615892620518,
+        "accuracy": 0.7152985074626865,
+        "balanced_accuracy": 0.5776585029591506,
+        "precision": 0.8380860318994683,
+        "recall": 0.8020351526364478,
+        "f1": 0.8196643819428031,
+        "true_positive": 1734,
+        "false_positive": 335,
+        "true_negative": 183,
+        "false_negative": 428,
+        "threshold": 0.68,
+        "specificity": 0.3532818532818533,
+        "admitted_fraction": 0.7720149253731343
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3428165271932393,
+          "mrr": 0.29380308330799254
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.37260198493485186,
+          "mrr": 0.3212786624587097
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6647398843930635,
+          "ndcg_at_10": 0.4159625026591498,
+          "mrr": 0.35349284952288207
+        }
+      },
+      "eligible": true,
+      "objective": 0.3871607241758621
+    },
+    {
+      "policy": {
+        "name": "transition_0_10_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 0,
+        "end": 10,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.48776301939497463,
+        "roc_auc": 0.6316853228277836,
+        "accuracy": 0.7238805970149254,
+        "balanced_accuracy": 0.5837116355155209,
+        "precision": 0.8401913875598086,
+        "recall": 0.8122109158186864,
+        "f1": 0.8259642521166509,
+        "true_positive": 1756,
+        "false_positive": 334,
+        "true_negative": 184,
+        "false_negative": 406,
+        "threshold": 0.685,
+        "specificity": 0.3552123552123552,
+        "admitted_fraction": 0.7798507462686567
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3419663604984916,
+          "mrr": 0.2922419076946426
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.37206178217804964,
+          "mrr": 0.3206053784009576
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.653179190751445,
+          "ndcg_at_10": 0.41046384645982903,
+          "mrr": 0.35031774482229133
+        }
+      },
+      "eligible": true,
+      "objective": 0.3733116193402529
+    },
+    {
+      "policy": {
+        "name": "transition_3_6_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 6,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5080291480401193,
+        "roc_auc": 0.5977506348690438,
+        "accuracy": 0.7182835820895522,
+        "balanced_accuracy": 0.5611590512145553,
+        "precision": 0.8307475317348378,
+        "recall": 0.8172987974098057,
+        "f1": 0.8239682909769178,
+        "true_positive": 1767,
+        "false_positive": 360,
+        "true_negative": 158,
+        "false_negative": 395,
+        "threshold": 0.655,
+        "specificity": 0.305019305019305,
+        "admitted_fraction": 0.7936567164179105
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.42300404840385436,
+          "mrr": 0.3532155438826355
+        }
+      },
+      "eligible": true,
+      "objective": 0.40540158653360714
+    },
+    {
+      "policy": {
+        "name": "transition_3_6_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 6,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5031439506084151,
+        "roc_auc": 0.6077147750366991,
+        "accuracy": 0.7123134328358209,
+        "balanced_accuracy": 0.5611286917947418,
+        "precision": 0.8310328415040457,
+        "recall": 0.8075855689176689,
+        "f1": 0.8191414496833216,
+        "true_positive": 1746,
+        "false_positive": 355,
+        "true_negative": 163,
+        "false_negative": 416,
+        "threshold": 0.665,
+        "specificity": 0.31467181467181465,
+        "admitted_fraction": 0.783955223880597
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6647398843930635,
+          "ndcg_at_10": 0.4150991526076474,
+          "mrr": 0.35226029449619806
+        }
+      },
+      "eligible": true,
+      "objective": 0.4004938925420565
+    },
+    {
+      "policy": {
+        "name": "transition_3_6_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 6,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4989161759152227,
+        "roc_auc": 0.6148456669964533,
+        "accuracy": 0.7186567164179104,
+        "balanced_accuracy": 0.5635922694202065,
+        "precision": 0.8317624882186616,
+        "recall": 0.8163737280296022,
+        "f1": 0.8239962651727356,
+        "true_positive": 1765,
+        "false_positive": 357,
+        "true_negative": 161,
+        "false_negative": 397,
+        "threshold": 0.665,
+        "specificity": 0.3108108108108108,
+        "admitted_fraction": 0.7917910447761194
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6416184971098265,
+          "ndcg_at_10": 0.3938888351602015,
+          "mrr": 0.3329669526922595
+        }
+      },
+      "eligible": true,
+      "objective": 0.3831755659702904
+    },
+    {
+      "policy": {
+        "name": "transition_3_6_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 6,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4953962260486081,
+        "roc_auc": 0.6195192317995278,
+        "accuracy": 0.7261194029850746,
+        "balanced_accuracy": 0.5682176163212241,
+        "precision": 0.8333333333333334,
+        "recall": 0.8256244218316374,
+        "f1": 0.8294609665427509,
+        "true_positive": 1785,
+        "false_positive": 357,
+        "true_negative": 161,
+        "false_negative": 377,
+        "threshold": 0.665,
+        "specificity": 0.3108108108108108,
+        "admitted_fraction": 0.7992537313432836
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6184971098265896,
+          "ndcg_at_10": 0.38785546164904244,
+          "mrr": 0.33311274900134935
+        }
+      },
+      "eligible": true,
+      "objective": 0.36954037416960905
+    },
+    {
+      "policy": {
+        "name": "transition_3_10_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 10,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5104110359269415,
+        "roc_auc": 0.5928913418506389,
+        "accuracy": 0.7246268656716418,
+        "balanced_accuracy": 0.5555488090178191,
+        "precision": 0.8281105990783411,
+        "recall": 0.8311748381128584,
+        "f1": 0.829639889196676,
+        "true_positive": 1797,
+        "false_positive": 373,
+        "true_negative": 145,
+        "false_negative": 365,
+        "threshold": 0.64,
+        "specificity": 0.2799227799227799,
+        "admitted_fraction": 0.8097014925373134
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.4235452492373845,
+          "mrr": 0.35336553030511036
+        }
+      },
+      "eligible": true,
+      "objective": 0.4055368867419897
+    },
+    {
+      "policy": {
+        "name": "transition_3_10_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 10,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5074932896193448,
+        "roc_auc": 0.599197171930752,
+        "accuracy": 0.7182835820895522,
+        "balanced_accuracy": 0.5596910839741552,
+        "precision": 0.8301267010793055,
+        "recall": 0.8182238667900092,
+        "f1": 0.8241323084090378,
+        "true_positive": 1769,
+        "false_positive": 362,
+        "true_negative": 156,
+        "false_negative": 393,
+        "threshold": 0.655,
+        "specificity": 0.30115830115830117,
+        "admitted_fraction": 0.7951492537313433
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.42278047717957656,
+          "mrr": 0.3528448530604053
+        }
+      },
+      "eligible": true,
+      "objective": 0.40241422368503876
+    },
+    {
+      "policy": {
+        "name": "transition_3_10_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 10,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5048128154326109,
+        "roc_auc": 0.6046002557334658,
+        "accuracy": 0.7100746268656717,
+        "balanced_accuracy": 0.5626770222052369,
+        "precision": 0.8318160038332535,
+        "recall": 0.8029602220166513,
+        "f1": 0.8171334431630972,
+        "true_positive": 1736,
+        "false_positive": 351,
+        "true_negative": 167,
+        "false_negative": 426,
+        "threshold": 0.665,
+        "specificity": 0.3223938223938224,
+        "admitted_fraction": 0.7787313432835821
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6820809248554913,
+          "ndcg_at_10": 0.4212411645427356,
+          "mrr": 0.35362899494301303
+        }
+      },
+      "eligible": true,
+      "objective": 0.39001364831592394
+    },
+    {
+      "policy": {
+        "name": "transition_3_10_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 3,
+        "end": 10,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5023855804825665,
+        "roc_auc": 0.6090577329013962,
+        "accuracy": 0.725,
+        "balanced_accuracy": 0.5616519453244708,
+        "precision": 0.8306264501160093,
+        "recall": 0.8279370952821462,
+        "f1": 0.8292795923094742,
+        "true_positive": 1790,
+        "false_positive": 365,
+        "true_negative": 153,
+        "false_negative": 372,
+        "threshold": 0.655,
+        "specificity": 0.2953667953667954,
+        "admitted_fraction": 0.8041044776119403
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6705202312138728,
+          "ndcg_at_10": 0.417716836228165,
+          "mrr": 0.3537181108701196
+        }
+      },
+      "eligible": true,
+      "objective": 0.37700571781438974
+    },
+    {
+      "policy": {
+        "name": "transition_6_10_0.25",
+        "model": "new",
+        "kind": "transition",
+        "start": 6,
+        "end": 10,
+        "maximum": 0.25
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5122988911991007,
+        "roc_auc": 0.5890776629675797,
+        "accuracy": 0.7074626865671642,
+        "balanced_accuracy": 0.5529843309676797,
+        "precision": 0.8277830637488106,
+        "recall": 0.8048103607770583,
+        "f1": 0.8161350844277674,
+        "true_positive": 1740,
+        "false_positive": 362,
+        "true_negative": 156,
+        "false_negative": 422,
+        "threshold": 0.655,
+        "specificity": 0.30115830115830117,
+        "admitted_fraction": 0.7843283582089552
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.74,
+          "ndcg_at_10": 0.47705075092582155,
+          "mrr": 0.40629936329977134
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.43083321650478285,
+          "mrr": 0.36315567523930653
+        }
+      },
+      "eligible": true,
+      "objective": 0.40735887855883923
+    },
+    {
+      "policy": {
+        "name": "transition_6_10_0.5",
+        "model": "new",
+        "kind": "transition",
+        "start": 6,
+        "end": 10,
+        "maximum": 0.5
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5111565780342255,
+        "roc_auc": 0.5917894734962265,
+        "accuracy": 0.7085820895522388,
+        "balanced_accuracy": 0.5529441493826323,
+        "precision": 0.8277171333649739,
+        "recall": 0.8066604995374653,
+        "f1": 0.8170531740454439,
+        "true_positive": 1744,
+        "false_positive": 363,
+        "true_negative": 155,
+        "false_negative": 418,
+        "threshold": 0.655,
+        "specificity": 0.29922779922779924,
+        "admitted_fraction": 0.7861940298507463
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.46532487075582596,
+          "mrr": 0.40773179326711934
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.43083321650478285,
+          "mrr": 0.36315567523930653
+        }
+      },
+      "eligible": true,
+      "objective": 0.40442740851634035
+    },
+    {
+      "policy": {
+        "name": "transition_6_10_0.75",
+        "model": "new",
+        "kind": "transition",
+        "start": 6,
+        "end": 10,
+        "maximum": 0.75
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5101398895196645,
+        "roc_auc": 0.5941191125048665,
+        "accuracy": 0.7276119402985075,
+        "balanced_accuracy": 0.5537290296772258,
+        "precision": 0.8272394881170019,
+        "recall": 0.8371877890841813,
+        "f1": 0.8321839080459771,
+        "true_positive": 1810,
+        "false_positive": 378,
+        "true_negative": 140,
+        "false_negative": 352,
+        "threshold": 0.635,
+        "specificity": 0.2702702702702703,
+        "admitted_fraction": 0.8164179104477612
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.4172618819162075,
+          "mrr": 0.3661975039343342
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.43083321650478285,
+          "mrr": 0.36315567523930653
+        }
+      },
+      "eligible": true,
+      "objective": 0.39241166130643573
+    },
+    {
+      "policy": {
+        "name": "transition_6_10_1.0",
+        "model": "new",
+        "kind": "transition",
+        "start": 6,
+        "end": 10,
+        "maximum": 1.0
+      },
+      "classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.5092628399341608,
+        "roc_auc": 0.5957790584293822,
+        "accuracy": 0.7104477611940299,
+        "balanced_accuracy": 0.5548344697280867,
+        "precision": 0.828436018957346,
+        "recall": 0.8085106382978723,
+        "f1": 0.8183520599250936,
+        "true_positive": 1748,
+        "false_positive": 362,
+        "true_negative": 156,
+        "false_negative": 414,
+        "threshold": 0.655,
+        "specificity": 0.30115830115830117,
+        "admitted_fraction": 0.7873134328358209
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5575,
+          "ndcg_at_10": 0.3419064786730825,
+          "mrr": 0.29146206297355604
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.555,
+          "ndcg_at_10": 0.3438405685616867,
+          "mrr": 0.2951048503828446
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.36875448822464124,
+          "mrr": 0.3313915350293471
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5925,
+          "ndcg_at_10": 0.3777109782430658,
+          "mrr": 0.32693098375855423
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6878612716763006,
+          "ndcg_at_10": 0.43083321650478285,
+          "mrr": 0.36315567523930653
+        }
+      },
+      "eligible": true,
+      "objective": 0.38028481288354415
+    }
+  ],
+  "raw_meta_threshold": {
+    "examples": 2680,
+    "positive_rate": 0.8067164179104478,
+    "log_loss": 0.45806985447656756,
+    "roc_auc": 0.6715883155522379,
+    "accuracy": 0.735820895522388,
+    "balanced_accuracy": 0.6241414534661528,
+    "precision": 0.8577755905511811,
+    "recall": 0.8061979648473635,
+    "f1": 0.8311874105865522,
+    "true_positive": 1743,
+    "false_positive": 289,
+    "true_negative": 229,
+    "false_negative": 419,
+    "threshold": 0.785,
+    "specificity": 0.4420849420849421,
+    "admitted_fraction": 0.7582089552238805
+  },
+  "validation_current_at_060": {
+    "examples": 2680,
+    "positive_rate": 0.8067164179104478,
+    "log_loss": 0.5002327372112223,
+    "roc_auc": 0.6341551509220335,
+    "accuracy": 0.7518656716417911,
+    "balanced_accuracy": 0.5511458002207308,
+    "precision": 0.8252933507170795,
+    "recall": 0.8783533765032377,
+    "f1": 0.8509970871611025,
+    "true_positive": 1899,
+    "false_positive": 402,
+    "true_negative": 116,
+    "false_negative": 263,
+    "threshold": 0.6,
+    "specificity": 0.22393822393822393,
+    "admitted_fraction": 0.8585820895522388
+  },
+  "test_results": {
+    "current_at_060": {
+      "policy": {
+        "name": "current",
+        "model": "current",
+        "kind": "standard"
+      },
+      "classification": {
+        "examples": 3626,
+        "positive_rate": 0.8232211803640375,
+        "log_loss": 0.4784938461734496,
+        "roc_auc": 0.6671702244974221,
+        "accuracy": 0.7796469939327082,
+        "balanced_accuracy": 0.5868518358824805,
+        "precision": 0.8528082633957392,
+        "recall": 0.8850921273031825,
+        "f1": 0.8686503370047673,
+        "true_positive": 2642,
+        "false_positive": 456,
+        "true_negative": 185,
+        "false_negative": 343,
+        "threshold": 0.6,
+        "specificity": 0.28861154446177845,
+        "admitted_fraction": 0.8543849972421401
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083,
+          "mrr": 0.30824758639334887
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3564871509772589,
+          "mrr": 0.3094490929532626
+        },
+        "ratings_10": {
+          "cases": 51,
+          "hit_at_10": 0.5490196078431373,
+          "ndcg_at_10": 0.31579675732938167,
+          "mrr": 0.2574551652331511
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.575,
+          "ndcg_at_10": 0.362431731689843,
+          "mrr": 0.3116233466870941
+        },
+        "ratings_6": {
+          "cases": 166,
+          "hit_at_10": 0.6024096385542169,
+          "ndcg_at_10": 0.3649483619488336,
+          "mrr": 0.3082617686652928
+        }
+      },
+      "after_admission": {
+        "cold_start": {
+          "cases": 400,
+          "mean_admitted": 50.2175,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083
+        },
+        "ratings_1": {
+          "cases": 400,
+          "mean_admitted": 51.4225,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3564871509772589
+        },
+        "ratings_10": {
+          "cases": 51,
+          "mean_admitted": 56.90196078431372,
+          "empty_pool_rate": 0.09803921568627451,
+          "hit_at_10": 0.5098039215686274,
+          "ndcg_at_10": 0.29584023652926406
+        },
+        "ratings_3": {
+          "cases": 400,
+          "mean_admitted": 67.5725,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.575,
+          "ndcg_at_10": 0.362431731689843
+        },
+        "ratings_6": {
+          "cases": 166,
+          "mean_admitted": 60.84939759036145,
+          "empty_pool_rate": 0.09036144578313253,
+          "hit_at_10": 0.536144578313253,
+          "ndcg_at_10": 0.3360901804361216
+        }
+      }
+    },
+    "selected": {
+      "policy": {
+        "name": "adaptive_fallback",
+        "model": "new",
+        "kind": "fallback"
+      },
+      "classification": {
+        "examples": 3626,
+        "positive_rate": 0.8232211803640375,
+        "log_loss": 0.48708221651456307,
+        "roc_auc": 0.634408914045004,
+        "accuracy": 0.7493105350248207,
+        "balanced_accuracy": 0.5806769155188318,
+        "precision": 0.8521031207598372,
+        "recall": 0.8415410385259632,
+        "f1": 0.84678914545761,
+        "true_positive": 2512,
+        "false_positive": 436,
+        "true_negative": 205,
+        "false_negative": 473,
+        "threshold": 0.635,
+        "specificity": 0.31981279251170047,
+        "admitted_fraction": 0.8130170987313844
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083,
+          "mrr": 0.30824758639334887
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3576650325503289,
+          "mrr": 0.3110520575671203
+        },
+        "ratings_10": {
+          "cases": 51,
+          "hit_at_10": 0.7058823529411765,
+          "ndcg_at_10": 0.43847080320198745,
+          "mrr": 0.3706435687548867
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.3859345357835224,
+          "mrr": 0.33728470859527704
+        },
+        "ratings_6": {
+          "cases": 166,
+          "hit_at_10": 0.7048192771084337,
+          "ndcg_at_10": 0.4561725795783242,
+          "mrr": 0.3923293857578086
+        }
+      },
+      "after_admission": {
+        "cold_start": {
+          "cases": 400,
+          "mean_admitted": 43.805,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083
+        },
+        "ratings_1": {
+          "cases": 400,
+          "mean_admitted": 43.7625,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3576650325503289
+        },
+        "ratings_10": {
+          "cases": 51,
+          "mean_admitted": 29.11764705882353,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.7058823529411765,
+          "ndcg_at_10": 0.43847080320198745
+        },
+        "ratings_3": {
+          "cases": 400,
+          "mean_admitted": 43.5975,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.3859345357835224
+        },
+        "ratings_6": {
+          "cases": 166,
+          "mean_admitted": 27.626506024096386,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.6927710843373494,
+          "ndcg_at_10": 0.4523717979303033
+        }
+      }
+    },
+    "adaptive_fallback": {
+      "policy": {
+        "name": "adaptive_fallback",
+        "model": "new",
+        "kind": "fallback"
+      },
+      "classification": {
+        "examples": 3626,
+        "positive_rate": 0.8232211803640375,
+        "log_loss": 0.48708221651456307,
+        "roc_auc": 0.634408914045004,
+        "accuracy": 0.7493105350248207,
+        "balanced_accuracy": 0.5806769155188318,
+        "precision": 0.8521031207598372,
+        "recall": 0.8415410385259632,
+        "f1": 0.84678914545761,
+        "true_positive": 2512,
+        "false_positive": 436,
+        "true_negative": 205,
+        "false_negative": 473,
+        "threshold": 0.635,
+        "specificity": 0.31981279251170047,
+        "admitted_fraction": 0.8130170987313844
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083,
+          "mrr": 0.30824758639334887
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3576650325503289,
+          "mrr": 0.3110520575671203
+        },
+        "ratings_10": {
+          "cases": 51,
+          "hit_at_10": 0.7058823529411765,
+          "ndcg_at_10": 0.43847080320198745,
+          "mrr": 0.3706435687548867
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.3859345357835224,
+          "mrr": 0.33728470859527704
+        },
+        "ratings_6": {
+          "cases": 166,
+          "hit_at_10": 0.7048192771084337,
+          "ndcg_at_10": 0.4561725795783242,
+          "mrr": 0.3923293857578086
+        }
+      },
+      "after_admission": {
+        "cold_start": {
+          "cases": 400,
+          "mean_admitted": 43.805,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3559376488788083
+        },
+        "ratings_1": {
+          "cases": 400,
+          "mean_admitted": 43.7625,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.56,
+          "ndcg_at_10": 0.3576650325503289
+        },
+        "ratings_10": {
+          "cases": 51,
+          "mean_admitted": 29.11764705882353,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.7058823529411765,
+          "ndcg_at_10": 0.43847080320198745
+        },
+        "ratings_3": {
+          "cases": 400,
+          "mean_admitted": 43.5975,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.59,
+          "ndcg_at_10": 0.3859345357835224
+        },
+        "ratings_6": {
+          "cases": 166,
+          "mean_admitted": 27.626506024096386,
+          "empty_pool_rate": 0.0,
+          "hit_at_10": 0.6927710843373494,
+          "ndcg_at_10": 0.4523717979303033
+        }
+      }
+    }
+  },
+  "raw_meta_test": {
+    "current_at_060": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.46636582808111754,
+      "roc_auc": 0.6829109144265268,
+      "accuracy": 0.803088803088803,
+      "balanced_accuracy": 0.6017022188425225,
+      "precision": 0.8569632191134863,
+      "recall": 0.9132328308207706,
+      "f1": 0.8842036976970484,
+      "true_positive": 2726,
+      "false_positive": 455,
+      "true_negative": 186,
+      "false_negative": 259,
+      "threshold": 0.6,
+      "specificity": 0.29017160686427457,
+      "admitted_fraction": 0.8772752344180915
+    },
+    "new_at_060": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.4297896486310854,
+      "roc_auc": 0.6924427127838882,
+      "accuracy": 0.8234969663541092,
+      "balanced_accuracy": 0.5448819761835699,
+      "precision": 0.8368284975581729,
+      "recall": 0.9758793969849247,
+      "f1": 0.9010207237859574,
+      "true_positive": 2913,
+      "false_positive": 568,
+      "true_negative": 73,
+      "false_negative": 72,
+      "threshold": 0.6,
+      "specificity": 0.11388455538221529,
+      "admitted_fraction": 0.9600110314396029
+    },
+    "new_at_validation_threshold": {
+      "examples": 3626,
+      "positive_rate": 0.8232211803640375,
+      "log_loss": 0.4297896486310854,
+      "roc_auc": 0.6924427127838882,
+      "accuracy": 0.7457253171538886,
+      "balanced_accuracy": 0.6379144814033767,
+      "precision": 0.8763225100328347,
+      "recall": 0.8046901172529313,
+      "f1": 0.8389800908138315,
+      "true_positive": 2402,
+      "false_positive": 339,
+      "true_negative": 302,
+      "false_negative": 583,
+      "threshold": 0.785,
+      "specificity": 0.4711388455538221,
+      "admitted_fraction": 0.7559293987865416
+    }
+  },
+  "differences_vs_current": {
+    "ratings_1": {
+      "delta": 0.0011778815730699823,
+      "interval_95": [
+        3.6087202804368915e-05,
+        0.00335191093650408
+      ]
+    },
+    "ratings_10": {
+      "delta": 0.12267404587260572,
+      "interval_95": [
+        0.03748099125499943,
+        0.21128392391727693
+      ]
+    },
+    "ratings_3": {
+      "delta": 0.023502804093679285,
+      "interval_95": [
+        0.01503724783632476,
+        0.03277490786168559
+      ]
+    },
+    "ratings_6": {
+      "delta": 0.09122421762949046,
+      "interval_95": [
+        0.05309671751162605,
+        0.13037570175161625
+      ]
+    }
+  },
+  "deployment_gate": {
+    "ranking": false,
+    "classification": false,
+    "passed": false
+  },
+  "active_model_changed": false,
+  "active_model_sha256": "506315ab93b6982c194fcafb482f6ccd7ef9658ff5e335c69570f9ca3a5d5828",
+  "decision_reasons": [
+    "Fallback control wins validation; no transition policy outperforms it.",
+    "Selected policy fails the preregistered ranking gate.",
+    "Selected policy fails the preregistered classification gate."
+  ]
+}

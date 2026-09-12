@@ -1,0 +1,10 @@
+{
+  "name": "adaptive_fallback",
+  "model": "new",
+  "kind": "fallback",
+  "decision_threshold": 0.635,
+  "model_path": null,
+  "meta_model_used": false,
+  "experimental": true,
+  "selection_path": "C:\\Users\\mirko\\OneDrive - Universita degli Studi Roma Tre\\Desktop\\Sistemi Intelligenti per Internet\\ProgettoSII\\reports\\meta_model\\experiments\\2026-09-08-policy\\selection.json"
+}

@@ -1,0 +1,804 @@
+{
+  "model": "logistic-meta-experiment-logistic_60000_cap20",
+  "policy": {
+    "kind": "graded_lambdarank",
+    "version": "graded-leaves15-20260911",
+    "artifact": "graded_lambdarank_leaves15.txt",
+    "artifact_sha256": "3fa94ff9f14f9e24657e1f0b79805081f5feefc9eb0b87b5514e9c3911ade785",
+    "min_history": 6,
+    "weight": 0.6,
+    "feature_names": [
+      "content_score",
+      "item_cf_signal",
+      "user_cf_signal",
+      "popularity_score",
+      "rating_bias",
+      "rating_dispersion",
+      "positive_rating_rate",
+      "profile_confidence",
+      "semantic_confidence",
+      "item_cf_confidence",
+      "user_cf_confidence",
+      "item_cf_available",
+      "user_cf_available",
+      "content_x_profile",
+      "item_x_confidence",
+      "user_x_confidence",
+      "history_size",
+      "category_history_size",
+      "category_rating_dispersion",
+      "item_neighbor_count",
+      "item_similarity_mass",
+      "item_common_support",
+      "user_neighbor_count",
+      "user_similarity_mass",
+      "user_common_items",
+      "user_neighbor_disagreement",
+      "user_positive_evidence",
+      "user_negative_evidence",
+      "current_meta_probability",
+      "adaptive_fallback"
+    ],
+    "admission_score": "recommendation_score",
+    "selection": "validation operational nDCG@10 after the unchanged admission thresholds",
+    "report": "reports/meta_model/experiments/2026-09-11-graded-listwise/report.json",
+    "scope": "Reorders candidates only for profiles with at least 6 observed ratings; it does not change probability or admission."
+  },
+  "protocol": {
+    "candidate_pool": "one real positive and 100 unobserved distractors",
+    "selection": "no reselection: deployed validation-selected ranker and weight",
+    "thresholds": {
+      "cold_warm": 0.6,
+      "full_profile": 0.725
+    },
+    "note": "Historical test already examined; exploratory evidence."
+  },
+  "validation": {
+    "10": {
+      "before_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.5525,
+            "ndcg_at_10": 0.31822402637769104,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.545,
+            "ndcg_at_10": 0.3148494997216482,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_10": 0.64,
+            "ndcg_at_10": 0.3655913769130279,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.5475,
+            "ndcg_at_10": 0.3176218415420018,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_10": 0.5838150289017341,
+            "ndcg_at_10": 0.36935700833128193,
+            "mean_admitted": 101.0
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.5525,
+            "ndcg_at_10": 0.31822402637769104,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.545,
+            "ndcg_at_10": 0.3148494997216482,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_10": 0.72,
+            "ndcg_at_10": 0.45179952317091243,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.5475,
+            "ndcg_at_10": 0.3176218415420018,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_10": 0.7225433526011561,
+            "ndcg_at_10": 0.43079442435880944,
+            "mean_admitted": 101.0
+          }
+        }
+      },
+      "after_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.5525,
+            "ndcg_at_10": 0.31822402637769104,
+            "mean_admitted": 62.66
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.545,
+            "ndcg_at_10": 0.3148494997216482,
+            "mean_admitted": 68.065
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_10": 0.64,
+            "ndcg_at_10": 0.3655913769130279,
+            "mean_admitted": 61.74
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.5475,
+            "ndcg_at_10": 0.3176218415420018,
+            "mean_admitted": 86.4825
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_10": 0.5491329479768786,
+            "ndcg_at_10": 0.3581067077007045,
+            "mean_admitted": 56.369942196531795
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.5525,
+            "ndcg_at_10": 0.31822402637769104,
+            "mean_admitted": 62.66
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.545,
+            "ndcg_at_10": 0.3148494997216482,
+            "mean_admitted": 68.065
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_10": 0.7,
+            "ndcg_at_10": 0.4457789232576328,
+            "mean_admitted": 61.74
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.5475,
+            "ndcg_at_10": 0.3176218415420018,
+            "mean_admitted": 86.4825
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_10": 0.6184971098265896,
+            "ndcg_at_10": 0.39219050796058674,
+            "mean_admitted": 56.369942196531795
+          }
+        }
+      },
+      "bootstrap_before_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.08,
+          "hit_interval_95": [
+            -0.02,
+            0.2
+          ],
+          "ndcg_delta": 0.08620814625788459,
+          "ndcg_interval_95": [
+            0.04101828981964171,
+            0.13301744333839197
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.13872832369942195,
+          "hit_interval_95": [
+            0.08670520231213873,
+            0.19653179190751446
+          ],
+          "ndcg_delta": 0.06143741602752758,
+          "ndcg_interval_95": [
+            0.03895306379062861,
+            0.08431596263186668
+          ]
+        }
+      },
+      "bootstrap_after_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.06,
+          "hit_interval_95": [
+            -0.04,
+            0.16
+          ],
+          "ndcg_delta": 0.08018754634460495,
+          "ndcg_interval_95": [
+            0.03599268322527815,
+            0.12635117849709876
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.06936416184971098,
+          "hit_interval_95": [
+            0.028901734104046242,
+            0.10982658959537572
+          ],
+          "ndcg_delta": 0.03408380025988223,
+          "ndcg_interval_95": [
+            0.015008518302933385,
+            0.0532757639559874
+          ]
+        }
+      }
+    },
+    "50": {
+      "before_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.86,
+            "ndcg_at_50": 0.38561312446733337,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.85,
+            "ndcg_at_50": 0.38192591564970285,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_50": 0.94,
+            "ndcg_at_50": 0.43331063012982407,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.865,
+            "ndcg_at_50": 0.388622913846352,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_50": 0.8959537572254336,
+            "ndcg_at_50": 0.4406358265235372,
+            "mean_admitted": 101.0
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.86,
+            "ndcg_at_50": 0.38561312446733337,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.85,
+            "ndcg_at_50": 0.38192591564970285,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_50": 0.98,
+            "ndcg_at_50": 0.5115886622239276,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.865,
+            "ndcg_at_50": 0.388622913846352,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_50": 0.9826589595375722,
+            "ndcg_at_50": 0.48819086164399395,
+            "mean_admitted": 101.0
+          }
+        }
+      },
+      "after_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.8575,
+            "ndcg_at_50": 0.3851701649169945,
+            "mean_admitted": 62.66
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.85,
+            "ndcg_at_50": 0.38192591564970285,
+            "mean_admitted": 68.065
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_50": 0.88,
+            "ndcg_at_50": 0.41897463439662125,
+            "mean_admitted": 61.74
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.8575,
+            "ndcg_at_50": 0.3871066193378603,
+            "mean_admitted": 86.4825
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_50": 0.7341040462427746,
+            "ndcg_at_50": 0.40175075706751084,
+            "mean_admitted": 56.369942196531795
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.8575,
+            "ndcg_at_50": 0.3851701649169945,
+            "mean_admitted": 62.66
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.85,
+            "ndcg_at_50": 0.38192591564970285,
+            "mean_admitted": 68.065
+          },
+          "ratings_10": {
+            "cases": 50,
+            "hit_at_50": 0.9,
+            "ndcg_at_50": 0.49161764011201997,
+            "mean_admitted": 61.74
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.8575,
+            "ndcg_at_50": 0.3871066193378603,
+            "mean_admitted": 86.4825
+          },
+          "ratings_6": {
+            "cases": 173,
+            "hit_at_50": 0.7514450867052023,
+            "ndcg_at_50": 0.4223719486046592,
+            "mean_admitted": 56.369942196531795
+          }
+        }
+      },
+      "bootstrap_before_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.04,
+          "hit_interval_95": [
+            0.0,
+            0.1
+          ],
+          "ndcg_delta": 0.07827803209410356,
+          "ndcg_interval_95": [
+            0.046989685111738407,
+            0.1116994111538156
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.08670520231213873,
+          "hit_interval_95": [
+            0.046242774566473986,
+            0.1329479768786127
+          ],
+          "ndcg_delta": 0.0475550351204568,
+          "ndcg_interval_95": [
+            0.03072027884542085,
+            0.06380189669483532
+          ]
+        }
+      },
+      "bootstrap_after_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.02,
+          "hit_interval_95": [
+            0.0,
+            0.06
+          ],
+          "ndcg_delta": 0.07264300571539875,
+          "ndcg_interval_95": [
+            0.041742856405734455,
+            0.10668638134669044
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.017341040462427744,
+          "hit_interval_95": [
+            0.0,
+            0.04046242774566474
+          ],
+          "ndcg_delta": 0.020621191537148306,
+          "ndcg_interval_95": [
+            0.005916742377516227,
+            0.03515218505614103
+          ]
+        }
+      }
+    }
+  },
+  "test": {
+    "10": {
+      "before_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.525,
+            "ndcg_at_10": 0.32974635735192837,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.5275,
+            "ndcg_at_10": 0.32882827416819965,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_10": 0.5294117647058824,
+            "ndcg_at_10": 0.3086705216957812,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.54,
+            "ndcg_at_10": 0.3391334257709343,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_10": 0.6265060240963856,
+            "ndcg_at_10": 0.4023356026681371,
+            "mean_admitted": 101.0
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.525,
+            "ndcg_at_10": 0.32974635735192837,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.5275,
+            "ndcg_at_10": 0.32882827416819965,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_10": 0.6078431372549019,
+            "ndcg_at_10": 0.37332897889364774,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.54,
+            "ndcg_at_10": 0.3391334257709343,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_10": 0.7289156626506024,
+            "ndcg_at_10": 0.4424085300064126,
+            "mean_admitted": 101.0
+          }
+        }
+      },
+      "after_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.525,
+            "ndcg_at_10": 0.32974635735192837,
+            "mean_admitted": 62.51
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.5275,
+            "ndcg_at_10": 0.32882827416819965,
+            "mean_admitted": 68.055
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_10": 0.45098039215686275,
+            "ndcg_at_10": 0.27067489148606855,
+            "mean_admitted": 56.03921568627451
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.54,
+            "ndcg_at_10": 0.3391334257709343,
+            "mean_admitted": 86.8875
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_10": 0.5783132530120482,
+            "ndcg_at_10": 0.3776175678339306,
+            "mean_admitted": 57.734939759036145
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_10": 0.525,
+            "ndcg_at_10": 0.32974635735192837,
+            "mean_admitted": 62.51
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_10": 0.5275,
+            "ndcg_at_10": 0.32882827416819965,
+            "mean_admitted": 68.055
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_10": 0.49019607843137253,
+            "ndcg_at_10": 0.3080254285315501,
+            "mean_admitted": 56.03921568627451
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_10": 0.54,
+            "ndcg_at_10": 0.3391334257709343,
+            "mean_admitted": 86.8875
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_10": 0.6265060240963856,
+            "ndcg_at_10": 0.39225372543674075,
+            "mean_admitted": 57.734939759036145
+          }
+        }
+      },
+      "bootstrap_before_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.0784313725490196,
+          "hit_interval_95": [
+            0.0196078431372549,
+            0.1568627450980392
+          ],
+          "ndcg_delta": 0.06465845719786659,
+          "ndcg_interval_95": [
+            0.015035581478334717,
+            0.11657065512110798
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.10240963855421686,
+          "hit_interval_95": [
+            0.060240963855421686,
+            0.15060240963855423
+          ],
+          "ndcg_delta": 0.04007292733827553,
+          "ndcg_interval_95": [
+            0.014838687263495944,
+            0.06649649892073642
+          ]
+        }
+      },
+      "bootstrap_after_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.0392156862745098,
+          "hit_interval_95": [
+            0.0,
+            0.09803921568627451
+          ],
+          "ndcg_delta": 0.03735053704548154,
+          "ndcg_interval_95": [
+            -0.006375172449213196,
+            0.08411006462912445
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.04819277108433735,
+          "hit_interval_95": [
+            0.018072289156626505,
+            0.08433734939759036
+          ],
+          "ndcg_delta": 0.014636157602810111,
+          "ndcg_interval_95": [
+            -0.005477536418636401,
+            0.03502717259534601
+          ]
+        }
+      }
+    },
+    "50": {
+      "before_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.84,
+            "ndcg_at_50": 0.40012119989084327,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.8275,
+            "ndcg_at_50": 0.3956999879753452,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_50": 0.803921568627451,
+            "ndcg_at_50": 0.3725793751615625,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.845,
+            "ndcg_at_50": 0.40786476720068426,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_50": 0.891566265060241,
+            "ndcg_at_50": 0.46357729973944306,
+            "mean_admitted": 101.0
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.84,
+            "ndcg_at_50": 0.40012119989084327,
+            "mean_admitted": 101.0
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.8275,
+            "ndcg_at_50": 0.3956999879753452,
+            "mean_admitted": 101.0
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_50": 1.0,
+            "ndcg_at_50": 0.4649308688960434,
+            "mean_admitted": 101.0
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.845,
+            "ndcg_at_50": 0.40786476720068426,
+            "mean_admitted": 101.0
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_50": 1.0,
+            "ndcg_at_50": 0.5046124367890211,
+            "mean_admitted": 101.0
+          }
+        }
+      },
+      "after_threshold": {
+        "current": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.8375,
+            "ndcg_at_50": 0.39967824034050436,
+            "mean_admitted": 62.51
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.8275,
+            "ndcg_at_50": 0.3956999879753452,
+            "mean_admitted": 68.055
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_50": 0.6274509803921569,
+            "ndcg_at_50": 0.31329202799300643,
+            "mean_admitted": 56.03921568627451
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.845,
+            "ndcg_at_50": 0.40786476720068426,
+            "mean_admitted": 86.8875
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_50": 0.7409638554216867,
+            "ndcg_at_50": 0.41631107315132265,
+            "mean_admitted": 57.734939759036145
+          }
+        },
+        "graded_lambdarank": {
+          "cold_start": {
+            "cases": 400,
+            "hit_at_50": 0.8375,
+            "ndcg_at_50": 0.39967824034050436,
+            "mean_admitted": 62.51
+          },
+          "ratings_1": {
+            "cases": 400,
+            "hit_at_50": 0.8275,
+            "ndcg_at_50": 0.3956999879753452,
+            "mean_admitted": 68.055
+          },
+          "ratings_10": {
+            "cases": 51,
+            "hit_at_50": 0.7058823529411765,
+            "ndcg_at_50": 0.3605272390652829,
+            "mean_admitted": 56.03921568627451
+          },
+          "ratings_3": {
+            "cases": 400,
+            "hit_at_50": 0.845,
+            "ndcg_at_50": 0.40786476720068426,
+            "mean_admitted": 86.8875
+          },
+          "ratings_6": {
+            "cases": 166,
+            "hit_at_50": 0.7710843373493976,
+            "ndcg_at_50": 0.42639709553390065,
+            "mean_admitted": 57.734939759036145
+          }
+        }
+      },
+      "bootstrap_before_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.19607843137254902,
+          "hit_interval_95": [
+            0.09803921568627451,
+            0.3137254901960784
+          ],
+          "ndcg_delta": 0.09235149373448091,
+          "ndcg_interval_95": [
+            0.044573294443446126,
+            0.13769948463301504
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.10843373493975904,
+          "hit_interval_95": [
+            0.06626506024096386,
+            0.1566265060240964
+          ],
+          "ndcg_delta": 0.04103513704957804,
+          "ndcg_interval_95": [
+            0.018233137405192355,
+            0.06397279672191632
+          ]
+        }
+      },
+      "bootstrap_after_threshold": {
+        "ratings_10": {
+          "hit_delta": 0.0784313725490196,
+          "hit_interval_95": [
+            0.0196078431372549,
+            0.1568627450980392
+          ],
+          "ndcg_delta": 0.047235211072276545,
+          "ndcg_interval_95": [
+            0.004808171207319492,
+            0.08977021640621843
+          ]
+        },
+        "ratings_6": {
+          "hit_delta": 0.030120481927710843,
+          "hit_interval_95": [
+            0.006024096385542169,
+            0.060240963855421686
+          ],
+          "ndcg_delta": 0.010086022382578028,
+          "ndcg_interval_95": [
+            -0.009105154262723037,
+            0.028973875716245438
+          ]
+        }
+      }
+    }
+  }
+}

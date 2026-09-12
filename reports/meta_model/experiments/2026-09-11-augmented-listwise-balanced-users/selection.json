@@ -1,0 +1,173 @@
+{
+  "selected": "augmented_leaves7",
+  "candidates": {
+    "current": {
+      "model": "current",
+      "weights": {},
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.64,
+          "ndcg_at_10": 0.3655913769130279,
+          "mrr": 0.29705448726404005
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5838150289017341,
+          "ndcg_at_10": 0.36935700833128193,
+          "mrr": 0.32225425436855654
+        }
+      },
+      "objective": 0.3674741926221549
+    },
+    "augmented_leaves3": {
+      "model": "augmented_leaves3",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.25,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.72,
+          "ndcg_at_10": 0.4327258218190376,
+          "mrr": 0.3528483919702887
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5895953757225434,
+          "ndcg_at_10": 0.3750713554599256,
+          "mrr": 0.3267506362563003
+        }
+      },
+      "objective": 0.4038985886394816
+    },
+    "augmented_leaves7": {
+      "model": "augmented_leaves7",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.6,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.72,
+          "ndcg_at_10": 0.4485021054365562,
+          "mrr": 0.3766081947211428
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.5953757225433526,
+          "ndcg_at_10": 0.3854334744238611,
+          "mrr": 0.3362157161454983
+        }
+      },
+      "objective": 0.41696778993020867
+    },
+    "augmented_leaves15": {
+      "model": "augmented_leaves15",
+      "weights": {
+        "cold_start": 0.0,
+        "ratings_1": 0.0,
+        "ratings_3": 0.0,
+        "ratings_6": 0.6,
+        "ratings_10": 0.6
+      },
+      "ranking": {
+        "cold_start": {
+          "cases": 400,
+          "hit_at_10": 0.5525,
+          "ndcg_at_10": 0.31822402637769104,
+          "mrr": 0.2617256922738365
+        },
+        "ratings_1": {
+          "cases": 400,
+          "hit_at_10": 0.545,
+          "ndcg_at_10": 0.3148494997216482,
+          "mrr": 0.25988361316702374
+        },
+        "ratings_10": {
+          "cases": 50,
+          "hit_at_10": 0.7,
+          "ndcg_at_10": 0.4158997996378966,
+          "mrr": 0.34057856620951926
+        },
+        "ratings_3": {
+          "cases": 400,
+          "hit_at_10": 0.5475,
+          "ndcg_at_10": 0.3176218415420018,
+          "mrr": 0.26387942683480625
+        },
+        "ratings_6": {
+          "cases": 173,
+          "hit_at_10": 0.6011560693641619,
+          "ndcg_at_10": 0.3876105800763629,
+          "mrr": 0.33726748221665287
+        }
+      },
+      "objective": 0.40175518985712977
+    }
+  },
+  "frozen_before_test": true,
+  "timestamp": "2026-09-11T18:01:31.879626+00:00"
+}

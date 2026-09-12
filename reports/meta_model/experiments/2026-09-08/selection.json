@@ -1,0 +1,456 @@
+{
+  "winner": "logistic_legacy",
+  "fingerprint": "617456712f5789b7cd90d858545e6b8c732bfb968ef3505460b03fa74e048bbf",
+  "validation_results": [
+    {
+      "name": "current_logistic",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.48430102659884716,
+        "roc_auc": 0.6619090181763633,
+        "accuracy": 0.7906716417910448,
+        "balanced_accuracy": 0.5869413420292237,
+        "precision": 0.8373367045933418,
+        "recall": 0.9190564292321924,
+        "f1": 0.876295479603087,
+        "true_positive": 1987,
+        "false_positive": 386,
+        "true_negative": 132,
+        "false_negative": 175,
+        "average_precision": 0.8772724763561182,
+        "negative_average_precision": 0.3446526583454801,
+        "brier_score": 0.1535688640881216
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.4609375,
+          "ndcg_at_10": 0.299368487701573,
+          "mrr": 0.27013359203809884
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.5033333333333333,
+          "ndcg_at_10": 0.29178797421411073,
+          "mrr": 0.24709024319044015
+        }
+      },
+      "selection_score": 0.29557823095784186,
+      "eligible": true
+    },
+    {
+      "name": "logistic_legacy",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45806985447656756,
+        "roc_auc": 0.6715883155522379,
+        "accuracy": 0.8115671641791045,
+        "balanced_accuracy": 0.5397056564956657,
+        "precision": 0.8195140763594292,
+        "recall": 0.982886216466235,
+        "f1": 0.8937960042060988,
+        "true_positive": 2125,
+        "false_positive": 468,
+        "true_negative": 50,
+        "false_negative": 37,
+        "average_precision": 0.883316140210447,
+        "negative_average_precision": 0.366777127857368,
+        "brier_score": 0.1444400632281067
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.6640625,
+          "ndcg_at_10": 0.3911274431953243,
+          "mrr": 0.32168107401203855
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.2737676067188721,
+          "mrr": 0.22815891695791823
+        }
+      },
+      "selection_score": 0.3324475249570982,
+      "eligible": true
+    },
+    {
+      "name": "logistic_reliability",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4558889380035945,
+        "roc_auc": 0.6750492894109915,
+        "accuracy": 0.8134328358208955,
+        "balanced_accuracy": 0.5467338621825208,
+        "precision": 0.8218435321456236,
+        "recall": 0.9814986123959297,
+        "f1": 0.89460370994941,
+        "true_positive": 2122,
+        "false_positive": 460,
+        "true_negative": 58,
+        "false_negative": 40,
+        "average_precision": 0.8847947080175556,
+        "negative_average_precision": 0.37741564957103574,
+        "brier_score": 0.14355173776166655
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.4375,
+          "ndcg_at_10": 0.2882930078383183,
+          "mrr": 0.2590597246321313
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.41333333333333333,
+          "ndcg_at_10": 0.23182819828615175,
+          "mrr": 0.19889812960138598
+        }
+      },
+      "selection_score": 0.260060603062235,
+      "eligible": true
+    },
+    {
+      "name": "logistic_regularized",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45589738967155036,
+        "roc_auc": 0.6750778629825809,
+        "accuracy": 0.8138059701492537,
+        "balanced_accuracy": 0.5476991131477718,
+        "precision": 0.8221619527314994,
+        "recall": 0.9814986123959297,
+        "f1": 0.8947923255323634,
+        "true_positive": 2122,
+        "false_positive": 459,
+        "true_negative": 59,
+        "false_negative": 40,
+        "average_precision": 0.884740303359558,
+        "negative_average_precision": 0.3770801851570279,
+        "brier_score": 0.14355415017034545
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.4296875,
+          "ndcg_at_10": 0.28778171791391083,
+          "mrr": 0.2612338676913216
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.41333333333333333,
+          "ndcg_at_10": 0.23295628037382518,
+          "mrr": 0.2005193394681053
+        }
+      },
+      "selection_score": 0.260368999143868,
+      "eligible": true
+    },
+    {
+      "name": "logistic_negative_weight",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45592266215507943,
+        "roc_auc": 0.6748421310169691,
+        "accuracy": 0.814179104477612,
+        "balanced_accuracy": 0.5486643641130228,
+        "precision": 0.8224806201550388,
+        "recall": 0.9814986123959297,
+        "f1": 0.8949810206663855,
+        "true_positive": 2122,
+        "false_positive": 458,
+        "true_negative": 60,
+        "false_negative": 40,
+        "average_precision": 0.8846441391524587,
+        "negative_average_precision": 0.37677081013786423,
+        "brier_score": 0.14356395711617378
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.453125,
+          "ndcg_at_10": 0.29544063722421643,
+          "mrr": 0.2628585629292833
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.41333333333333333,
+          "ndcg_at_10": 0.23322672199294278,
+          "mrr": 0.20096602956787166
+        }
+      },
+      "selection_score": 0.2643336796085796,
+      "eligible": true
+    },
+    {
+      "name": "logistic_no_user",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45627620003281566,
+        "roc_auc": 0.6747805192532297,
+        "accuracy": 0.814179104477612,
+        "balanced_accuracy": 0.5486643641130228,
+        "precision": 0.8224806201550388,
+        "recall": 0.9814986123959297,
+        "f1": 0.8949810206663855,
+        "true_positive": 2122,
+        "false_positive": 458,
+        "true_negative": 60,
+        "false_negative": 40,
+        "average_precision": 0.8842800737567392,
+        "negative_average_precision": 0.37530711914658976,
+        "brier_score": 0.14367692685586136
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.4296875,
+          "ndcg_at_10": 0.2849094981151705,
+          "mrr": 0.2571024405979184
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.4166666666666667,
+          "ndcg_at_10": 0.22748558893988588,
+          "mrr": 0.19142910556452344
+        }
+      },
+      "selection_score": 0.2561975435275282,
+      "eligible": true
+    },
+    {
+      "name": "gradient_boosting_7",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45391643275829735,
+        "roc_auc": 0.6790638762192879,
+        "accuracy": 0.8123134328358209,
+        "balanced_accuracy": 0.552645912729169,
+        "precision": 0.8238969152674737,
+        "recall": 0.9759481961147086,
+        "f1": 0.8934998941350837,
+        "true_positive": 2110,
+        "false_positive": 451,
+        "true_negative": 67,
+        "false_negative": 52,
+        "average_precision": 0.8863801150610909,
+        "negative_average_precision": 0.3813950854030791,
+        "brier_score": 0.1427334799812185
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.3671875,
+          "ndcg_at_10": 0.2391598954510897,
+          "mrr": 0.21610833264823276
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.4266666666666667,
+          "ndcg_at_10": 0.24390443016421623,
+          "mrr": 0.20760282242679787
+        }
+      },
+      "selection_score": 0.24153216280765297,
+      "eligible": true
+    },
+    {
+      "name": "gradient_boosting_15",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.45393255407487165,
+        "roc_auc": 0.6779137899628186,
+        "accuracy": 0.8134328358208955,
+        "balanced_accuracy": 0.5526057311441215,
+        "precision": 0.8238503507404521,
+        "recall": 0.9777983348751156,
+        "f1": 0.8942470389170897,
+        "true_positive": 2114,
+        "false_positive": 452,
+        "true_negative": 66,
+        "false_negative": 48,
+        "average_precision": 0.8859014794122169,
+        "negative_average_precision": 0.3834079964852246,
+        "brier_score": 0.14273275156523949
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.453125,
+          "ndcg_at_10": 0.2814927976318354,
+          "mrr": 0.24106233583908226
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.42,
+          "ndcg_at_10": 0.24770076267141333,
+          "mrr": 0.2147801268706032
+        }
+      },
+      "selection_score": 0.26459678015162436,
+      "eligible": true
+    },
+    {
+      "name": "pairwise_logistic_0.1",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.49141850471058907,
+        "roc_auc": 0.5592272098978852,
+        "accuracy": 0.8029850746268656,
+        "balanced_accuracy": 0.4998892774100915,
+        "precision": 0.8066816816816816,
+        "recall": 0.9939870490286772,
+        "f1": 0.8905926232905097,
+        "true_positive": 2149,
+        "false_positive": 515,
+        "true_negative": 3,
+        "false_negative": 13,
+        "average_precision": 0.8362512695734443,
+        "negative_average_precision": 0.22490770585126307,
+        "brier_score": 0.15619497309207825
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.46875,
+          "ndcg_at_10": 0.2675348546890764,
+          "mrr": 0.22508170214086076
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.4866666666666667,
+          "ndcg_at_10": 0.26838335797634233,
+          "mrr": 0.2226435270429828
+        }
+      },
+      "selection_score": 0.26795910633270936,
+      "eligible": true
+    },
+    {
+      "name": "pairwise_logistic_1.0",
+      "validation_classification": {
+        "examples": 2680,
+        "positive_rate": 0.8067164179104478,
+        "log_loss": 0.4924880556130856,
+        "roc_auc": 0.5087394947478203,
+        "accuracy": 0.8067164179104478,
+        "balanced_accuracy": 0.5,
+        "precision": 0.8067164179104478,
+        "recall": 1.0,
+        "f1": 0.8930194134655102,
+        "true_positive": 2162,
+        "false_positive": 518,
+        "true_negative": 0,
+        "false_negative": 0,
+        "average_precision": 0.8199676058448113,
+        "negative_average_precision": 0.19521702863444654,
+        "brier_score": 0.15640281908057363
+      },
+      "validation_ranking": {
+        "cold_start": {
+          "cases": 300,
+          "hit_at_10": 0.49,
+          "ndcg_at_10": 0.27599719779630394,
+          "mrr": 0.23094638628773623
+        },
+        "full_profile": {
+          "cases": 128,
+          "hit_at_10": 0.515625,
+          "ndcg_at_10": 0.32227373921273506,
+          "mrr": 0.2807130774754456
+        },
+        "warmup": {
+          "cases": 300,
+          "hit_at_10": 0.48,
+          "ndcg_at_10": 0.26458848440161054,
+          "mrr": 0.21978424063646174
+        }
+      },
+      "selection_score": 0.2934311118071728,
+      "eligible": true
+    }
+  ],
+  "validation_fallback": {
+    "cold_start": {
+      "cases": 300,
+      "hit_at_10": 0.49,
+      "ndcg_at_10": 0.27599719779630394,
+      "mrr": 0.23094638628773623
+    },
+    "full_profile": {
+      "cases": 128,
+      "hit_at_10": 0.6484375,
+      "ndcg_at_10": 0.42468764286683625,
+      "mrr": 0.37134687537363176
+    },
+    "warmup": {
+      "cases": 300,
+      "hit_at_10": 0.5433333333333333,
+      "ndcg_at_10": 0.3205997653450999,
+      "mrr": 0.27119504921047505
+    }
+  }
+}
