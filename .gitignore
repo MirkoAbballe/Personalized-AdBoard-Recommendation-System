@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dati voluminosi o rigenerabili
+data/**/*.mp4
+data/**/*.MP4
+data/external/amazon_reviews_2023/raw/hf_repo/
+data/ingestion/dl/incoming/*
+!data/ingestion/dl/incoming/README.md
+data/ingestion/dl/consolidated/masks/
+data/ingestion/dl/consolidated/*.mp4
+
+# Stato locale dell'applicazione
+data/runtime/*.db
+data/runtime/*.db-*
+data/runtime/creatives/
+data/runtime/personalized_videos/
+
+# Cache rigenerabile dell'audit Amazon (i report restano tracciabili)
+reports/meta_model/data_audit/*/catalog_ratings.sqlite*
