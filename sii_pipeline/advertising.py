@@ -41,7 +41,7 @@ DEFAULT_CREATIVE_ROOT = PROJECT_ROOT / "data" / "runtime" / "creatives"
 DEFAULT_MIN_SCORE = 0.60
 DEFAULT_CREATIVE_COUNT = 4
 CREATIVE_SIZE = (1600, 400)
-RENDERER_VERSION = "sii-ad-compositor-10.0-edge-aligned-product-strips"
+RENDERER_VERSION = "sii-ad-compositor-11.0-world-locked-tiled-strips"
 
 ProgressCallback = Callable[[float, str], None]
 
@@ -1270,6 +1270,14 @@ class _SurfaceTextureState:
     alpha_roi: tuple[int, int, int, int]
     last_motion: np.ndarray
     last_frame: int
+    # Bordi del nastro filtrati nel tempo (coordinate globali, una colonna per
+    # pixel a partire da ``strip_x0``): evitano l'ondeggiamento verticale.
+    strip_edges: np.ndarray | None = None
+    strip_x0: int = 0
+    # Fase orizzontale della texture (coordinata U, non avvolta) per ogni
+    # colonna di ``strip_edges`` e densita' U relativa all'altezza del nastro.
+    strip_phase: np.ndarray | None = None
+    phase_density: float = 0.0
 
 
 class SurfacePhaseLock:
@@ -1553,42 +1561,205 @@ class SurfacePhaseLock:
         # ancora anti-drift, non come nuova posizione istantanea.
         return self._global_motion
 
-    @staticmethod
     def _anchor_translation(
+        self,
         predicted: np.ndarray,
         measurement: np.ndarray,
     ) -> np.ndarray:
-        """Corregge lentamente il drift senza inseguire il jitter di SAM3."""
+        """Corregge lentamente il drift solo lungo le direzioni osservabili.
+
+        La correzione e' scomposta lungo l'asse del pannello (u) e
+        perpendicolarmente (v). I bordi superiore/inferiore sono sempre
+        visibili, quindi v viene ancorato alla misura. Lungo u, invece, la quad
+        SAM3 e' spesso tagliata dal bordo del frame o da un'occlusione: il suo
+        centro non coincide con il centro fisico e inseguirlo farebbe
+        scivolare la creativita' lungo il cartellone durante le panoramiche.
+        Lungo u si corregge quindi solo con le estremita' realmente visibili.
+        """
 
         anchored = np.asarray(predicted, dtype=np.float32).copy()
         observed = np.asarray(measurement, dtype=np.float32)
-        predicted_center = np.mean(anchored, axis=0)
-        observed_center = np.mean(observed, axis=0)
-        delta = observed_center - predicted_center
-        distance = float(np.linalg.norm(delta))
         predicted_width, predicted_height, _ = quad_dimensions(anchored)
         observed_width, observed_height, _ = quad_dimensions(observed)
 
         # Un frammento SAM3 errato (porta, HUD o pezzo di pannello) non deve
-        # spostare una proiezione già agganciata.
+        # spostare una proiezione gia' agganciata.
         width_ratio = observed_width / max(1.0, predicted_width)
         height_ratio = observed_height / max(1.0, predicted_height)
         if not (0.45 <= width_ratio <= 2.20 and 0.45 <= height_ratio <= 2.20):
             return anchored
-        if distance > max(90.0, predicted_width * 0.65):
+        delta_center = np.mean(observed, axis=0) - np.mean(anchored, axis=0)
+        if float(np.linalg.norm(delta_center)) > max(90.0, predicted_width * 0.65):
             return anchored
 
-        # Dead-zone sub-pixel e correzione massima contenuta: la misura elimina
-        # l'errore cumulativo, ma non diventa una sorgente di tremolio.
-        if distance <= 1.5:
+        axis = (anchored[1] + anchored[2] - anchored[0] - anchored[3]) * 0.5
+        axis_norm = float(np.linalg.norm(axis))
+        if axis_norm < 1e-3:
             return anchored
-        correction = delta * 0.04
-        max_step = max(0.5, min(1.5, predicted_height * 0.04))
-        correction_norm = float(np.linalg.norm(correction))
-        if correction_norm > max_step:
-            correction *= max_step / correction_norm
-        anchored += correction
+        u = axis / axis_norm
+        v = np.array([-u[1], u[0]], dtype=np.float32)
+
+        # Componente perpendicolare: bordi sempre osservabili.
+        perpendicular = float(np.dot(delta_center, v))
+        correction_v = 0.0
+        if abs(perpendicular) > 0.75:
+            correction_v = (perpendicular - math.copysign(0.75, perpendicular)) * 0.08
+            limit = max(0.3, min(1.0, predicted_height * 0.03))
+            correction_v = float(np.clip(correction_v, -limit, limit))
+
+        # Componente lungo il pannello: solo se entrambe le estremita' misurate
+        # sono lontane dal bordo del frame e la larghezza e' coerente
+        # (nessun taglio e nessuna occlusione alle estremita').
+        correction_u = 0.0
+        margin = 10.0
+        inside = bool(
+            np.all(observed[:, 0] > margin)
+            and np.all(observed[:, 0] < self.frame_width - 1 - margin)
+            and np.all(observed[:, 1] > margin)
+            and np.all(observed[:, 1] < self.frame_height - 1 - margin)
+        )
+        if inside and 0.92 <= width_ratio <= 1.08:
+            along = float(np.dot(delta_center, u))
+            if abs(along) > 2.0:
+                correction_u = (along - math.copysign(2.0, along)) * 0.02
+                correction_u = float(np.clip(correction_u, -0.4, 0.4))
+
+        anchored += (u * correction_u + v * correction_v).astype(np.float32)
         return anchored
+
+    def _track_strip_phase(
+        self,
+        previous: _SurfaceTextureState | None,
+        strip_edges: np.ndarray | None,
+        strip_x0: int,
+        initial_quad: np.ndarray,
+        texture: np.ndarray,
+        motion: np.ndarray | None,
+    ) -> tuple[np.ndarray | None, float]:
+        """Fase U agganciata al mondo, indipendente dalla geometria della quad.
+
+        Orientamento, altezza e prospettiva verticale arrivano dai bordi reali
+        del nastro (osservabili e filtrati). L'unica grandezza non osservabile,
+        la posizione lungo il cartellone, viene trasportata col moto camera in
+        una colonna di riferimento; da li' la fase si propaga con densita'
+        inversamente proporzionale all'altezza locale del nastro, cosi' la
+        prospettiva lungo il pannello resta coerente senza estrapolare
+        omografie (che accumulerebbero errori di rotazione e di scala).
+        """
+
+        if strip_edges is None:
+            return None, 0.0
+        source_height, source_width = texture.shape[:2]
+        heights = np.maximum(3.0, strip_edges[1] - strip_edges[0]).astype(np.float64)
+        columns = np.arange(strip_x0, strip_x0 + heights.shape[0], dtype=np.float64)
+        unit = (source_height - 1.0) / heights
+        integral = np.concatenate(([0.0], np.cumsum((unit[1:] + unit[:-1]) * 0.5)))
+        reference = len(columns) // 2
+        if (
+            previous is not None
+            and previous.strip_phase is not None
+            and previous.phase_density > 0
+            and motion is not None
+        ):
+            density = previous.phase_density
+            x_ref = columns[reference]
+            y_ref = float(strip_edges[0][reference] + strip_edges[1][reference]) * 0.5
+            try:
+                inverse = np.linalg.inv(motion.astype(np.float64))
+            except np.linalg.LinAlgError:
+                inverse = np.eye(3)
+            back = cv2.perspectiveTransform(
+                np.asarray([[[x_ref, y_ref]]], dtype=np.float64), inverse
+            )[0, 0, 0]
+            prev_phase = previous.strip_phase
+            prev_columns = np.arange(
+                previous.strip_x0,
+                previous.strip_x0 + prev_phase.shape[0],
+                dtype=np.float64,
+            )
+            if back < prev_columns[0]:
+                slope = prev_phase[1] - prev_phase[0] if len(prev_phase) > 1 else 0.0
+                u_ref = prev_phase[0] + (back - prev_columns[0]) * slope
+            elif back > prev_columns[-1]:
+                slope = prev_phase[-1] - prev_phase[-2] if len(prev_phase) > 1 else 0.0
+                u_ref = prev_phase[-1] + (back - prev_columns[-1]) * slope
+            else:
+                u_ref = float(np.interp(back, prev_columns, prev_phase))
+            previous_width = float(previous.texture.shape[1])
+            if previous.texture.shape[1] != source_width:
+                # Cambio di layout dopo una riacquisizione: il centro della
+                # creatività resta nello stesso punto del cartellone.
+                u_ref = (
+                    float(np.mod(u_ref, previous_width))
+                    - previous_width * 0.5
+                    + source_width * 0.5
+                )
+        else:
+            # Inizializzazione: la texture copre esattamente la quad misurata.
+            quad = np.asarray(initial_quad, dtype=np.float64)
+            left_x = float((quad[0, 0] + quad[3, 0]) * 0.5)
+            right_x = float((quad[1, 0] + quad[2, 0]) * 0.5)
+            if right_x < left_x:
+                left_x, right_x = right_x, left_x
+            span = float(np.interp(right_x, columns, integral) - np.interp(left_x, columns, integral))
+            if span <= 1.0:
+                return None, 0.0
+            density = (source_width - 1.0) / span
+            u_ref = density * float(integral[reference] - np.interp(left_x, columns, integral))
+        phase = u_ref + density * (integral - integral[reference])
+        return phase.astype(np.float64), float(density)
+
+    def _filter_strip_edges(
+        self,
+        previous: _SurfaceTextureState | None,
+        observation: SurfaceObservation,
+        motion: np.ndarray | None,
+    ) -> tuple[np.ndarray | None, int]:
+        """Filtra nel tempo i bordi del nastro trasportandoli col moto camera."""
+
+        current = observation.strip_edges
+        x0 = int(observation.roi[0])
+        if current is None:
+            return None, x0
+        current = np.asarray(current, dtype=np.float32)
+        if (
+            previous is None
+            or previous.strip_edges is None
+            or motion is None
+        ):
+            return current.copy(), x0
+        prev_edges = previous.strip_edges
+        prev_columns = np.arange(
+            previous.strip_x0,
+            previous.strip_x0 + prev_edges.shape[1],
+            dtype=np.float32,
+        )
+        columns = np.arange(x0, x0 + current.shape[1], dtype=np.float32)
+        filtered = current.copy()
+        for row in range(2):
+            points = np.stack((prev_columns, prev_edges[row]), axis=1)[None]
+            moved = cv2.perspectiveTransform(points.astype(np.float32), motion)[0]
+            order = np.argsort(moved[:, 0])
+            mx, my = moved[order, 0], moved[order, 1]
+            covered = (columns >= mx[0]) & (columns <= mx[-1])
+            if not np.any(covered):
+                continue
+            transported = np.interp(columns[covered], mx, my)
+            measured = current[row, covered]
+            diff = measured - transported
+            magnitude = np.abs(diff)
+            # Dead-zone sub-pixel, inseguimento lento del rumore e aggancio
+            # immediato solo per cambi geometrici reali (> 6 px).
+            step = np.where(
+                magnitude <= 0.6,
+                0.0,
+                (diff - np.sign(diff) * 0.6) * 0.2,
+            )
+            blended = np.where(magnitude > 6.0, measured, transported + step)
+            filtered[row, covered] = blended
+        if np.any(filtered[1] - filtered[0] < 3):
+            return current.copy(), x0
+        return filtered.astype(np.float32), x0
 
     @staticmethod
     def _smooth_screen_surface(
@@ -1863,6 +2034,12 @@ class SurfacePhaseLock:
             render_quad = measurement.copy()
             screen_locked = True
             alpha = observation.mask.copy()
+            strip_edges, strip_x0 = self._filter_strip_edges(
+                None, observation, None
+            )
+            strip_phase, phase_density = self._track_strip_phase(
+                None, strip_edges, strip_x0, measurement, texture, None
+            )
         else:
             assert previous is not None
             creative_variant = previous.creative_variant
@@ -1872,10 +2049,11 @@ class SurfacePhaseLock:
                 previous.render_quad,
                 self._estimate_panel_motion(previous),
             )
-            if self._measurement_requires_relock(
+            relocked = self._measurement_requires_relock(
                 predicted_quad,
                 measurement,
-            ):
+            )
+            if relocked:
                 render_quad = measurement.copy()
                 # Una riacquisizione puo' trasformare un frammento corto in un
                 # nastro LED molto lungo: scegliamo di nuovo il layout, invece
@@ -1907,6 +2085,19 @@ class SurfacePhaseLock:
             alpha = self._stabilize_alpha(
                 previous, observation, motion
             )
+            strip_edges, strip_x0 = self._filter_strip_edges(
+                None if relocked else previous,
+                observation,
+                self._estimate_panel_motion(previous),
+            )
+            strip_phase, phase_density = self._track_strip_phase(
+                previous,
+                strip_edges,
+                strip_x0,
+                measurement,
+                texture,
+                self._estimate_panel_motion(previous),
+            )
 
         state = _SurfaceTextureState(
             projection_id=projection_id,
@@ -1919,6 +2110,10 @@ class SurfacePhaseLock:
             alpha_roi=tuple(int(value) for value in observation.roi),
             last_motion=motion.astype(np.float32),
             last_frame=self._frame_index,
+            strip_edges=strip_edges,
+            strip_x0=strip_x0,
+            strip_phase=strip_phase,
+            phase_density=phase_density,
         )
         self._states[projection_id] = state
         return state
@@ -1948,7 +2143,7 @@ def composite_surface_phase_locked(
 
     del creative, tracker
     frame_height, frame_width = frame.shape[:2]
-    # Una sola texture, mai replicata. La quad segue il moto della camera con
+    # Texture ripetuta lungo il nastro e agganciata al mondo. La quad segue il moto della camera con
     # correzioni SAM3 filtrate; la maschera decide quali pixel sono visibili.
     destination_global = np.asarray(state.render_quad, dtype=np.float32)
     render_texture = state.texture
@@ -2002,24 +2197,48 @@ def composite_surface_phase_locked(
     transform = cv2.getPerspectiveTransform(source, destination)
     if not np.isfinite(transform).all():
         return
-    if observation.strip_edges is not None:
+    strip_edges = state.strip_edges
+    strip_x0 = state.strip_x0
+    if strip_edges is None and observation.strip_edges is not None:
+        strip_edges = observation.strip_edges
+        strip_x0 = observation.roi[0]
+    if strip_edges is not None:
         # Conserva la fase U del piano trasportato dalla camera, ma allinea V
         # ai due bordi reali. Una traslazione del tracker non può correggere
         # l'inclinazione sbagliata di una quad o rappresentare un angolo.
         columns = np.arange(x0, x1, dtype=np.float32)
-        edge_columns = np.arange(observation.roi[0], observation.roi[2])
-        top, bottom = [np.interp(columns, edge_columns, edge) for edge in observation.strip_edges]
-        left = (destination_global[0] + destination_global[3]) * 0.5
-        right = (destination_global[1] + destination_global[2]) * 0.5
-        denominator = float(right[0] - left[0])
-        if abs(denominator) < 1e-6:
-            return
-        baseline_y = left[1] + (columns - left[0]) * (right[1] - left[1]) / denominator
-        baseline = np.stack((columns - x0, baseline_y - y0), axis=1).astype(np.float32)
-        inverse = cv2.getPerspectiveTransform(destination, source)
-        phase = cv2.perspectiveTransform(baseline[None], inverse)[0, :, 0]
+        edge_columns = np.arange(strip_x0, strip_x0 + strip_edges.shape[1])
+        top, bottom = [np.interp(columns, edge_columns, edge) for edge in strip_edges]
+        strip_phase = state.strip_phase if state.strip_edges is not None else None
+        if strip_phase is not None and len(strip_phase) > 1:
+            # Fase tracciata nel mondo (vedi ``_track_strip_phase``); fuori
+            # dal tratto misurato prosegue linearmente.
+            phase_columns = np.arange(strip_x0, strip_x0 + len(strip_phase), dtype=np.float64)
+            phase = np.interp(columns, phase_columns, strip_phase)
+            before = columns < phase_columns[0]
+            after = columns > phase_columns[-1]
+            phase[before] = strip_phase[0] + (columns[before] - phase_columns[0]) * (strip_phase[1] - strip_phase[0])
+            phase[after] = strip_phase[-1] + (columns[after] - phase_columns[-1]) * (strip_phase[-1] - strip_phase[-2])
+        else:
+            left = (destination_global[0] + destination_global[3]) * 0.5
+            right = (destination_global[1] + destination_global[2]) * 0.5
+            denominator = float(right[0] - left[0])
+            if abs(denominator) < 1e-6:
+                return
+            baseline_y = left[1] + (columns - left[0]) * (right[1] - left[1]) / denominator
+            baseline = np.stack((columns - x0, baseline_y - y0), axis=1).astype(np.float32)
+            inverse = cv2.getPerspectiveTransform(destination, source)
+            phase = cv2.perspectiveTransform(baseline[None], inverse)[0, :, 0].astype(np.float64)
+        # La creatività è ripetuta lungo il nastro (come sui LED reali): la
+        # fase resta agganciata al piano fisico anche quando la camera scopre
+        # parti del pannello fuori dalla quad iniziale.
+        phase = np.mod(phase, float(source_width)).astype(np.float32)
         map_x = np.broadcast_to(phase, (roi_height, roi_width)).copy()
-        map_y = ((np.arange(y0, y1)[:, None] - top) / np.maximum(3, bottom - top) * (source_height - 1)).astype(np.float32)
+        map_y = np.clip(
+            (np.arange(y0, y1)[:, None] - top) / np.maximum(3, bottom - top) * (source_height - 1),
+            0.0,
+            source_height - 1.0,
+        ).astype(np.float32)
         warped = cv2.remap(render_texture, map_x, map_y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     else:
         warped = cv2.warpPerspective(
@@ -2027,7 +2246,7 @@ def composite_surface_phase_locked(
             transform,
             (roi_width, roi_height),
             flags=cv2.INTER_LINEAR,
-            borderMode=cv2.BORDER_REPLICATE,
+            borderMode=cv2.BORDER_WRAP,
         )
 
     expanded_alpha = np.zeros((roi_height, roi_width), dtype=np.uint8)

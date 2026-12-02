@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 import cv2
@@ -176,7 +177,8 @@ class AdvertisingPipelineTest(unittest.TestCase):
             dtype=np.float32,
         )
         drifted_quad = initial_quad + np.asarray([5, 0], dtype=np.float32)
-        corrected = SurfacePhaseLock._anchor_translation(
+        tracker = SurfacePhaseLock(640, 360)
+        corrected = tracker._anchor_translation(
             drifted_quad,
             initial_quad,
         )
@@ -187,11 +189,54 @@ class AdvertisingPipelineTest(unittest.TestCase):
             [[90, 10], [120, 10], [120, 110], [90, 110]],
             dtype=np.float32,
         )
-        rejected = SurfacePhaseLock._anchor_translation(
+        rejected = tracker._anchor_translation(
             drifted_quad,
             implausible_measurement,
         )
         np.testing.assert_allclose(rejected, drifted_quad)
+
+    def test_anchor_does_not_slide_along_panel_cut_by_frame_border(self) -> None:
+        # Pannello che esce dal frame: il centro della quad SAM3 non e' il
+        # centro fisico, quindi lungo l'asse non si deve correggere nulla.
+        tracker = SurfacePhaseLock(640, 360)
+        predicted = np.asarray(
+            [[-300, 200], [500, 200], [500, 230], [-300, 230]],
+            dtype=np.float32,
+        )
+        clipped_measurement = np.asarray(
+            [[0, 201], [500, 201], [500, 231], [0, 231]],
+            dtype=np.float32,
+        )
+        anchored = tracker._anchor_translation(predicted, clipped_measurement)
+        np.testing.assert_allclose(anchored[:, 0], predicted[:, 0], atol=1e-4)
+
+    def test_strip_phase_follows_camera_motion(self) -> None:
+        tracker = SurfacePhaseLock(640, 360)
+        texture = np.zeros((160, 1600, 3), dtype=np.uint8)
+        edges = np.stack(
+            (np.full(400, 100.0), np.full(400, 140.0))
+        ).astype(np.float32)
+        quad = np.asarray(
+            [[50, 100], [350, 100], [350, 140], [50, 140]], dtype=np.float32
+        )
+        phase, density = tracker._track_strip_phase(
+            None, edges, 0, quad, texture, None
+        )
+        self.assertIsNotNone(phase)
+        state = mock.Mock(
+            strip_phase=phase,
+            phase_density=density,
+            strip_x0=0,
+            texture=texture,
+        )
+        motion = np.asarray(
+            [[1, 0, 7.0], [0, 1, 0], [0, 0, 1]], dtype=np.float32
+        )
+        moved, _ = tracker._track_strip_phase(
+            state, edges, 7, quad, texture, motion
+        )
+        # La stessa colonna fisica (x -> x + 7) mantiene la stessa fase U.
+        np.testing.assert_allclose(moved[:300], phase[:300], atol=1e-3)
 
     def test_wide_surface_filter_reduces_mask_jitter(self) -> None:
         previous = np.asarray(
