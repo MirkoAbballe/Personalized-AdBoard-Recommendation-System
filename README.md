@@ -1,4 +1,4 @@
-# 🎯 Personalized AdBoard Recommendation System
+# Personalized AdBoard Recommendation System
 
 ### Sistema ibrido di raccomandazione e Dynamic Virtual Advertising per video calcistici
 
@@ -6,7 +6,7 @@ Abballe Mirko · Sistemi Intelligenti per Internet · Università Roma Tre · A.
 
 ---
 
-## 📌 Panoramica
+## Panoramica
 
 Questo progetto completa la pipeline di Computer Vision sviluppata in
 [AdBoard Instance Segmentation](https://github.com/MirkoAbballe/AdBoard-Instance-Segmentation).
@@ -32,7 +32,7 @@ decide *cosa* mostrare.
 
 ---
 
-## 🔗 Continuità con il progetto di Deep Learning
+## Continuità con il progetto di Deep Learning
 
 La segmentazione non viene rieseguita durante l’uso dell’applicazione. Il
 sistema importa gli output prodotti dalla pipeline YOLOv11n-seg, SAHI e SAM3:
@@ -68,7 +68,7 @@ Video con pubblicità virtuale personalizzata
 
 ---
 
-## 🏗️ Architettura end-to-end
+## Architettura end-to-end
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -114,7 +114,7 @@ Video con pubblicità virtuale personalizzata
 
 ---
 
-## 🧠 Sistema di raccomandazione
+## Sistema di raccomandazione
 
 ### Segnali di primo livello
 
@@ -202,7 +202,7 @@ candidati già ammessi.
 
 ---
 
-## 🎥 Pubblicità virtuale personalizzata
+## Pubblicità virtuale personalizzata
 
 Per ogni utente il sistema seleziona fino a quattro prodotti ammessi dal
 recommender, favorendo anche la diversità delle categorie. Per ogni prodotto
@@ -303,7 +303,7 @@ probabilità né un voto.
 
 ---
 
-## 📊 Risultati
+## Risultati
 
 ### Classificazione del meta-modello
 
@@ -350,7 +350,7 @@ la posizione relativa dei prodotti nella Top-N.
 
 ---
 
-## 🗂️ Dataset
+## Dataset
 
 ### Amazon Reviews 2023
 
@@ -393,7 +393,7 @@ duplicati nel repository Git. Le istruzioni per importarli sono disponibili in
 
 ---
 
-## 📁 Struttura del repository
+## Struttura del repository
 
 ```text
 ProgettoSII/
@@ -424,7 +424,7 @@ ProgettoSII/
 
 ---
 
-## 🚀 Quick start
+## Quick start
 
 ### Requisiti
 
@@ -481,7 +481,7 @@ di produzione esposto in rete.
 
 ---
 
-## 🔬 Riproducibilità
+## Riproducibilità
 
 ### Recommender Amazon ed embedding
 
@@ -523,7 +523,7 @@ automaticamente il modello caricato dall’applicazione.
 
 ---
 
-## ✅ Test
+## Test
 
 La suite corrente contiene **107 test automatici** dedicati a recommender,
 persistenza, modello integrato, LambdaRank, advertising, stabilizzazione del
@@ -535,7 +535,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 📖 Riferimenti principali
+## Riferimenti principali
 
 - [AdBoard Instance Segmentation](https://github.com/MirkoAbballe/AdBoard-Instance-Segmentation)
 - [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/)
