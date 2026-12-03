@@ -107,8 +107,8 @@ Video con pubblicità virtuale personalizzata
 │  5. DYNAMIC VIRTUAL ADVERTISING                                     │
 │  • selezione di massimo quattro prodotti                            │
 │  • generazione dei banner                                           │
-│  • proiezione sulle superfici SAM3                                  │
-│  • stabilizzazione temporale, clipping e codifica H.264             │
+│  • proiezione sulle superfici SAM3, agganciata al pannello fisico   │
+│  • stabilizzazione temporale, occlusioni e codifica H.264           │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -213,19 +213,61 @@ Durante il rendering:
 
 1. i frammenti con lo stesso `surface_track_id` vengono trattati come un’unica superficie;
 2. la stessa creatività rimane assegnata alla superficie nel tempo;
-3. i bordi superiore e inferiore del pannello vengono stimati robustamente;
-4. il movimento viene propagato con optical flow Lucas–Kanade e RANSAC;
-5. la pubblicità viene adattata prospetticamente senza deformare testo e immagini;
-6. la maschera SAM3 conserva occlusioni di giocatori, porte e altri oggetti;
-7. FFmpeg genera un MP4 H.264/YUV420p mantenendo l’audio originale.
+3. la variante della creatività (`product`, `compact` o `category`) viene scelta in base alle proporzioni del pannello;
+4. il moto della camera viene stimato frame per frame con optical flow Lucas–Kanade e RANSAC sullo sfondo, escludendo pannelli e grafica TV;
+5. la posizione della creatività lungo il pannello segue il moto della camera: non viene ricentrata sulla porzione visibile individuata da SAM3, che ai bordi del frame è tagliata;
+6. la scala verticale viene allineata ai bordi superiore e inferiore reali del nastro, filtrati nel tempo per eliminare l’ondeggiamento;
+7. lungo i nastri LED la creatività viene ripetuta, come sui pannelli reali, così resta coerente quando la camera scopre nuove parti del cartellone;
+8. la maschera SAM3 conserva le occlusioni di giocatori, porte e altri oggetti;
+9. FFmpeg genera un MP4 H.264/YUV420p mantenendo l’audio originale.
 
-Il compositing di fallback usa un’omografia:
+Nella forma più semplice il compositing corrisponde a un’omografia seguita da
+una fusione con la maschera:
 
 ```text
 H = getPerspectiveTransform(creative_quad, surface_quad)
 W = warpPerspective(creative, H)
 frame_out = (1 - alpha × mask) × frame + alpha × mask × W
 ```
+
+Sui nastri con bordi stimati, la fase orizzontale della texture viene invece
+trasportata dal moto della camera e la coordinata verticale segue i bordi del
+nastro; una leggera modulazione di luminosità integra la creatività con
+l’illuminazione della scena.
+
+### Esempio: output DL e output SII sullo stesso frame
+
+Frame 848 dell’export `Inferenza2` (Liverpool–Manchester United). La pipeline
+DL fornisce soltanto la geometria: maschere, quadrilateri e identità delle
+superfici, indipendenti dall’utente.
+
+<p align="center">
+  <img src="assets/esempio_dl_maschere.jpg" alt="Output DL: maschere e quadrilateri delle superfici 1 e 3" width="100%">
+</p>
+
+<p align="center">
+  <em>Output DL: due superfici (<code>surface_track_id</code> 1 e 3), ciascuna composta da tre componenti.</em>
+</p>
+
+La pipeline SII usa la stessa geometria per proiettare le creatività dei
+prodotti raccomandati a uno specifico utente:
+
+<p align="center">
+  <img src="assets/esempio_sii_frame.jpg" alt="Output SII: frame del video personalizzato" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/esempio_zoom_prima_dopo.jpg" alt="Ingrandimento della superficie 3 prima e dopo il rendering" width="80%">
+</p>
+
+<p align="center">
+  <em>Output SII: frame personalizzato e ingrandimento della superficie 3, prima (sopra) e dopo (sotto) il rendering.</em>
+</p>
+
+> Il video sorgente di questo export contiene già le annotazioni diagnostiche
+> della preview DL (riquadri arancioni), che restano quindi visibili anche nel
+> risultato. Con un video sorgente pulito, allineato agli stessi frame, il
+> rendering non le contiene.
 
 La GUI permette di generare un’anteprima di 15 secondi oppure il video
 completo. Gli output vengono memorizzati in
@@ -313,13 +355,12 @@ la posizione relativa dei prodotti nella Top-N.
 ### Amazon Reviews 2023
 
 Il recommender usa un catalogo fisso di **20.000 prodotti reali**, distribuiti
-fra sette macro-categorie:
+in modo bilanciato fra sei macro-categorie:
 
 - automotive;
 - beauty;
 - entertainment;
 - food;
-- health;
 - sport;
 - technology.
 
@@ -341,6 +382,11 @@ data/ingestion/dl/datasets/<nome_dataset>/
 └── <video_sorgente>.mp4
 ```
 
+Il nome del video deve coincidere con il campo `source_video` di
+`video_info.json`, altrimenti il dataset non compare nella GUI. Il video deve
+essere lo stesso usato per la segmentazione (stessi frame, risoluzione e fps),
+preferibilmente nella versione pulita e non nella preview annotata.
+
 I video, le maschere e i dataset grezzi sono voluminosi e non devono essere
 duplicati nel repository Git. Le istruzioni per importarli sono disponibili in
 [`docs/DL_DATASET.md`](docs/DL_DATASET.md).
@@ -355,6 +401,7 @@ ProgettoSII/
 │   └── main.py                         # GUI Gradio
 ├── assets/
 │   ├── creatives/                     # creatività di fallback
+│   ├── esempio_*.jpg                  # esempio output DL / output SII
 │   └── mosaic_readme.png              # output della segmentazione DL
 ├── data/
 │   ├── advertising/                   # catalogo e banner pubblicitari
@@ -478,8 +525,9 @@ automaticamente il modello caricato dall’applicazione.
 
 ## ✅ Test
 
-La suite corrente contiene **105 test automatici** dedicati a recommender,
-persistenza, modello integrato, LambdaRank, advertising, tracking e interfaccia:
+La suite corrente contiene **107 test automatici** dedicati a recommender,
+persistenza, modello integrato, LambdaRank, advertising, stabilizzazione del
+rendering, tracking e interfaccia:
 
 ```powershell
 python -m unittest discover -s tests -v
