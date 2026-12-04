@@ -276,7 +276,7 @@ input DL e versione del renderer non cambiano.
 
 ---
 
-## 🖥️ Applicazione e Explainable AI
+## Applicazione e Explainable AI
 
 La GUI locale permette di:
 
